@@ -1,0 +1,1583 @@
+{
+ "atualizado_em": "2026-12-23",
+ "concursos": [
+  {
+   "area": "Segurança pública",
+   "atualizado_em": "2026-12-21",
+   "banca": "Fundação Vunesp",
+   "cargo": "Aluno-Soldado PM",
+   "data_prova": "2027-02-28",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "estadual",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 20
+     },
+     {
+      "nome": "Matemática",
+      "peso": 1,
+      "questoes": 15
+     },
+     {
+      "nome": "Conhecimentos Gerais",
+      "peso": 1,
+      "questoes": 15
+     },
+     {
+      "nome": "Informática",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Noções de Administração Pública",
+      "peso": 1,
+      "questoes": 5
+     }
+    ],
+    "tempo_minutos": 300,
+    "total_questoes": 60
+   },
+   "id": "pm-sp-aluno-soldado-2026",
+   "inscricoes_fim": "2027-01-07",
+   "inscricoes_inicio": "2026-11-09",
+   "link_edital": "https://www.vunesp.com.br",
+   "observacao": "Inscrições prorrogadas até 07/01/2027. Prova objetiva e redação no mesmo dia, 5 horas no total; o simulado cobre a parte objetiva.",
+   "orgao": "Polícia Militar do Estado de São Paulo",
+   "palavras_chave": "pm policia militar soldado aluno soldado pmesp",
+   "salario": "R$ 5.482,51",
+   "sigla": "PM SP",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 110,00",
+   "uf": "SP",
+   "vagas": "2.000"
+  },
+  {
+   "area": "Educação",
+   "atualizado_em": "2026-12-21",
+   "banca": "FGV",
+   "cargo": "Professor de Ensino Fundamental e Médio — Educação Física",
+   "data_prova": "2027-04-25",
+   "escolaridade": "Superior — licenciatura em Educação Física",
+   "esfera": "estadual",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Gestão de Sala de Aula",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Educação Física",
+      "peso": 1,
+      "questoes": 20
+     }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 30
+   },
+   "id": "see-sp-professor-educacao-fisica-2026",
+   "inscricoes_fim": "2027-02-15",
+   "inscricoes_inicio": "2026-11-26",
+   "link_edital": "https://conhecimento.fgv.br",
+   "observacao": "Provas objetiva e discursiva no mesmo dia, 4 horas no total; o simulado cobre a parte objetiva.",
+   "orgao": "Secretaria da Educação do Estado de São Paulo (SEE-SP)",
+   "palavras_chave": "see seduc secretaria educacao professor educacao fisica pef",
+   "salario": "R$ 3.478,13 (25h) a R$ 5.565,00 (40h)",
+   "sigla": "SEE-SP",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 64,00",
+   "uf": "SP",
+   "vagas": "415 (Educação Física, de 5.000 no total)"
+  },
+  {
+   "area": "Fiscal",
+   "atualizado_em": "2026-12-21",
+   "banca": "FGV",
+   "cargo": "Analista-Tributário",
+   "data_prova": "2027-03-21",
+   "escolaridade": "Superior em qualquer área",
+   "esfera": "federal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Língua Inglesa",
+      "peso": 1,
+      "questoes": 8
+     },
+     {
+      "nome": "Raciocínio Lógico",
+      "peso": 1,
+      "questoes": 8
+     },
+     {
+      "nome": "Direito Constitucional",
+      "peso": 1,
+      "questoes": 8
+     },
+     {
+      "nome": "Direito Administrativo",
+      "peso": 1,
+      "questoes": 8
+     },
+     {
+      "nome": "Administração Geral e Pública",
+      "peso": 1,
+      "questoes": 8
+     },
+     {
+      "nome": "Fluência em Dados",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Contabilidade Geral",
+      "peso": 2,
+      "questoes": 16
+     },
+     {
+      "nome": "Direito Tributário e Previdenciário",
+      "peso": 2,
+      "questoes": 20
+     },
+     {
+      "nome": "Legislação Tributária",
+      "peso": 2,
+      "questoes": 22
+     },
+     {
+      "nome": "Legislação Aduaneira",
+      "peso": 2,
+      "questoes": 22
+     }
+    ],
+    "tempo_minutos": 480,
+    "total_questoes": 140
+   },
+   "id": "receita-federal-analista-2026",
+   "inscricoes_fim": "2027-02-04",
+   "inscricoes_inicio": "2026-12-21",
+   "link_edital": "https://conhecimento.fgv.br/concursos/rfb26",
+   "observacao": "Objetiva em dois turnos (manhã básicos, tarde específicos) mais discursiva. Banco de questões específicas em ampliação: o simulado sai parcial e avisado.",
+   "orgao": "Receita Federal do Brasil",
+   "palavras_chave": "rfb receita federal analista tributario fiscal",
+   "salario": "R$ 12.735,99",
+   "sigla": "RFB",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 130,00",
+   "uf": "BR",
+   "vagas": "116"
+  },
+  {
+   "area": "Educação Física",
+   "atualizado_em": "2026-12-21",
+   "banca": "Instituto Quadrix",
+   "cargo": "Analista em Educação Física",
+   "data_prova": "2027-03-07",
+   "escolaridade": "Superior em Educação Física com registro no CREF",
+   "esfera": "federal",
+   "estrutura_prova": {
+    "alternativas": 2,
+    "fonte_estrutura": "edital_atual",
+    "formato": "certo_errado",
+    "materias": [
+     {
+      "minimo": 10,
+      "nome": "Conhecimentos Básicos",
+      "peso": 1,
+      "pool": "confef-basicos",
+      "questoes": 40
+     },
+     {
+      "minimo": 8,
+      "nome": "Conhecimentos Complementares",
+      "peso": 1,
+      "pool": "confef-complementares",
+      "questoes": 30
+     },
+     {
+      "minimo": 12,
+      "nome": "Conhecimentos Específicos",
+      "peso": 1,
+      "pool": "confef-especificos",
+      "questoes": 50
+     }
+    ],
+    "nota_minima_total": 34,
+    "penalidade_erro": 1,
+    "tempo_minutos": 240,
+    "total_questoes": 120
+   },
+   "id": "confef-analista-educacao-fisica-2026",
+   "inscricoes_fim": "2027-01-11",
+   "inscricoes_inicio": "2026-12-02",
+   "link_edital": "https://www.quadrix.org.br",
+   "observacao": "Prova de 120 itens certo/errado (acerto +1, erro -1, branco 0) + discursiva, 4 horas no total. Mínimos do edital: 10 pontos em Básicos, 8 em Complementares, 12 em Específicos e 34 no total. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Legislação e Ética na Administração Pública, incluindo normas do Sistema CONFEF/CREFs.",
+   "orgao": "Conselho Federal de Educação Física (Confef)",
+   "palavras_chave": "confef cref conselho educacao fisica analista",
+   "salario": "R$ 9.350,00 + benefícios (CLT, Brasília)",
+   "sigla": "Confef",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 70,00",
+   "uf": "DF",
+   "vagas": "2 imediatas + 58 cadastro de reserva"
+  },
+  {
+   "area": "Previdência",
+   "atualizado_em": "2026-12-21",
+   "banca": "Fundação Carlos Chagas (FCC)",
+   "cargo": "Técnico Previdenciário",
+   "data_prova": "2027-04-11",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "estadual",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Conhecimentos Gerais (MA)",
+      "peso": 1,
+      "questoes": 20
+     },
+     {
+      "nome": "Conhecimentos Específicos (IPREV-MA)",
+      "peso": 2,
+      "questoes": 30
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 50
+   },
+   "id": "unificado-ma-iprev-tecnico-2026",
+   "inscricoes_fim": "2027-02-04",
+   "inscricoes_inicio": "2027-01-05",
+   "link_edital": "https://www.concursosfcc.com.br",
+   "observacao": "ATENÇÃO: concurso suspenso por decisão do TCE-MA em 11/12/2026; inscrições e datas do edital estão suspensas até nova deliberação. Estrutura conforme o edital publicado.",
+   "orgao": "Governo do Maranhão — IPREV (Concurso Unificado, 2º edital)",
+   "palavras_chave": "iprev maranhao unificado previdencia tecnico",
+   "salario": "R$ 2.507,00 (30h)",
+   "sigla": "IPREV-MA",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 60,00",
+   "uf": "MA",
+   "vagas": "13 + cadastro de reserva"
+  },
+  {
+   "area": "Bancária",
+   "atualizado_em": "2026-12-21",
+   "banca": "A definir (último edital: Cesgranrio)",
+   "cargo": "Escriturário — Agente Comercial",
+   "data_prova": null,
+   "escolaridade": "Ensino médio completo",
+   "esfera": "federal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "ultimo_edital",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1.5,
+      "questoes": 10
+     },
+     {
+      "nome": "Língua Inglesa",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Matemática",
+      "peso": 1.5,
+      "questoes": 5
+     },
+     {
+      "nome": "Atualidades do Mercado Financeiro",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Matemática Financeira",
+      "peso": 1.5,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Bancários",
+      "peso": 1.5,
+      "questoes": 10
+     },
+     {
+      "nome": "Informática",
+      "peso": 1.5,
+      "questoes": 15
+     },
+     {
+      "nome": "Vendas e Negociação",
+      "peso": 1.5,
+      "questoes": 15
+     }
+    ],
+    "tempo_minutos": 300,
+    "total_questoes": 70
+   },
+   "id": "banco-do-brasil-agente-comercial-previsto",
+   "inscricoes_fim": null,
+   "inscricoes_inicio": null,
+   "link_edital": "https://www.bb.com.br",
+   "observacao": "Sem edital nem previsão oficial confirmada; estrutura é previsão pelo último edital (2022, prova em 2023), que também tinha redação eliminatória. Prova de 5 horas no total.",
+   "orgao": "Banco do Brasil",
+   "palavras_chave": "bb banco brasil agente comercial escriturario bancario",
+   "salario": "R$ 4.314,69 após 90 dias + benefícios (referência jan/2026)",
+   "sigla": "BB",
+   "situacao": "previsto",
+   "taxa": "A definir (último edital: R$ 50,00)",
+   "uf": "BR",
+   "vagas": "A definir"
+  },
+  {
+   "area": "Previdência",
+   "atualizado_em": "2026-12-21",
+   "banca": "A definir (último edital: Cebraspe)",
+   "cargo": "Técnico do Seguro Social",
+   "data_prova": null,
+   "escolaridade": "Ensino médio completo (último edital)",
+   "esfera": "federal",
+   "estrutura_prova": {
+    "alternativas": 2,
+    "fonte_estrutura": "ultimo_edital",
+    "formato": "certo_errado",
+    "materias": [
+     {
+      "minimo": 10,
+      "nome": "Conhecimentos Básicos",
+      "peso": 1,
+      "pool": "inss-basicos",
+      "questoes": 50
+     },
+     {
+      "minimo": 21,
+      "nome": "Seguridade Social",
+      "peso": 1,
+      "pool": "inss-seguridade",
+      "questoes": 70
+     }
+    ],
+    "nota_minima_total": 36,
+    "penalidade_erro": 1,
+    "tempo_minutos": 210,
+    "total_questoes": 120
+   },
+   "id": "inss-tecnico-previsto",
+   "inscricoes_fim": null,
+   "inscricoes_inicio": null,
+   "link_edital": "https://www.gov.br/inss",
+   "observacao": "Pedido feito, ainda sem autorização do governo; previsão de decisão em 2027. Estrutura é previsão pelo último edital (2022, Cebraspe): 120 itens certo/errado em 3h30 (acerto +1, erro -1, branco 0). Mínimos do último edital: 10 pontos em Básicos, 21 em Seguridade Social e 36 no total.",
+   "orgao": "Instituto Nacional do Seguro Social (INSS)",
+   "palavras_chave": "inss previdencia social tecnico seguro social",
+   "salario": "A definir no edital",
+   "sigla": "INSS",
+   "situacao": "previsto",
+   "taxa": "A definir (último edital: R$ 85,00)",
+   "uf": "BR",
+   "vagas": "Pedido de 8.501 vagas, sem autorização"
+  },
+  {
+   "area": "Segurança pública",
+   "atualizado_em": "2026-12-22",
+   "banca": "Fadesp",
+   "cargo": "Guarda Municipal",
+   "data_prova": "2027-01-24",
+   "escolaridade": "Ensino médio completo (CNH AB na posse)",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 2,
+      "questoes": 5
+     },
+     {
+      "nome": "Matemática",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Informática",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Gerais",
+      "peso": 2,
+      "questoes": 10
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 4,
+      "questoes": 15
+     }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 40
+   },
+   "id": "guarda-municipal-maraba-pa-2026",
+   "inscricoes_fim": "2026-12-28",
+   "inscricoes_inicio": "2026-11-17",
+   "link_edital": "https://portalfadesp.org.br/?page_id=28663",
+   "observacao": "Concurso público efetivo municipal. Prova objetiva de 40 questões (100 pontos, mínimo 60); depois há teste físico, avaliação psicológica e curso de formação. Conhecimentos do Município e Específicos ainda sem banco próprio: simulado parcial.",
+   "orgao": "Prefeitura de Marabá — Guarda Municipal",
+   "palavras_chave": "guarda municipal maraba gcm",
+   "salario": "R$ 2.076,40 + vantagens",
+   "sigla": "Guarda Marabá",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 115,00",
+   "uf": "PA",
+   "vagas": "60 imediatas + 67 cadastro de reserva"
+  },
+  {
+   "area": "Educação",
+   "atualizado_em": "2026-12-22",
+   "banca": "FGV",
+   "cargo": "Professor de Educação Física",
+   "data_prova": "2027-05-16",
+   "escolaridade": "Superior — licenciatura em Educação Física",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 20
+     },
+     {
+      "nome": "Raciocínio Lógico",
+      "peso": 1,
+      "questoes": 7
+     },
+     {
+      "nome": "Informática",
+      "peso": 1,
+      "questoes": 7
+     },
+     {
+      "nome": "Conhecimentos Gerais",
+      "peso": 1,
+      "questoes": 6
+     },
+     {
+      "nome": "Educação Física",
+      "peso": 1,
+      "questoes": 30
+     }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 70
+   },
+   "id": "prefeitura-parintins-am-professor-ef-2026",
+   "inscricoes_fim": "2027-01-21",
+   "inscricoes_inicio": "2026-12-21",
+   "link_edital": "https://conhecimento.fgv.br/concursos/prefparintins",
+   "observacao": "Concurso público efetivo municipal. Prova de nível superior com 70 questões; mínimo de 50% em cada parte e sem zerar disciplina. História/Geografia/Legislação de Parintins entra como Conhecimentos Gerais no simulado.",
+   "orgao": "Prefeitura de Parintins",
+   "palavras_chave": "parintins professor educacao fisica prefeitura",
+   "salario": "R$ 2.565,31 (20h)",
+   "sigla": "Parintins",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 130,00",
+   "uf": "AM",
+   "vagas": "4 (Educação Física, de 301 no total) + cadastro de reserva"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2026-12-22",
+   "banca": "ITAME",
+   "cargo": "Auxiliar Administrativo",
+   "data_prova": "2027-03-14",
+   "escolaridade": "Ensino médio",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 15
+     },
+     {
+      "nome": "Matemática",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 2.5,
+      "questoes": 10
+     },
+     {
+      "nome": "Conhecimentos Gerais",
+      "peso": 2,
+      "questoes": 5
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 40
+   },
+   "id": "prefeitura-campo-limpo-go-auxiliar-administrativo-2026",
+   "inscricoes_fim": "2027-01-21",
+   "inscricoes_inicio": "2026-12-21",
+   "link_edital": "https://www.itame.com.br",
+   "observacao": "Concurso público efetivo municipal (Prefeitura e Câmara). Prova de nível médio com 40 questões e 4 alternativas no edital; o banco do app tem 5 alternativas. Específicos e Legislação ainda sem banco próprio: simulado parcial.",
+   "orgao": "Prefeitura de Campo Limpo de Goiás",
+   "palavras_chave": "campo limpo goias auxiliar administrativo prefeitura",
+   "salario": "R$ 1.621,00",
+   "sigla": "Campo Limpo",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 100,00",
+   "uf": "GO",
+   "vagas": "5 (de 105 no total) + cadastro de reserva"
+  },
+  {
+   "area": "Educação",
+   "atualizado_em": "2026-12-22",
+   "banca": "Fundação Aroeira",
+   "cargo": "Professor de Educação Física",
+   "data_prova": "2027-04-04",
+   "escolaridade": "Superior — licenciatura em Educação Física",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 2,
+      "questoes": 10
+     },
+     {
+      "nome": "Matemática",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Gerais",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Educação Física",
+      "peso": 2,
+      "questoes": 20
+     }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 40
+   },
+   "id": "prefeitura-silvania-go-professor-ef-2026",
+   "inscricoes_fim": "2027-03-04",
+   "inscricoes_inicio": "2027-02-10",
+   "link_edital": "https://www.aroeira.org.br",
+   "observacao": "Concurso público efetivo municipal, edital publicado; inscrições de 10/02 a 04/03/2027. Prova objetiva de 40 questões com 4 alternativas no edital (banco do app tem 5), mais redação e títulos para professor.",
+   "orgao": "Prefeitura de Silvânia",
+   "palavras_chave": "silvania professor educacao fisica prefeitura",
+   "salario": "R$ 3.847,97",
+   "sigla": "Silvânia",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 170,00",
+   "uf": "GO",
+   "vagas": "4 + 12 cadastro de reserva (de 261 no total)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2026-12-22",
+   "banca": "UNIOESTE/COGEPS",
+   "cargo": "Agente Administrativo",
+   "data_prova": "2027-02-28",
+   "escolaridade": "Ensino médio",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Matemática",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Informática",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Gerais",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 1,
+      "questoes": 15
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 35
+   },
+   "id": "prefeitura-jesuitas-pr-agente-administrativo-2026",
+   "inscricoes_fim": "2027-02-03",
+   "inscricoes_inicio": "2026-12-21",
+   "link_edital": "https://concursos.unioeste.br/concursos/publicacoes/PREFEITURA MUNICIPAL DE JESUÍTAS/181",
+   "observacao": "Concurso público efetivo municipal. Prova de nível médio com 35 questões e 4 alternativas no edital (banco do app tem 5). Conhecimentos Específicos ainda sem banco próprio: simulado parcial.",
+   "orgao": "Prefeitura de Jesuítas",
+   "palavras_chave": "jesuitas agente administrativo prefeitura",
+   "salario": "R$ 2.732,05 + auxílio-alimentação de R$ 300,00",
+   "sigla": "Jesuítas",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 100,00",
+   "uf": "PR",
+   "vagas": "3 (de 34 no total) + cadastro de reserva"
+  },
+  {
+   "area": "Educação",
+   "atualizado_em": "2026-12-22",
+   "banca": "IBAM",
+   "cargo": "Professor de Educação Física",
+   "data_prova": "2027-03-07",
+   "escolaridade": "Superior em Educação Física + CREF ativo",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Legislação Esportiva e Profissional",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Gestão de Sala de Aula",
+      "peso": 2,
+      "questoes": 15
+     },
+     {
+      "nome": "Educação Física",
+      "peso": 2,
+      "questoes": 25
+     }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 60
+   },
+   "id": "prefeitura-guarulhos-sp-professor-ef-2026",
+   "inscricoes_fim": "2027-01-21",
+   "inscricoes_inicio": "2026-12-19",
+   "link_edital": "https://www.ibamsp-concursos.org.br",
+   "observacao": "Concurso público efetivo municipal. Prova de 60 questões (100 pontos, mínimo 50% sem zerar área), mais títulos. Legislação Esportiva ainda sem banco próprio e Pedagogia do Esporte entra como Gestão de Sala de Aula: simulado parcial.",
+   "orgao": "Prefeitura de Guarulhos",
+   "palavras_chave": "guarulhos professor educacao fisica prefeitura",
+   "salario": "R$ 5.362,53 (40h) + benefícios",
+   "sigla": "Guarulhos",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 120,00",
+   "uf": "SP",
+   "vagas": "10 + cadastro de reserva"
+  },
+  {
+   "area": "Marinha Mercante",
+   "atualizado_em": "2026-12-22",
+   "banca": "Marinha do Brasil (CIABA)",
+   "cargo": "PREPOM CFAQ-MOM — Moço de Máquinas",
+   "data_prova": "2027-02-28",
+   "escolaridade": "9º ano do Ensino Fundamental completo + 18 anos até a matrícula",
+   "esfera": "federal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "ultimo_edital",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 20
+     },
+     {
+      "nome": "Matemática",
+      "peso": 1,
+      "questoes": 20
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 40
+   },
+   "id": "prepom-cfaq-mom-ciaba-belem-pa-2027",
+   "inscricoes_fim": "2027-01-29",
+   "inscricoes_inicio": "2027-01-18",
+   "link_edital": "https://www.marinha.mil.br/ciaba/",
+   "observacao": "Processo seletivo para curso de aquaviário do PREPOM-Aquaviários 2027 (1º semestre), não é concurso para cargo efetivo: a aprovação dá vaga no curso gratuito da Marinha e, após o estágio embarcado, acesso à CIR. Seleção com prova de Português e Matemática e Teste de Suficiência Física (nadar 25 m e flutuar 10 min sem apoio). Edital do CIABA publicado em 21/12/2026, inscrições de 18 a 29/01/2027, exame de conhecimentos em 28/02/2027. Prova em nível do 9º ano; estrutura de 40 questões (20 Português + 20 Matemática) pelo padrão dos editais anteriores do CIABA — confirme no edital. Banco do app pode estar acima do nível da prova.",
+   "orgao": "CIABA — Centro de Instrução Almirante Braz de Aguiar (Belém)",
+   "palavras_chave": "prepom marinha mercante aquaviario cfaq caaq moco marinheiro ciaba belem",
+   "salario": "Curso gratuito (sem remuneração)",
+   "sigla": "PREPOM",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 8,00",
+   "uf": "PA",
+   "vagas": "120 vagas (4 turmas de 30: 60 para 2027 e 60 para 2028)"
+  },
+  {
+   "area": "Marinha Mercante",
+   "atualizado_em": "2026-12-22",
+   "banca": "Marinha do Brasil (CIABA)",
+   "cargo": "PREPOM CFAQ-MFM — Marinheiro Fluvial de Máquinas",
+   "data_prova": "2027-02-28",
+   "escolaridade": "9º ano do Ensino Fundamental completo + 18 anos até a matrícula",
+   "esfera": "federal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "ultimo_edital",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 20
+     },
+     {
+      "nome": "Matemática",
+      "peso": 1,
+      "questoes": 20
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 40
+   },
+   "id": "prepom-cfaq-mfm-ciaba-belem-pa-2027",
+   "inscricoes_fim": "2027-01-29",
+   "inscricoes_inicio": "2027-01-18",
+   "link_edital": "https://www.marinha.mil.br/ciaba/",
+   "observacao": "Processo seletivo para curso de aquaviário do PREPOM-Aquaviários 2027 (1º semestre), não é concurso para cargo efetivo: a aprovação dá vaga no curso gratuito da Marinha e, após o estágio embarcado, acesso à CIR. Seleção com prova de Português e Matemática e Teste de Suficiência Física (nadar 25 m e flutuar 10 min sem apoio). Edital do CIABA publicado em 21/12/2026 (mesmo processo do CFAQ-MOM), inscrições de 18 a 29/01/2027, exame em 28/02/2027. Prova em nível do 9º ano; estrutura de 40 questões (20+20) pelo padrão dos editais anteriores — confirme no edital.",
+   "orgao": "CIABA — Centro de Instrução Almirante Braz de Aguiar (Belém)",
+   "palavras_chave": "prepom marinha mercante aquaviario cfaq caaq moco marinheiro ciaba belem",
+   "salario": "Curso gratuito (sem remuneração)",
+   "sigla": "PREPOM",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 8,00",
+   "uf": "PA",
+   "vagas": "120 vagas (4 turmas de 30: 60 para 2027 e 60 para 2028)"
+  },
+  {
+   "area": "Marinha Mercante",
+   "atualizado_em": "2026-12-22",
+   "banca": "Marinha do Brasil (CPAOR)",
+   "cargo": "PREPOM CFAQ-MOC — Moço de Convés",
+   "escolaridade": "9º ano do Ensino Fundamental completo + 18 anos até a matrícula",
+   "esfera": "federal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "ultimo_edital",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 20
+     },
+     {
+      "nome": "Matemática",
+      "peso": 1,
+      "questoes": 20
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 40
+   },
+   "id": "prepom-cfaq-moc-cpaor-belem-pa-2027",
+   "inscricoes_fim": "2027-03-12",
+   "inscricoes_inicio": "2027-03-08",
+   "link_edital": "https://www.marinha.mil.br/dpc/cursos-prepom",
+   "observacao": "Processo seletivo para curso de aquaviário do PREPOM-Aquaviários 2027 (1º semestre), não é concurso para cargo efetivo: a aprovação dá vaga no curso gratuito da Marinha e, após o estágio embarcado, acesso à CIR. Seleção com prova de Português e Matemática e Teste de Suficiência Física (nadar 25 m e flutuar 10 min sem apoio). Turma prevista no PREPOM-Aquaviários 2027/1 com inscrições programadas de 08 a 12/03/2027 na CPAOR (Belém); o edital da Capitania ainda vai confirmar datas, taxa, documentos e estrutura da prova (padrão: 40 questões, 20 Português + 20 Matemática, nível 9º ano).",
+   "orgao": "Capitania dos Portos da Amazônia Oriental — CPAOR (Belém)",
+   "palavras_chave": "prepom marinha mercante aquaviario cfaq caaq moco marinheiro cpaor belem",
+   "salario": "Curso gratuito (sem remuneração)",
+   "sigla": "PREPOM",
+   "situacao": "previsto",
+   "taxa": "A definir no edital da Capitania",
+   "uf": "PA",
+   "vagas": "30 vagas (1 turma)"
+  },
+  {
+   "area": "Marinha Mercante",
+   "atualizado_em": "2026-12-22",
+   "banca": "Marinha do Brasil (CPAOR)",
+   "cargo": "PREPOM CFAQ-MFC — Marinheiro Fluvial de Convés",
+   "escolaridade": "9º ano do Ensino Fundamental completo + 18 anos até a matrícula",
+   "esfera": "federal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "ultimo_edital",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 20
+     },
+     {
+      "nome": "Matemática",
+      "peso": 1,
+      "questoes": 20
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 40
+   },
+   "id": "prepom-cfaq-mfc-cpaor-belem-pa-2027",
+   "inscricoes_fim": "2027-03-12",
+   "inscricoes_inicio": "2027-03-08",
+   "link_edital": "https://www.marinha.mil.br/dpc/cursos-prepom",
+   "observacao": "Processo seletivo para curso de aquaviário do PREPOM-Aquaviários 2027 (1º semestre), não é concurso para cargo efetivo: a aprovação dá vaga no curso gratuito da Marinha e, após o estágio embarcado, acesso à CIR. Seleção com prova de Português e Matemática e Teste de Suficiência Física (nadar 25 m e flutuar 10 min sem apoio). Turma prevista no PREPOM-Aquaviários 2027/1 com inscrições programadas de 08 a 12/03/2027 na CPAOR (Belém); edital da Capitania confirma datas, taxa e estrutura (padrão: 40 questões, 20+20, nível 9º ano).",
+   "orgao": "Capitania dos Portos da Amazônia Oriental — CPAOR (Belém)",
+   "palavras_chave": "prepom marinha mercante aquaviario cfaq caaq moco marinheiro cpaor belem",
+   "salario": "Curso gratuito (sem remuneração)",
+   "sigla": "PREPOM",
+   "situacao": "previsto",
+   "taxa": "A definir no edital da Capitania",
+   "uf": "PA",
+   "vagas": "30 vagas (1 turma)"
+  },
+  {
+   "area": "Marinha Mercante",
+   "atualizado_em": "2026-12-22",
+   "banca": "Marinha do Brasil (CFS)",
+   "cargo": "PREPOM CAAQ-CTS — Cozinheiro, Taifeiro e Saúde",
+   "escolaridade": "Ensino Fundamental completo (conferir exigências no edital)",
+   "esfera": "federal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "ultimo_edital",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 20
+     },
+     {
+      "nome": "Matemática",
+      "peso": 1,
+      "questoes": 20
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 40
+   },
+   "id": "prepom-caaq-cts-santarem-pa-2027",
+   "inscricoes_fim": "2027-03-15",
+   "inscricoes_inicio": "2027-02-11",
+   "link_edital": "https://www.marinha.mil.br/dpc/cursos-prepom",
+   "observacao": "Processo seletivo para curso de aquaviário do PREPOM-Aquaviários 2027 (1º semestre), não é concurso para cargo efetivo: a aprovação dá vaga no curso gratuito da Marinha e, após o estágio embarcado, acesso à CIR. Seleção com prova de Português e Matemática e Teste de Suficiência Física (nadar 25 m e flutuar 10 min sem apoio). Turma prevista no PREPOM-Aquaviários 2027/1 em Santarém/PA, inscrições programadas de 11/02 a 15/03/2027; não há turma de CTS em Belém neste semestre. Edital da Capitania confirma requisitos (formação na área), taxa e estrutura (padrão: 40 questões, 20+20).",
+   "orgao": "Capitania Fluvial de Santarém — CFS (Santarém)",
+   "palavras_chave": "prepom marinha mercante aquaviario cfaq caaq moco marinheiro santarem",
+   "salario": "Curso gratuito (sem remuneração)",
+   "sigla": "PREPOM",
+   "situacao": "previsto",
+   "taxa": "A definir no edital da Capitania",
+   "uf": "PA",
+   "vagas": "30 vagas (1 turma)"
+  },
+  {
+   "area": "Marinha Mercante",
+   "atualizado_em": "2026-12-22",
+   "banca": "Marinha do Brasil (CIAGA)",
+   "cargo": "PREPOM CFAQ-MOM — Moço de Máquinas",
+   "data_prova": "2027-03-07",
+   "escolaridade": "9º ano do Ensino Fundamental completo + 18 anos até a matrícula",
+   "esfera": "federal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "ultimo_edital",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 20
+     },
+     {
+      "nome": "Matemática",
+      "peso": 1,
+      "questoes": 20
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 40
+   },
+   "id": "prepom-cfaq-mom-ciaga-rj-2027",
+   "inscricoes_fim": "2027-01-14",
+   "inscricoes_inicio": "2027-01-08",
+   "link_edital": "https://www.marinha.mil.br/ciaga/",
+   "observacao": "Processo seletivo para curso de aquaviário do PREPOM-Aquaviários 2027 (1º semestre), não é concurso para cargo efetivo: a aprovação dá vaga no curso gratuito da Marinha e, após o estágio embarcado, acesso à CIR. Seleção com prova de Português e Matemática e Teste de Suficiência Física (nadar 25 m e flutuar 10 min sem apoio). Edital CFAQ-MOM-01/2027 publicado: inscrições de 08 a 14/01/2027 pela internet, taxa de R$ 85,00 (pagamento até 15/01), exame de conhecimentos em 07/03/2027 das 10h às 13h no Rio de Janeiro. Estrutura de 40 questões (20+20) pelo padrão dos editais anteriores — confirme no edital.",
+   "orgao": "CIAGA — Centro de Instrução Almirante Graça Aranha (Rio de Janeiro)",
+   "palavras_chave": "prepom marinha mercante aquaviario cfaq caaq moco marinheiro ciaga rio janeiro",
+   "salario": "Curso gratuito (sem remuneração)",
+   "sigla": "PREPOM",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 85,00",
+   "uf": "RJ",
+   "vagas": "50 vagas (1 turma)"
+  },
+  {
+   "area": "Marinha Mercante",
+   "atualizado_em": "2026-12-22",
+   "banca": "Marinha do Brasil (CIAGA)",
+   "cargo": "PREPOM CAAQ-ELT — Eletricista",
+   "escolaridade": "Curso técnico de nível médio na área elétrica + 18 anos até a matrícula",
+   "esfera": "federal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "ultimo_edital",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Matemática",
+      "peso": 1,
+      "questoes": 10
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 20
+   },
+   "id": "prepom-caaq-elt-ciaga-rj-2027",
+   "inscricoes_fim": "2027-01-18",
+   "inscricoes_inicio": "2027-01-11",
+   "link_edital": "https://www.marinha.mil.br/dpc/cursos-prepom",
+   "observacao": "Processo seletivo para curso de aquaviário do PREPOM-Aquaviários 2027 (1º semestre), não é concurso para cargo efetivo: a aprovação dá vaga no curso gratuito da Marinha e, após o estágio embarcado, acesso à CIR. Seleção com prova de Português e Matemática e Teste de Suficiência Física (nadar 25 m e flutuar 10 min sem apoio). Turma prevista no PREPOM-Aquaviários 2027/1 no CIAGA (Rio), inscrições programadas de 11 a 18/01/2027; edital do CIAGA confirma requisitos, taxa e estrutura. Prova de Português e Matemática em nível do Ensino Médio, padrão de 20 questões (10+10) dos editais anteriores.",
+   "orgao": "CIAGA — Centro de Instrução Almirante Graça Aranha (Rio de Janeiro)",
+   "palavras_chave": "prepom marinha mercante aquaviario cfaq caaq moco marinheiro ciaga rio janeiro",
+   "salario": "Curso gratuito (sem remuneração)",
+   "sigla": "PREPOM",
+   "situacao": "previsto",
+   "taxa": "A definir no edital do CIAGA",
+   "uf": "RJ",
+   "vagas": "30 vagas (1 turma)"
+  },
+  {
+   "area": "Marinha Mercante",
+   "atualizado_em": "2026-12-22",
+   "banca": "Marinha do Brasil (CIAGA)",
+   "cargo": "PREPOM CAAQ-CDM — Condutor de Máquinas",
+   "escolaridade": "Curso técnico de nível médio na área mecânica + 18 anos até a matrícula",
+   "esfera": "federal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "ultimo_edital",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Matemática",
+      "peso": 1,
+      "questoes": 10
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 20
+   },
+   "id": "prepom-caaq-cdm-ciaga-rj-2027",
+   "inscricoes_fim": "2027-01-18",
+   "inscricoes_inicio": "2027-01-11",
+   "link_edital": "https://www.marinha.mil.br/dpc/cursos-prepom",
+   "observacao": "Processo seletivo para curso de aquaviário do PREPOM-Aquaviários 2027 (1º semestre), não é concurso para cargo efetivo: a aprovação dá vaga no curso gratuito da Marinha e, após o estágio embarcado, acesso à CIR. Seleção com prova de Português e Matemática e Teste de Suficiência Física (nadar 25 m e flutuar 10 min sem apoio). Turma prevista no PREPOM-Aquaviários 2027/1 no CIAGA (Rio), inscrições programadas de 11 a 18/01/2027; edital do CIAGA confirma requisitos, taxa e estrutura. Prova de Português e Matemática em nível do Ensino Médio, padrão de 20 questões (10+10) dos editais anteriores.",
+   "orgao": "CIAGA — Centro de Instrução Almirante Graça Aranha (Rio de Janeiro)",
+   "palavras_chave": "prepom marinha mercante aquaviario cfaq caaq moco marinheiro ciaga rio janeiro",
+   "salario": "Curso gratuito (sem remuneração)",
+   "sigla": "PREPOM",
+   "situacao": "previsto",
+   "taxa": "A definir no edital do CIAGA",
+   "uf": "RJ",
+   "vagas": "30 vagas (1 turma)"
+  },
+  {
+   "area": "Regulação e proteção de dados",
+   "atualizado_em": "2026-12-22",
+   "banca": "Cebraspe",
+   "cargo": "Especialista em Regulação de Proteção de Dados — Dados e Regulação",
+   "data_prova": "2027-04-18",
+   "escolaridade": "Superior em qualquer área",
+   "esfera": "federal",
+   "estrutura_prova": {
+    "alternativas": 2,
+    "fonte_estrutura": "edital_atual",
+    "formato": "certo_errado",
+    "materias": [
+     {
+      "minimo": 10,
+      "nome": "Conhecimentos Básicos",
+      "peso": 1,
+      "pool": "anpd-basicos",
+      "questoes": 50
+     },
+     {
+      "minimo": 21,
+      "nome": "Conhecimentos Específicos",
+      "peso": 1,
+      "pool": "anpd-especificos-dados",
+      "questoes": 70
+     }
+    ],
+    "nota_minima_total": 36,
+    "penalidade_erro": 1,
+    "tempo_minutos": 300,
+    "total_questoes": 120
+   },
+   "id": "anpd-especialista-dados-regulacao-2026",
+   "inscricoes_fim": "2027-01-25",
+   "inscricoes_inicio": "2026-12-28",
+   "link_edital": "https://www.cebraspe.org.br/concursos/anpd_26",
+   "observacao": "Primeiro concurso da ANPD (Edital nº 1, de 18/12/2026, DOU 21/12/2026). Objetiva certo/errado: 50 básicos + 70 específicos, erro anula acerto, mínimos 10/21/36; no mesmo dia, discursiva (redação + questão, 40 pontos) — tempo total de 5h. Lotação em Brasília/DF, provas nas 27 capitais. Banco de itens específicos em ampliação: o simulado sai parcial e avisado.",
+   "orgao": "Agência Nacional de Proteção de Dados (ANPD)",
+   "palavras_chave": "anpd lgpd protecao dados agencia reguladora especialista regulacao dados estatistica ciencia dados inteligencia artificial",
+   "salario": "R$ 17.726,42",
+   "sigla": "ANPD",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 160,00",
+   "uf": "BR",
+   "vagas": "10 imediatas + cadastro de reserva (limite de 66 aprovados)"
+  },
+  {
+   "area": "Regulação e proteção de dados",
+   "atualizado_em": "2026-12-22",
+   "banca": "Cebraspe",
+   "cargo": "Especialista em Regulação de Proteção de Dados — Direito",
+   "data_prova": "2027-04-18",
+   "escolaridade": "Superior em Direito",
+   "esfera": "federal",
+   "estrutura_prova": {
+    "alternativas": 2,
+    "fonte_estrutura": "edital_atual",
+    "formato": "certo_errado",
+    "materias": [
+     {
+      "minimo": 10,
+      "nome": "Conhecimentos Básicos",
+      "peso": 1,
+      "pool": "anpd-basicos",
+      "questoes": 50
+     },
+     {
+      "minimo": 21,
+      "nome": "Conhecimentos Específicos",
+      "peso": 1,
+      "pool": "anpd-especificos-direito",
+      "questoes": 70
+     }
+    ],
+    "nota_minima_total": 36,
+    "penalidade_erro": 1,
+    "tempo_minutos": 300,
+    "total_questoes": 120
+   },
+   "id": "anpd-especialista-direito-2026",
+   "inscricoes_fim": "2027-01-25",
+   "inscricoes_inicio": "2026-12-28",
+   "link_edital": "https://www.cebraspe.org.br/concursos/anpd_26",
+   "observacao": "Primeiro concurso da ANPD (Edital nº 1, de 18/12/2026, DOU 21/12/2026). Objetiva certo/errado: 50 básicos + 70 específicos, erro anula acerto, mínimos 10/21/36; no mesmo dia, discursiva (redação + questão, 40 pontos) — tempo total de 5h. Lotação em Brasília/DF, provas nas 27 capitais. Banco de itens específicos em ampliação: o simulado sai parcial e avisado.",
+   "orgao": "Agência Nacional de Proteção de Dados (ANPD)",
+   "palavras_chave": "anpd lgpd protecao dados agencia reguladora especialista regulacao direito juridico digital",
+   "salario": "R$ 17.726,42",
+   "sigla": "ANPD",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 160,00",
+   "uf": "BR",
+   "vagas": "25 imediatas + cadastro de reserva (limite de 117 aprovados)"
+  },
+  {
+   "area": "Regulação e proteção de dados",
+   "atualizado_em": "2026-12-22",
+   "banca": "Cebraspe",
+   "cargo": "Especialista em Regulação de Proteção de Dados — Qualquer Formação",
+   "data_prova": "2027-04-18",
+   "escolaridade": "Superior em qualquer área",
+   "esfera": "federal",
+   "estrutura_prova": {
+    "alternativas": 2,
+    "fonte_estrutura": "edital_atual",
+    "formato": "certo_errado",
+    "materias": [
+     {
+      "minimo": 10,
+      "nome": "Conhecimentos Básicos",
+      "peso": 1,
+      "pool": "anpd-basicos",
+      "questoes": 50
+     },
+     {
+      "minimo": 21,
+      "nome": "Conhecimentos Específicos",
+      "peso": 1,
+      "pool": "anpd-especificos-geral",
+      "questoes": 70
+     }
+    ],
+    "nota_minima_total": 36,
+    "penalidade_erro": 1,
+    "tempo_minutos": 300,
+    "total_questoes": 120
+   },
+   "id": "anpd-especialista-qualquer-formacao-2026",
+   "inscricoes_fim": "2027-01-25",
+   "inscricoes_inicio": "2026-12-28",
+   "link_edital": "https://www.cebraspe.org.br/concursos/anpd_26",
+   "observacao": "Primeiro concurso da ANPD (Edital nº 1, de 18/12/2026, DOU 21/12/2026). Objetiva certo/errado: 50 básicos + 70 específicos, erro anula acerto, mínimos 10/21/36; no mesmo dia, discursiva (redação + questão, 40 pontos) — tempo total de 5h. Lotação em Brasília/DF, provas nas 27 capitais. Banco de itens específicos em ampliação: o simulado sai parcial e avisado.",
+   "orgao": "Agência Nacional de Proteção de Dados (ANPD)",
+   "palavras_chave": "anpd lgpd protecao dados agencia reguladora especialista regulacao qualquer formacao geral gestao",
+   "salario": "R$ 17.726,42",
+   "sigla": "ANPD",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 160,00",
+   "uf": "BR",
+   "vagas": "10 imediatas + cadastro de reserva (limite de 62 aprovados)"
+  },
+  {
+   "area": "Regulação e proteção de dados",
+   "atualizado_em": "2026-12-22",
+   "banca": "Cebraspe",
+   "cargo": "Especialista em Regulação de Proteção de Dados — Tecnologia da Informação",
+   "data_prova": "2027-04-18",
+   "escolaridade": "Superior em Computação/TI/Ciência de Dados",
+   "esfera": "federal",
+   "estrutura_prova": {
+    "alternativas": 2,
+    "fonte_estrutura": "edital_atual",
+    "formato": "certo_errado",
+    "materias": [
+     {
+      "minimo": 10,
+      "nome": "Conhecimentos Básicos",
+      "peso": 1,
+      "pool": "anpd-basicos",
+      "questoes": 50
+     },
+     {
+      "minimo": 21,
+      "nome": "Conhecimentos Específicos",
+      "peso": 1,
+      "pool": "anpd-especificos-ti",
+      "questoes": 70
+     }
+    ],
+    "nota_minima_total": 36,
+    "penalidade_erro": 1,
+    "tempo_minutos": 300,
+    "total_questoes": 120
+   },
+   "id": "anpd-especialista-ti-2026",
+   "inscricoes_fim": "2027-01-25",
+   "inscricoes_inicio": "2026-12-28",
+   "link_edital": "https://www.cebraspe.org.br/concursos/anpd_26",
+   "observacao": "Primeiro concurso da ANPD (Edital nº 1, de 18/12/2026, DOU 21/12/2026). Objetiva certo/errado: 50 básicos + 70 específicos, erro anula acerto, mínimos 10/21/36; no mesmo dia, discursiva (redação + questão, 40 pontos) — tempo total de 5h. Lotação em Brasília/DF, provas nas 27 capitais. Banco de itens específicos em ampliação: o simulado sai parcial e avisado.",
+   "orgao": "Agência Nacional de Proteção de Dados (ANPD)",
+   "palavras_chave": "anpd lgpd protecao dados agencia reguladora especialista regulacao ti tecnologia informacao computacao",
+   "salario": "R$ 17.726,42",
+   "sigla": "ANPD",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 160,00",
+   "uf": "BR",
+   "vagas": "5 imediatas + cadastro de reserva (limite de 41 aprovados)"
+  },
+  {
+   "area": "Educação",
+   "atualizado_em": "2026-12-23",
+   "banca": "Instituto Quadrix",
+   "cargo": "Professor de Educação Básica — Educação Física",
+   "data_prova": "2027-05-16",
+   "escolaridade": "Superior — licenciatura em Educação Física, com registro no CREF",
+   "esfera": "estadual",
+   "estrutura_prova": {
+    "alternativas": 2,
+    "fonte_estrutura": "edital_atual",
+    "formato": "certo_errado",
+    "materias": [
+     {
+      "minimo": 8,
+      "nome": "Conhecimentos Básicos",
+      "peso": 1,
+      "pool": "confef-basicos",
+      "questoes": 30
+     },
+     {
+      "minimo": 12,
+      "nome": "Conhecimentos Complementares",
+      "peso": 1,
+      "pool": "confef-complementares",
+      "questoes": 40
+     },
+     {
+      "minimo": 16,
+      "nome": "Conhecimentos Específicos",
+      "peso": 1,
+      "pool": "confef-especificos",
+      "questoes": 50
+     }
+    ],
+    "nota_minima_total": 38,
+    "penalidade_erro": 1,
+    "tempo_minutos": 180,
+    "total_questoes": 120
+   },
+   "id": "seedf-professor-educacao-fisica-2026",
+   "inscricoes_fim": "2027-03-08",
+   "inscricoes_inicio": "2027-01-26",
+   "link_edital": "https://quadrix.org.br/informacoes/3081/",
+   "observacao": "Edital nº 50/2026, publicado no DODF de 22/12/2026. Objetiva de 120 itens certo/errado (30 básicos, 40 complementares, 50 específicos; acerto +1, erro -1, branco 0; mínimos 8/12/16 e 38 no total) em 3h, mais redação e estudo de caso em outra data. Isenção da taxa só em 07 e 08/01/2027, antes das inscrições. Atenção: o banco do app reaproveita itens de básicos/complementares e de Educação Física do Confef; legislação do DF e educação inclusiva ainda não têm banco próprio, então o conteúdo é parcial apesar dos 120 itens.",
+   "orgao": "Secretaria de Estado de Educação do Distrito Federal (SEEDF)",
+   "palavras_chave": "seedf sedf secretaria educacao distrito federal professor educacao fisica df brasilia magisterio",
+   "salario": "R$ 6.749,10 + R$ 640,00 de auxílio-alimentação (40h)",
+   "sigla": "SEEDF",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 190,00",
+   "uf": "DF",
+   "vagas": "198 imediatas + 399 cadastro de reserva (Educação Física, de 10.604 no total)"
+  },
+  {
+   "area": "Militar — escola militar",
+   "atualizado_em": "2026-12-23",
+   "banca": "Serviço de Seleção do Pessoal da Marinha (SSPM)",
+   "cargo": "Aprendiz-Marinheiro (CPAEAM/2027)",
+   "data_prova": "2027-04-25",
+   "escolaridade": "Ensino médio completo ou em conclusão; 18 anos completos e menos de 22 em 30/06/2028",
+   "esfera": "federal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 2,
+      "questoes": 15
+     },
+     {
+      "nome": "Matemática",
+      "peso": 2,
+      "questoes": 15
+     },
+     {
+      "nome": "Ciências (Física e Química)",
+      "peso": 2,
+      "questoes": 15
+     },
+     {
+      "nome": "Língua Inglesa",
+      "peso": 2,
+      "questoes": 5
+     }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 50
+   },
+   "id": "marinha-eam-aprendiz-marinheiro-2027",
+   "inscricoes_fim": "2027-02-24",
+   "inscricoes_inicio": "2027-01-25",
+   "link_edital": "https://www.marinha.mil.br/sspm",
+   "observacao": "Seleção para curso de formação militar (escola militar), não cargo efetivo imediato: curso de 48 semanas em internato, início previsto em 24/01/2028. Prova objetiva de 50 questões em 4h, 2 pontos cada; elimina quem fizer menos de 40 pontos ou zerar disciplina. Depois há inspeção de saúde, TAF (natação e corrida) e avaliação psicológica. Ciências (Física e Química) ainda sem banco no app: simulado parcial (35 de 50).",
+   "orgao": "Marinha do Brasil — Escolas de Aprendizes-Marinheiros (SSPM)",
+   "palavras_chave": "marinha eam aprendiz marinheiro cpaeam escola militar sspm",
+   "salario": "Bolsa-auxílio de R$ 1.424,26 no curso; R$ 2.505,10 como Marinheiro formado",
+   "sigla": "EAM Marinha",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 56,00",
+   "uf": "BR",
+   "vagas": "1.000 (840 homens e 160 mulheres)"
+  },
+  {
+   "area": "Segurança pública",
+   "atualizado_em": "2026-12-23",
+   "banca": "Cebraspe",
+   "cargo": "Policial Penal do Estado",
+   "data_prova": "2027-03-21",
+   "escolaridade": "Superior em qualquer área + CNH categoria B",
+   "esfera": "estadual",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Conhecimentos Gerais",
+      "peso": 1,
+      "questoes": 20
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 1,
+      "questoes": 40
+     }
+    ],
+    "tempo_minutos": 270,
+    "total_questoes": 60
+   },
+   "id": "policia-penal-pe-2026",
+   "inscricoes_fim": "2027-01-04",
+   "inscricoes_inicio": "2026-11-12",
+   "link_edital": "https://www.cebraspe.org.br/concursos/SEAP_PE_26",
+   "observacao": "Concurso efetivo estadual. Objetiva de 60 questões de múltipla escolha (5 alternativas, sem desconto por erro; mínimo de 30 pontos) + redação, 4h30 no total; o edital divide só em 20 de conhecimentos gerais e 40 de específicos, sem quantidade por disciplina. Depois: exames médicos, TAF, avaliação psicológica, investigação social e curso de formação. Conhecimentos específicos (direito penal, processual e legislação prisional) ainda sem banco no app: simulado parcial (20 de 60).",
+   "orgao": "Secretaria de Administração Penitenciária e Ressocialização de Pernambuco (SEAP-PE)",
+   "palavras_chave": "policia penal pernambuco seap pe policial penal sistema prisional",
+   "salario": "R$ 5.667,92",
+   "sigla": "Polícia Penal PE",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 250,00",
+   "uf": "PE",
+   "vagas": "700"
+  },
+  {
+   "area": "Segurança pública",
+   "atualizado_em": "2026-12-23",
+   "banca": "Cebraspe",
+   "cargo": "Oficial Investigador de Polícia Civil",
+   "data_prova": "2027-04-25",
+   "escolaridade": "Superior em qualquer área + CNH categoria B",
+   "esfera": "estadual",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Informática",
+      "peso": 1,
+      "questoes": 17
+     },
+     {
+      "nome": "Raciocínio Lógico",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Contabilidade Geral",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Estatística",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Direitos Humanos",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "História e Geografia do Tocantins",
+      "peso": 1,
+      "questoes": 4
+     },
+     {
+      "nome": "Legislação Especial",
+      "peso": 1,
+      "questoes": 4
+     },
+     {
+      "nome": "Direito Administrativo",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Direito Constitucional",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Direito Penal",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Direito Processual Penal",
+      "peso": 1,
+      "questoes": 5
+     }
+    ],
+    "tempo_minutos": 270,
+    "total_questoes": 80
+   },
+   "id": "pc-to-oficial-investigador-2026",
+   "inscricoes_fim": "2027-02-01",
+   "inscricoes_inicio": "2027-01-11",
+   "link_edital": "https://www.cebraspe.org.br/concursos/pc_to_26_oficial",
+   "observacao": "Concurso efetivo estadual (Edital nº 1, de 17/12/2026). Objetiva de 80 questões de múltipla escolha (5 alternativas, sem desconto por erro; mínimo de 40 pontos) + redação, 4h30 no total. Contabilidade, Estatística, Direitos Humanos, História/Geografia do TO, Legislação Especial e Direito Penal/Processual ainda sem banco no app: simulado parcial (47 de 80).",
+   "orgao": "Polícia Civil do Estado do Tocantins (PC-TO)",
+   "palavras_chave": "pc to policia civil tocantins oficial investigador cebraspe",
+   "salario": "R$ 7.917,97",
+   "sigla": "PC TO",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 220,00",
+   "uf": "TO",
+   "vagas": "323 (de 452 no total, com Delegado e Perito)"
+  },
+  {
+   "area": "Educação Física",
+   "atualizado_em": "2026-12-23",
+   "banca": "Instituto ACCESS",
+   "cargo": "Agente de Orientação e Fiscalização",
+   "data_prova": "2027-03-14",
+   "escolaridade": "Superior em Educação Física (bacharelado e licenciatura) + registro ativo no CREF13/BA + CNH B",
+   "esfera": "estadual",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Raciocínio Lógico",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Legislação Aplicada ao CREF13/BA",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Noções de Administração Pública",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 1,
+      "questoes": 30
+     }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 50
+   },
+   "id": "cref13-ba-agente-fiscalizacao-2026",
+   "inscricoes_fim": "2027-02-11",
+   "inscricoes_inicio": "2027-01-04",
+   "link_edital": "https://www.access.org.br",
+   "observacao": "Edital nº 01/2026. Objetiva de 50 questões (4 alternativas no edital; banco do app tem 5) + redação, 4h no total; mínimo de 50% e sem zerar disciplina. Legislação do CREF13/BA e conhecimentos específicos ainda sem banco próprio no app: simulado parcial (15 de 50).",
+   "orgao": "Conselho Regional de Educação Física da 13ª Região — Bahia (CREF13/BA)",
+   "palavras_chave": "cref cref13 bahia conselho educacao fisica agente orientacao fiscalizacao salvador",
+   "salario": "R$ 3.851,00 + vale-alimentação de R$ 1.050,00 (CLT, Salvador)",
+   "sigla": "CREF13 BA",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 64,00",
+   "uf": "BA",
+   "vagas": "2 imediatas + 20 cadastro de reserva (de 29 no total)"
+  },
+  {
+   "area": "Educação",
+   "atualizado_em": "2026-12-23",
+   "banca": "ICAP",
+   "cargo": "Professor de Educação Física (zona urbana e rural)",
+   "data_prova": "2027-03-07",
+   "escolaridade": "Superior — licenciatura em Educação Física",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 2,
+      "questoes": 10
+     },
+     {
+      "nome": "Conhecimentos Gerais",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Informática",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Noções de Administração Pública",
+      "peso": 2,
+      "questoes": 5
+     },
+     {
+      "nome": "Educação Física",
+      "peso": 4,
+      "questoes": 15
+     }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 40
+   },
+   "id": "prefeitura-sambaiba-ma-professor-ef-2026",
+   "inscricoes_fim": "2027-01-23",
+   "inscricoes_inicio": "2026-12-23",
+   "link_edital": "https://concursos.icap-to.com.br/informacoes/212/",
+   "observacao": "Concurso público efetivo municipal (Edital nº 001/2026). Objetiva de 40 questões (4 alternativas no edital; banco do app tem 5), 100 pontos, mínimo de 50, em 4h; professores têm também prova de títulos. Atualidades/Conhecimentos Municipais usa o banco geral do app, sem questões específicas de Sambaíba.",
+   "orgao": "Prefeitura de Sambaíba",
+   "palavras_chave": "sambaiba maranhao professor educacao fisica prefeitura icap",
+   "salario": "R$ 2.565,32 (20h)",
+   "sigla": "Sambaíba MA",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 150,00",
+   "uf": "MA",
+   "vagas": "2 imediatas + 2 cadastro de reserva (1+1 urbana, 1+1 rural; de 97 imediatas no total)"
+  }
+ ],
+ "versao_catalogo": 6
+}
