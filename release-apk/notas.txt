@@ -1,1 +1,1 @@
-Botão no topo da tela inicial pra compartilhar o app com amigos, com link de download.
+Botão no topo pra compartilhar o app com amigos e aviso de versão nova conferido ao abrir/voltar ao app (antes só 1x por dia).
