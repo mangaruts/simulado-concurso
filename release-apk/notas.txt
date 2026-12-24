@@ -1,1 +1,1 @@
-Agora dá pra imprimir ou salvar em PDF o gabarito comentado (completo ou só as questões que você errou) e compartilhar sua pontuação nas redes sociais, com o link pra baixar o app.
+Botão no topo da tela inicial pra compartilhar o app com amigos, com link de download.
