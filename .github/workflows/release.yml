@@ -1,0 +1,44 @@
+name: Publicar release do app
+
+# Release automática: ao commitar um APK novo em release-apk/ (com versao.txt
+# e notas.txt), este workflow cria/atualiza a release v<versao> com o asset
+# SimuladodoConcurso.apk e publica. Assim o link permanente
+# releases/latest/download/SimuladodoConcurso.apk sempre entrega a versão nova,
+# sem ninguém trocar arquivo na mão.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "release-apk/**"
+      - ".github/workflows/release.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
+      - name: Criar ou atualizar a release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VERSAO="$(tr -d '[:space:]' < release-apk/versao.txt)"
+          TAG="v${VERSAO}"
+          echo "Publicando release ${TAG}"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" release-apk/SimuladodoConcurso.apk --clobber
+            gh release edit "$TAG" --draft=false \
+              --title "Simulado do Concurso ${VERSAO}" \
+              --notes-file release-apk/notas.txt
+          else
+            gh release create "$TAG" release-apk/SimuladodoConcurso.apk \
+              --title "Simulado do Concurso ${VERSAO}" \
+              --notes-file release-apk/notas.txt
+          fi
+          gh release view "$TAG"
