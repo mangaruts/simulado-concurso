@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23",
+ "atualizado_em": "2026-12-24",
  "concursos": [
   {
    "area": "Segurança pública",
@@ -1577,7 +1577,380 @@
    "taxa": "R$ 150,00",
    "uf": "MA",
    "vagas": "2 imediatas + 2 cadastro de reserva (1+1 urbana, 1+1 rural; de 97 imediatas no total)"
+  },
+  {
+   "area": "Educação",
+   "atualizado_em": "2026-12-24",
+   "banca": "Fundação Carlos Chagas (FCC)",
+   "cargo": "Professor — Educação Física",
+   "data_prova": "2027-04-04",
+   "escolaridade": "Superior — licenciatura plena em Educação Física (ou formação pedagógica na área)",
+   "esfera": "estadual",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Conhecimentos Gerais (MA)",
+      "peso": 1,
+      "questoes": 20
+     },
+     {
+      "nome": "Educação Física",
+      "peso": 2,
+      "questoes": 30
+     }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 50
+   },
+   "id": "seduc-ma-professor-educacao-fisica-2026",
+   "inscricoes_fim": "2027-01-29",
+   "inscricoes_inicio": "2026-12-14",
+   "link_edital": "https://www.concursosfcc.com.br",
+   "observacao": "ATENÇÃO: concurso SUSPENSO por decisão do TCE-MA em 11/12/2026 (comunicado SEAD/FCC em 14/12); inscrições e prova do edital estão sem confirmação até nova deliberação. Estrutura do Edital nº 01/2026: objetiva de 50 questões em 4h junto com a redação — 20 de Conhecimentos Gerais peso 1 (Português, Matemática/Raciocínio Lógico, Geografia e História do Maranhão e Informática; o edital não divide as 20 entre as matérias) e 30 de Conhecimentos Específicos de Educação Física peso 2; média ponderada mínima de 6,00 e prova de títulos.",
+   "orgao": "Secretaria de Estado da Educação do Maranhão (SEDUC-MA) — Concurso Unificado MA",
+   "palavras_chave": "seduc ma maranhao professor educacao fisica unificado fcc",
+   "salario": "R$ 3.836,25 (40h) + gratificação de magistério",
+   "sigla": "SEDUC MA",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 120,00",
+   "uf": "MA",
+   "vagas": "118 + cadastro de reserva (de 2.317 vagas do Edital nº 01/2026)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2026-12-24",
+   "banca": "Fundação Carlos Chagas (FCC)",
+   "cargo": "Técnico da Defensoria — Sem Especialidade",
+   "data_prova": "2027-02-28",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "estadual",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Conhecimentos Gerais",
+      "peso": 1,
+      "questoes": 20
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 2,
+      "questoes": 40
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 60
+   },
+   "id": "dpe-pb-tecnico-defensoria-2026",
+   "inscricoes_fim": "2027-01-04",
+   "inscricoes_inicio": "2026-12-02",
+   "link_edital": "https://www.concursosfcc.com.br",
+   "observacao": "Concurso efetivo para servidores da Defensoria; retificação reabriu as inscrições até 04/01/2027. Objetiva de 60 questões em 3h: 20 de Conhecimentos Gerais peso 1 (Português, Legislação da Defensoria e Conhecimentos Jurídicos e Institucionais) e 40 de Conhecimentos Específicos peso 2 (administração pública, consumidor, constitucional, administrativo e direitos humanos, entre outros); média ponderada mínima de 6,00, sem prova discursiva para Técnico. Específicos ainda sem banco próprio no app: simulado parcial (20 de 60).",
+   "orgao": "Defensoria Pública do Estado da Paraíba (DPE-PB)",
+   "palavras_chave": "dpe pb paraiba defensoria tecnico fcc",
+   "salario": "R$ 4.042,50",
+   "sigla": "DPE PB",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 103,00",
+   "uf": "PB",
+   "vagas": "9 + cadastro de reserva (20 vagas no total do concurso)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2026-12-24",
+   "banca": "Fundação Getulio Vargas (FGV)",
+   "cargo": "Auxiliar Administrativo",
+   "data_prova": "2027-02-28",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "estadual",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Raciocínio Lógico",
+      "peso": 1,
+      "questoes": 6
+     },
+     {
+      "nome": "Informática",
+      "peso": 1,
+      "questoes": 6
+     },
+     {
+      "nome": "Legislação do CRO-PR",
+      "peso": 1,
+      "questoes": 6
+     },
+     {
+      "nome": "Direito Constitucional",
+      "peso": 1,
+      "questoes": 6
+     },
+     {
+      "nome": "Direito Administrativo",
+      "peso": 1,
+      "questoes": 6
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 1,
+      "questoes": 40
+     }
+    ],
+    "tempo_minutos": 270,
+    "total_questoes": 80
+   },
+   "id": "cro-pr-auxiliar-administrativo-2026",
+   "inscricoes_fim": "2026-12-29",
+   "inscricoes_inicio": "2026-11-30",
+   "link_edital": "https://conhecimento.fgv.br/concursos/cropr",
+   "observacao": "Emprego público em regime CLT (Edital nº 01/2026). Inscrições até as 16h de 29/12/2026. Objetiva de 80 questões em 4h30, em Curitiba: 40 de Conhecimentos Básicos e 40 de Conhecimentos Específicos; é preciso pelo menos 50% em cada bloco e não zerar disciplina. Legislação do CRO e Específicos ainda sem banco próprio: simulado parcial (34 de 80).",
+   "orgao": "Conselho Regional de Odontologia do Paraná (CRO-PR)",
+   "palavras_chave": "cro pr parana odontologia auxiliar administrativo fgv conselho",
+   "salario": "R$ 4.300,26",
+   "sigla": "CRO PR",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 70,00",
+   "uf": "PR",
+   "vagas": "4 (3 em Curitiba e 1 em Foz do Iguaçu; 12 vagas no total do concurso)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2026-12-24",
+   "banca": "Fundação Carlos Chagas (FCC)",
+   "cargo": "Técnico Judiciário — Área Administrativa",
+   "data_prova": "2027-05-16",
+   "escolaridade": "Superior completo em qualquer área (Técnico também exige graduação)",
+   "esfera": "federal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Conhecimentos Gerais",
+      "peso": 1,
+      "questoes": 20
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 3,
+      "questoes": 40
+     }
+    ],
+    "tempo_minutos": 270,
+    "total_questoes": 60
+   },
+   "id": "trt23-tecnico-administrativo-2026",
+   "inscricoes_fim": "2027-02-12",
+   "inscricoes_inicio": "2027-01-11",
+   "link_edital": "https://www.concursosfcc.com.br",
+   "observacao": "Concurso federal efetivo, só cadastro de reserva. Objetiva de 60 questões em 4h30 junto com a redação, em Cuiabá: 20 de Conhecimentos Básicos peso 1 (Português, Matemática/Raciocínio Lógico, legislação, direitos humanos, gestão de pessoas e informática; o edital não divide as 20) e 40 de Conhecimentos Específicos peso 3 (noções de Direito Constitucional, Administrativo, Administração Pública, Direito do Trabalho e Processual do Trabalho); média mínima de 6,00 na ampla concorrência. Específicos ainda sem banco próprio: simulado parcial (20 de 60).",
+   "orgao": "Tribunal Regional do Trabalho da 23ª Região (TRT 23 — MT)",
+   "palavras_chave": "trt 23 mt mato grosso tribunal trabalho tecnico judiciario administrativo fcc",
+   "salario": "R$ 9.776,71 + auxílio-alimentação",
+   "sigla": "TRT 23",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 100,00",
+   "uf": "MT",
+   "vagas": "Cadastro de reserva (9 cargos no Edital nº 1/2026, sem vaga imediata)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2026-12-24",
+   "banca": "Fundação Carlos Chagas (FCC)",
+   "cargo": "Assistente de Procuradoria",
+   "data_prova": "2027-04-25",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "estadual",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Conhecimentos Gerais",
+      "peso": 1,
+      "questoes": 40
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 1,
+      "questoes": 60
+     }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 100
+   },
+   "id": "pge-ba-assistente-procuradoria-2026",
+   "inscricoes_fim": "2027-02-19",
+   "inscricoes_inicio": "2027-01-11",
+   "link_edital": "https://www.concursosfcc.com.br",
+   "observacao": "Concurso estadual efetivo (Edital SAEB nº 06/2026). Objetiva de 100 questões em 4h pela manhã, em Salvador: 40 de Conhecimentos Gerais (Português, Raciocínio Lógico-Matemático e igualdade racial e de gênero; o edital não divide as 40) e 60 de Conhecimentos Específicos (Informática, Direito Constitucional e Direito Administrativo), 1 ponto cada, mínimo de 70 pontos; à tarde, redação de 20 a 30 linhas. Específicos ainda sem banco próprio: simulado parcial (40 de 100).",
+   "orgao": "Procuradoria-Geral do Estado da Bahia (PGE-BA)",
+   "palavras_chave": "pge ba bahia procuradoria assistente fcc saeb",
+   "salario": "R$ 1.950,40",
+   "sigla": "PGE BA",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 120,00",
+   "uf": "BA",
+   "vagas": "50 (115 vagas no Edital SAEB nº 06/2026, com Analista)"
+  },
+  {
+   "area": "Educação",
+   "atualizado_em": "2026-12-24",
+   "banca": "IDIB",
+   "cargo": "Professor PEB-II — Educação Física",
+   "data_prova": "2027-04-04",
+   "escolaridade": "Superior — licenciatura em Educação Física",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 2,
+      "questoes": 15
+     },
+     {
+      "nome": "História de Solonópole",
+      "peso": 2,
+      "questoes": 5
+     },
+     {
+      "nome": "Raciocínio Lógico",
+      "peso": 2,
+      "questoes": 5
+     },
+     {
+      "nome": "Educação Física",
+      "peso": 2,
+      "questoes": 25
+     }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 50
+   },
+   "id": "prefeitura-solonopole-ce-professor-ef-2026",
+   "inscricoes_fim": "2027-01-25",
+   "inscricoes_inicio": "2026-12-23",
+   "link_edital": "https://concurso.idib.org.br/editais/388",
+   "observacao": "Concurso municipal efetivo (Edital nº 01/2026, publicado em 23/12/2026); isenção da taxa só em 28 e 29/12/2026. Objetiva de 50 questões (5 alternativas, 2 pontos cada) em 4h: Português 15, História de Solonópole 5, Raciocínio Lógico 5 e Conhecimentos Específicos de Educação Física 25; mínimo de 50% em cada disciplina e no total, mais prova de títulos. História de Solonópole ainda sem banco: simulado parcial (45 de 50). O mesmo edital tem Educador Físico (bacharelado + CREF), 4 vagas.",
+   "orgao": "Prefeitura de Solonópole",
+   "palavras_chave": "solonopole ceara professor educacao fisica prefeitura idib",
+   "salario": "R$ 3.225,81 (100 horas mensais)",
+   "sigla": "Solonópole CE",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 145,00",
+   "uf": "CE",
+   "vagas": "2 (191 vagas imediatas nos Editais nº 01 e 02/2026)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2026-12-24",
+   "banca": "Instituto Proativa de Gestão Educacional (IPGE)",
+   "cargo": "Auxiliar Administrativo",
+   "data_prova": "2027-03-21",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 2,
+      "questoes": 15
+     },
+     {
+      "nome": "Raciocínio Lógico",
+      "peso": 2,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 3,
+      "questoes": 20
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 40
+   },
+   "id": "prefeitura-serrinha-ba-auxiliar-administrativo-2026",
+   "inscricoes_fim": "2027-02-28",
+   "inscricoes_inicio": "2027-01-11",
+   "link_edital": "https://www.serrinha.ba.gov.br/concurso-publico-de-serrinha-tem-edital-publicado-com-286-vagas/",
+   "observacao": "Concurso municipal efetivo (Edital nº 001/2026, de 22/12/2026). Objetiva de 40 questões em 3h, 100 pontos: Português 15 peso 2, Raciocínio Lógico-Matemático 5 peso 2 e Conhecimentos Específicos 20 peso 3 (rotinas administrativas, arquivamento, gestão de materiais, redação oficial e atendimento); mínimo de 50% do total. Específicos ainda sem banco próprio: simulado parcial (20 de 40).",
+   "orgao": "Prefeitura de Serrinha",
+   "palavras_chave": "serrinha bahia auxiliar administrativo prefeitura ipge",
+   "salario": "R$ 1.621,00 (40h)",
+   "sigla": "Serrinha BA",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 100,00",
+   "uf": "BA",
+   "vagas": "19 + 5 cadastro de reserva (180 imediatas no Edital nº 001/2026)"
+  },
+  {
+   "area": "Educação Física",
+   "atualizado_em": "2026-12-24",
+   "banca": "Fundação FAFIPA",
+   "cargo": "Orientador Técnico Esportivo",
+   "data_prova": "2027-02-28",
+   "escolaridade": "Superior — graduação em Educação Física com registro no CREF",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Legislação Geral",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Educação Física",
+      "peso": 1,
+      "questoes": 20
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 40
+   },
+   "id": "prefeitura-cascavel-pr-orientador-esportivo-2026",
+   "inscricoes_fim": "2027-01-31",
+   "inscricoes_inicio": "2027-01-01",
+   "link_edital": "https://prefa.cascavel.pr.gov.br/cidadao/pagina",
+   "observacao": "Concurso municipal efetivo (Edital nº 440/2026, de 22/12/2026), cargo só em cadastro de reserva. Objetiva de 40 questões em 3h, 100 pontos, mínimo de 60: Português 10, Legislação Geral 10 e Conhecimentos Específicos de Educação Física 20. Legislação Geral ainda sem banco próprio: simulado parcial (30 de 40).",
+   "orgao": "Prefeitura de Cascavel",
+   "palavras_chave": "cascavel parana orientador tecnico esportivo educacao fisica prefeitura fafipa",
+   "salario": "R$ 3.132,74 (20h) + auxílio-alimentação",
+   "sigla": "Cascavel PR",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 120,00",
+   "uf": "PR",
+   "vagas": "Cadastro de reserva (10 vagas imediatas em outros cargos do Edital nº 440/2026)"
   }
  ],
- "versao_catalogo": 6
+ "versao_catalogo": 7
 }
