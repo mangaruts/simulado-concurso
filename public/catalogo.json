@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24",
+ "atualizado_em": "2026-12-25",
  "concursos": [
   {
    "area": "Segurança pública",
@@ -1950,7 +1950,403 @@
    "taxa": "R$ 120,00",
    "uf": "PR",
    "vagas": "Cadastro de reserva (10 vagas imediatas em outros cargos do Edital nº 440/2026)"
+  },
+  {
+   "area": "Educação",
+   "atualizado_em": "2026-12-25",
+   "banca": "Instituto de Desenvolvimento Institucional Brasileiro (IDIB)",
+   "cargo": "Professor de Educação Básica — Educação Física (40h)",
+   "data_prova": "2027-03-21",
+   "escolaridade": "Superior — licenciatura em Educação Física, com registro no CREF",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 20
+     },
+     {
+      "nome": "Conhecimentos Gerais do Município",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Raciocínio Lógico",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Educação Física",
+      "peso": 2,
+      "questoes": 30
+     }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 60
+   },
+   "id": "prefeitura-itaitinga-ce-professor-ef-2026",
+   "inscricoes_fim": "2027-01-25",
+   "inscricoes_inicio": "2026-12-24",
+   "link_edital": "https://concurso.idib.org.br/editais/385",
+   "observacao": "Concurso municipal efetivo (Edital nº 01/2026, publicado em 24/12/2026); isenção da taxa só em 28 e 29/12/2026. Objetiva de 60 questões (5 alternativas) em 4h, 90 pontos: Português 20, Conhecimentos Gerais do Município 5, Raciocínio Lógico-Matemático 5 e Conhecimentos Específicos de Educação Física 30 (peso 2); mínimo de 50% em cada disciplina e no total, mais prova de títulos. Conhecimentos do Município ainda sem banco no app: simulado parcial (55 de 60).",
+   "orgao": "Prefeitura Municipal de Itaitinga (CE)",
+   "palavras_chave": "itaitinga ceara prefeitura professor educacao fisica idib",
+   "salario": "R$ 5.217,56 (40h)",
+   "sigla": "Itaitinga CE",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 145,00",
+   "uf": "CE",
+   "vagas": "5 imediatas de 40h (+ 2 de 20h; 328 vagas no total dos três editais)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2026-12-25",
+   "banca": "Instituto de Desenvolvimento Institucional Brasileiro (IDIB)",
+   "cargo": "Técnico Administrativo",
+   "data_prova": "2027-03-21",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 15
+     },
+     {
+      "nome": "Conhecimentos Gerais do Município",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Raciocínio Lógico",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 2,
+      "questoes": 25
+     }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 50
+   },
+   "id": "prefeitura-itaitinga-ce-tecnico-administrativo-2026",
+   "inscricoes_fim": "2027-01-25",
+   "inscricoes_inicio": "2026-12-24",
+   "link_edital": "https://concurso.idib.org.br/editais/385",
+   "observacao": "Concurso municipal efetivo (Edital nº 01/2026, publicado em 24/12/2026); isenção da taxa só em 28 e 29/12/2026. Objetiva de 50 questões (5 alternativas) em 4h, 75 pontos: Português 15, Conhecimentos Gerais do Município 5, Raciocínio Lógico-Matemático 5 e Conhecimentos Específicos 25 (peso 2); mínimo de 50% em cada disciplina e no total. Conhecimentos do Município e Específicos ainda sem banco próprio: simulado parcial (20 de 50).",
+   "orgao": "Prefeitura Municipal de Itaitinga (CE)",
+   "palavras_chave": "itaitinga ceara prefeitura tecnico administrativo idib",
+   "salario": "R$ 3.745,00 (40h)",
+   "sigla": "Itaitinga CE",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 115,00",
+   "uf": "CE",
+   "vagas": "15 imediatas (328 vagas no total dos três editais)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2026-12-25",
+   "banca": "Fundação Carlos Chagas (FCC)",
+   "cargo": "Assistente Técnico de Defensoria — Assistente Técnico Administrativo",
+   "data_prova": "2027-03-07",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "estadual",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Conhecimentos Gerais",
+      "peso": 1,
+      "questoes": 20
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 2,
+      "questoes": 40
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 60
+   },
+   "id": "dpe-am-assistente-administrativo-2026",
+   "inscricoes_fim": "2027-01-04",
+   "inscricoes_inicio": "2026-11-30",
+   "link_edital": "https://www.concursosfcc.com.br/concursos/dpeam124/index.html",
+   "observacao": "Concurso estadual efetivo (Edital nº 01/2026, VI Concurso de Servidores Auxiliares). Objetiva de 60 questões (5 alternativas) em 3h, na cidade do polo: 20 de Conhecimentos Gerais peso 1 (Português 12, Legislação da Defensoria 4 e Conhecimentos Jurídicos/Institucionais 4) e 40 de Conhecimentos Específicos peso 2 (Direito Administrativo, Direito Constitucional e Administração, sem divisão por disciplina no edital); habilitação com nota final igual ou maior que 6,00. Específicos ainda sem banco próprio: simulado parcial (20 de 60).",
+   "orgao": "Defensoria Pública do Estado do Amazonas (DPE-AM)",
+   "palavras_chave": "dpe am amazonas defensoria assistente tecnico administrativo fcc manacapuru",
+   "salario": "R$ 4.713,02",
+   "sigla": "DPE AM",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 100,00",
+   "uf": "AM",
+   "vagas": "1 imediata (Polo Rio Negro-Solimões, Manacapuru) + cadastro de reserva nos 12 polos do interior; sem vaga em Manaus"
+  },
+  {
+   "area": "Segurança pública",
+   "atualizado_em": "2026-12-25",
+   "banca": "Fundação Carlos Chagas (FCC)",
+   "cargo": "Agente de Trânsito",
+   "data_prova": "2027-04-04",
+   "escolaridade": "Ensino médio completo, 21 anos na posse e CNH A e C ou superior",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Conhecimentos Gerais",
+      "peso": 1,
+      "questoes": 25
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 2,
+      "questoes": 25
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 50
+   },
+   "id": "prefeitura-sorocaba-sp-agente-transito-2026",
+   "inscricoes_fim": "2027-02-12",
+   "inscricoes_inicio": "2027-01-06",
+   "link_edital": "https://www.concursosfcc.com.br/concursos/pmsor126/index.html",
+   "observacao": "Concurso municipal efetivo (Edital nº 02/2026, de 18/12/2026); inscrições de 06/01 a 12/02/2027. Objetiva de 50 questões (5 alternativas) em 3h: 25 de Conhecimentos Gerais peso 1 (Português e Raciocínio Lógico-Matemático, sem divisão por disciplina no edital) e 25 de Conhecimentos Específicos peso 2 (CTB e resoluções do CONTRAN); habilitação com 150 pontos ponderados, mais avaliação psicológica. Legislação de trânsito ainda sem banco no app: simulado parcial (25 de 50).",
+   "orgao": "Prefeitura Municipal de Sorocaba (SP)",
+   "palavras_chave": "sorocaba sao paulo prefeitura agente transito fcc ctb",
+   "salario": "R$ 3.915,24 + vale-alimentação de R$ 726,47 (40h)",
+   "sigla": "Sorocaba SP",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 77,00",
+   "uf": "SP",
+   "vagas": "20 (37 vagas em 18 cargos no total do edital)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2026-12-25",
+   "banca": "Fundação Universidade Empresa de Tecnologia e Ciências (Fundatec)",
+   "cargo": "Auxiliar Administrativo",
+   "data_prova": "2027-02-28",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 2.5,
+      "questoes": 15
+     },
+     {
+      "nome": "Matemática",
+      "peso": 2.5,
+      "questoes": 5
+     },
+     {
+      "nome": "Legislação",
+      "peso": 2.5,
+      "questoes": 10
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 2.5,
+      "questoes": 10
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 40
+   },
+   "id": "prefeitura-hulha-negra-rs-auxiliar-administrativo-2026",
+   "inscricoes_fim": "2027-02-01",
+   "inscricoes_inicio": "2026-12-22",
+   "link_edital": "https://www.fundatec.org.br",
+   "observacao": "Concurso municipal efetivo (Concurso Público nº 01/2026, de 22/12/2026); isenção da taxa só em 28 e 29/12/2026. Objetiva de 40 questões (4 alternativas no edital; banco do app tem 5) em 3h, 100 pontos: Português 15, Matemática/Raciocínio Lógico 5, Legislação 10 e Conhecimentos Específicos 10, valendo 2,50 pontos cada; mínimo de 50 pontos no total e acertos mínimos por componente. Legislação e Específicos ainda sem banco próprio: simulado parcial (20 de 40).",
+   "orgao": "Prefeitura Municipal de Hulha Negra (RS)",
+   "palavras_chave": "hulha negra rio grande do sul prefeitura auxiliar administrativo fundatec",
+   "salario": "R$ 2.242,26 + vale-alimentação (40h)",
+   "sigla": "Hulha Negra RS",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 130,00",
+   "uf": "RS",
+   "vagas": "6 imediatas + cadastro de reserva (80 vagas no total do concurso)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2026-12-25",
+   "banca": "Instituto Social Univida",
+   "cargo": "Auxiliar Administrativo",
+   "data_prova": "2027-02-28",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 3,
+      "questoes": 5
+     },
+     {
+      "nome": "Matemática",
+      "peso": 3,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Gerais",
+      "peso": 2,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 4,
+      "questoes": 15
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 30
+   },
+   "id": "prefeitura-kalore-pr-auxiliar-administrativo-2026",
+   "inscricoes_fim": "2027-02-01",
+   "inscricoes_inicio": "2026-12-30",
+   "link_edital": "https://www.institutounivida.org.br/concurso/kalorepref2026",
+   "observacao": "Concurso municipal efetivo (Edital nº 01.001/2026, de 22/12/2026); inscrições de 30/12/2026 a 01/02/2027. Objetiva de 30 questões (4 alternativas no edital; banco do app tem 5) em 3h, 100 pontos: Português 5 (peso 3), Matemática 5 (peso 3), Conhecimentos Gerais 5 (peso 2) e Conhecimentos Específicos 15 (peso 4); mínimo de 50 pontos. Específicos ainda sem banco próprio: simulado parcial (15 de 30).",
+   "orgao": "Prefeitura Municipal de Kaloré (PR)",
+   "palavras_chave": "kalore parana prefeitura auxiliar administrativo univida",
+   "salario": "R$ 2.500,00 (40h)",
+   "sigla": "Kaloré PR",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 90,00",
+   "uf": "PR",
+   "vagas": "4 imediatas + cadastro de reserva (69 vagas no total do concurso)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2026-12-25",
+   "banca": "Legalle Concursos",
+   "cargo": "Agente Administrativo",
+   "data_prova": "2027-02-13",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 2,
+      "questoes": 8
+     },
+     {
+      "nome": "Matemática",
+      "peso": 2,
+      "questoes": 7
+     },
+     {
+      "nome": "Informática",
+      "peso": 2,
+      "questoes": 7
+     },
+     {
+      "nome": "Legislação",
+      "peso": 2,
+      "questoes": 8
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 4,
+      "questoes": 10
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 40
+   },
+   "id": "prefeitura-balneario-rincao-sc-agente-administrativo-2026",
+   "inscricoes_fim": "2027-01-20",
+   "inscricoes_inicio": "2026-12-22",
+   "link_edital": "https://balneariorincao.sc.gov.br",
+   "observacao": "Concurso municipal efetivo (Concurso Público nº 01/2026, de 22/12/2026); inscrições até as 18h de 20/01/2027. Objetiva de 40 questões (4 alternativas no edital; banco do app tem 5) em até 3h, 100 pontos: Português 8, Matemática 7 e Informática 7 (peso 2), Legislação 8 (peso 2) e Conhecimentos Específicos 10 (peso 4); mínimo de 40 pontos. Legislação e Específicos ainda sem banco próprio: simulado parcial (22 de 40).",
+   "orgao": "Prefeitura Municipal de Balneário Rincão (SC)",
+   "palavras_chave": "balneario rincao santa catarina prefeitura agente administrativo legalle",
+   "salario": "R$ 2.697,69 (40h)",
+   "sigla": "Balneário Rincão SC",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 80,00",
+   "uf": "SC",
+   "vagas": "1 imediata + cadastro de reserva (15 vagas no total do concurso)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2026-12-25",
+   "banca": "Instituto Quadrix",
+   "cargo": "Analista em Políticas Públicas e Gestão Educacional (PPGE) — Apoio Administrativo",
+   "data_prova": "2027-06-06",
+   "escolaridade": "Superior em qualquer área",
+   "esfera": "estadual",
+   "estrutura_prova": {
+    "alternativas": 2,
+    "fonte_estrutura": "edital_atual",
+    "formato": "certo_errado",
+    "materias": [
+     {
+      "minimo": 8,
+      "nome": "Conhecimentos Básicos",
+      "peso": 1,
+      "pool": "confef-basicos",
+      "questoes": 30
+     },
+     {
+      "minimo": 12,
+      "nome": "Conhecimentos Complementares",
+      "peso": 1,
+      "pool": "confef-complementares",
+      "questoes": 40
+     },
+     {
+      "minimo": 16,
+      "nome": "Conhecimentos Específicos",
+      "peso": 1,
+      "pool": "anpd-especificos-geral",
+      "questoes": 50
+     }
+    ],
+    "nota_minima_total": 38,
+    "penalidade_erro": 1,
+    "tempo_minutos": 240,
+    "total_questoes": 120
+   },
+   "id": "seedf-analista-ppge-apoio-administrativo-2026",
+   "inscricoes_fim": "2027-03-08",
+   "inscricoes_inicio": "2027-01-26",
+   "link_edital": "https://quadrix.org.br/informacoes/3081/",
+   "observacao": "Mesmo Edital nº 50/2026 do SEEDF Professor (DODF de 22/12/2026), carreira PPGE; inscrições de 26/01 a 08/03/2027 e prova provável em 06/06/2027 à tarde. Objetiva de 120 itens certo/errado (30 básicos, 40 complementares, 50 específicos; acerto +1, erro -1, branco 0; mínimos 8/12/16 e 38 no total) em 4h, mais redação e prova de títulos. Atenção: o banco do app reaproveita itens de básicos/administração pública do Confef e de gestão geral; os específicos do cargo ainda não têm banco próprio: simulado parcial (110 de 120 itens).",
+   "orgao": "Secretaria de Estado de Educação do Distrito Federal (SEEDF)",
+   "palavras_chave": "seedf sedf secretaria educacao distrito federal analista ppge apoio administrativo df brasilia",
+   "salario": "R$ 5.382,91 + R$ 640,00 de auxílio-alimentação (40h)",
+   "sigla": "SEEDF",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 100,00",
+   "uf": "DF",
+   "vagas": "300 imediatas + 900 cadastro de reserva (10.604 vagas no total do edital)"
   }
  ],
- "versao_catalogo": 7
+ "versao_catalogo": 8
 }
