@@ -1,1 +1,1 @@
-Botão no topo pra compartilhar o app com amigos e aviso de versão nova conferido ao abrir/voltar ao app (antes só 1x por dia).
+Correção do aviso de atualização: quem tocar em atualizar e não instalar, ou tocar em Depois, volta a ver o aviso ao reabrir o app até instalar a versão nova.
