@@ -1,1 +1,6 @@
-{"novidades": "Correção do aviso de atualização: quem tocar em atualizar e não instalar, ou tocar em Depois, volta a ver o aviso ao reabrir o app até instalar a versão nova.", "url_download": "https://simulado-concurso-baed9.web.app/baixar.html", "versao_codigo": 17, "versao_nome": "2.15"}
+{
+ "novidades": "Banco expandido: +90 questões de Conhecimentos Específicos Administrativos. Campo Limpo GO, Jesuítas PR, Serrinha BA e Kaloré PR agora com simulado completo, e outros 6 municipais administrativos melhorados.",
+ "url_download": "https://simulado-concurso-baed9.web.app/baixar.html",
+ "versao_codigo": 18,
+ "versao_nome": "2.16"
+}
