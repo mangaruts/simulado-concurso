@@ -1,6 +1,6 @@
 {
- "novidades": "Novidade: contagem anônima de aparelhos, com cidade e estado aproximados da conexão (sem GPS, nenhum dado pessoal enviado), com aviso e botão para desligar no fim da tela inicial. Atualize para a versão 2.18.",
+ "novidades": "Melhorias e correções. Atualize para a versão 2.19.",
  "url_download": "https://simulado-concurso-baed9.web.app/baixar.html",
- "versao_codigo": 20,
- "versao_nome": "2.18"
+ "versao_codigo": 21,
+ "versao_nome": "2.19"
 }
