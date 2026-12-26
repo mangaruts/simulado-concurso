@@ -511,7 +511,7 @@
   },
   {
    "area": "Administrativa",
-   "atualizado_em": "2026-12-22",
+   "atualizado_em": "2026-12-26",
    "banca": "ITAME",
    "cargo": "Auxiliar Administrativo",
    "data_prova": "2027-03-14",
@@ -533,7 +533,7 @@
       "questoes": 10
      },
      {
-      "nome": "Conhecimentos Específicos",
+      "nome": "Conhecimentos Específicos (Administrativo)",
       "peso": 2.5,
       "questoes": 10
      },
@@ -550,7 +550,7 @@
    "inscricoes_fim": "2027-01-21",
    "inscricoes_inicio": "2026-12-21",
    "link_edital": "https://www.itame.com.br",
-   "observacao": "Concurso público efetivo municipal (Prefeitura e Câmara). Prova de nível médio com 40 questões e 4 alternativas no edital; o banco do app tem 5 alternativas. Específicos e Legislação ainda sem banco próprio: simulado parcial.",
+   "observacao": "Concurso público efetivo municipal (Prefeitura e Câmara). Prova de nível médio com 40 questões e 4 alternativas no edital; o banco do app tem 5 alternativas. Simulado completo (40 de 40), com específicos administrativos (rotinas, atendimento, arquivo, redação oficial).",
    "orgao": "Prefeitura de Campo Limpo de Goiás",
    "palavras_chave": "campo limpo goias auxiliar administrativo prefeitura",
    "salario": "R$ 1.621,00",
@@ -613,7 +613,7 @@
   },
   {
    "area": "Administrativa",
-   "atualizado_em": "2026-12-22",
+   "atualizado_em": "2026-12-26",
    "banca": "UNIOESTE/COGEPS",
    "cargo": "Agente Administrativo",
    "data_prova": "2027-02-28",
@@ -645,7 +645,7 @@
       "questoes": 5
      },
      {
-      "nome": "Conhecimentos Específicos",
+      "nome": "Conhecimentos Específicos (Administrativo)",
       "peso": 1,
       "questoes": 15
      }
@@ -657,7 +657,7 @@
    "inscricoes_fim": "2027-02-03",
    "inscricoes_inicio": "2026-12-21",
    "link_edital": "https://concursos.unioeste.br/concursos/publicacoes/PREFEITURA MUNICIPAL DE JESUÍTAS/181",
-   "observacao": "Concurso público efetivo municipal. Prova de nível médio com 35 questões e 4 alternativas no edital (banco do app tem 5). Conhecimentos Específicos ainda sem banco próprio: simulado parcial.",
+   "observacao": "Concurso público efetivo municipal. Prova de nível médio com 35 questões e 4 alternativas no edital (banco do app tem 5). Simulado completo (35 de 35), com específicos administrativos (rotinas, atendimento, arquivo, redação oficial).",
    "orgao": "Prefeitura de Jesuítas",
    "palavras_chave": "jesuitas agente administrativo prefeitura",
    "salario": "R$ 2.732,05 + auxílio-alimentação de R$ 300,00",
@@ -1861,7 +1861,7 @@
   },
   {
    "area": "Administrativa",
-   "atualizado_em": "2026-12-24",
+   "atualizado_em": "2026-12-26",
    "banca": "Instituto Proativa de Gestão Educacional (IPGE)",
    "cargo": "Auxiliar Administrativo",
    "data_prova": "2027-03-21",
@@ -1883,7 +1883,7 @@
       "questoes": 5
      },
      {
-      "nome": "Conhecimentos Específicos",
+      "nome": "Conhecimentos Específicos (Administrativo)",
       "peso": 3,
       "questoes": 20
      }
@@ -1895,7 +1895,7 @@
    "inscricoes_fim": "2027-02-28",
    "inscricoes_inicio": "2027-01-11",
    "link_edital": "https://www.serrinha.ba.gov.br/concurso-publico-de-serrinha-tem-edital-publicado-com-286-vagas/",
-   "observacao": "Concurso municipal efetivo (Edital nº 001/2026, de 22/12/2026). Objetiva de 40 questões em 3h, 100 pontos: Português 15 peso 2, Raciocínio Lógico-Matemático 5 peso 2 e Conhecimentos Específicos 20 peso 3 (rotinas administrativas, arquivamento, gestão de materiais, redação oficial e atendimento); mínimo de 50% do total. Específicos ainda sem banco próprio: simulado parcial (20 de 40).",
+   "observacao": "Concurso municipal efetivo (Edital nº 001/2026, de 22/12/2026). Objetiva de 40 questões em 3h, 100 pontos: Português 15 peso 2, Raciocínio Lógico-Matemático 5 peso 2 e Conhecimentos Específicos 20 peso 3 (rotinas administrativas, arquivamento, gestão de materiais, redação oficial e atendimento); mínimo de 50% do total. Simulado completo (40 de 40), com específicos de rotinas administrativas, arquivamento, gestão de materiais, redação oficial e atendimento.",
    "orgao": "Prefeitura de Serrinha",
    "palavras_chave": "serrinha bahia auxiliar administrativo prefeitura ipge",
    "salario": "R$ 1.621,00 (40h)",
@@ -2004,7 +2004,7 @@
   },
   {
    "area": "Administrativa",
-   "atualizado_em": "2026-12-25",
+   "atualizado_em": "2026-12-26",
    "banca": "Instituto de Desenvolvimento Institucional Brasileiro (IDIB)",
    "cargo": "Técnico Administrativo",
    "data_prova": "2027-03-21",
@@ -2031,7 +2031,7 @@
       "questoes": 5
      },
      {
-      "nome": "Conhecimentos Específicos",
+      "nome": "Conhecimentos Específicos (Administrativo)",
       "peso": 2,
       "questoes": 25
      }
@@ -2043,7 +2043,7 @@
    "inscricoes_fim": "2027-01-25",
    "inscricoes_inicio": "2026-12-24",
    "link_edital": "https://concurso.idib.org.br/editais/385",
-   "observacao": "Concurso municipal efetivo (Edital nº 01/2026, publicado em 24/12/2026); isenção da taxa só em 28 e 29/12/2026. Objetiva de 50 questões (5 alternativas) em 4h, 75 pontos: Português 15, Conhecimentos Gerais do Município 5, Raciocínio Lógico-Matemático 5 e Conhecimentos Específicos 25 (peso 2); mínimo de 50% em cada disciplina e no total. Conhecimentos do Município e Específicos ainda sem banco próprio: simulado parcial (20 de 50).",
+   "observacao": "Concurso municipal efetivo (Edital nº 01/2026, publicado em 24/12/2026); isenção da taxa só em 28 e 29/12/2026. Objetiva de 50 questões (5 alternativas) em 4h, 75 pontos: Português 15, Conhecimentos Gerais do Município 5, Raciocínio Lógico-Matemático 5 e Conhecimentos Específicos 25 (peso 2); mínimo de 50% em cada disciplina e no total. Específicos administrativos agora com banco próprio; falta só Conhecimentos Gerais do Município: simulado parcial (45 de 50).",
    "orgao": "Prefeitura Municipal de Itaitinga (CE)",
    "palavras_chave": "itaitinga ceara prefeitura tecnico administrativo idib",
    "salario": "R$ 3.745,00 (40h)",
@@ -2137,7 +2137,7 @@
   },
   {
    "area": "Administrativa",
-   "atualizado_em": "2026-12-25",
+   "atualizado_em": "2026-12-26",
    "banca": "Fundação Universidade Empresa de Tecnologia e Ciências (Fundatec)",
    "cargo": "Auxiliar Administrativo",
    "data_prova": "2027-02-28",
@@ -2164,7 +2164,7 @@
       "questoes": 10
      },
      {
-      "nome": "Conhecimentos Específicos",
+      "nome": "Conhecimentos Específicos (Administrativo)",
       "peso": 2.5,
       "questoes": 10
      }
@@ -2176,7 +2176,7 @@
    "inscricoes_fim": "2027-02-01",
    "inscricoes_inicio": "2026-12-22",
    "link_edital": "https://www.fundatec.org.br",
-   "observacao": "Concurso municipal efetivo (Concurso Público nº 01/2026, de 22/12/2026); isenção da taxa só em 28 e 29/12/2026. Objetiva de 40 questões (4 alternativas no edital; banco do app tem 5) em 3h, 100 pontos: Português 15, Matemática/Raciocínio Lógico 5, Legislação 10 e Conhecimentos Específicos 10, valendo 2,50 pontos cada; mínimo de 50 pontos no total e acertos mínimos por componente. Legislação e Específicos ainda sem banco próprio: simulado parcial (20 de 40).",
+   "observacao": "Concurso municipal efetivo (Concurso Público nº 01/2026, de 22/12/2026); isenção da taxa só em 28 e 29/12/2026. Objetiva de 40 questões (4 alternativas no edital; banco do app tem 5) em 3h, 100 pontos: Português 15, Matemática/Raciocínio Lógico 5, Legislação 10 e Conhecimentos Específicos 10, valendo 2,50 pontos cada; mínimo de 50 pontos no total e acertos mínimos por componente. Específicos administrativos agora com banco próprio; falta só Legislação: simulado parcial (30 de 40).",
    "orgao": "Prefeitura Municipal de Hulha Negra (RS)",
    "palavras_chave": "hulha negra rio grande do sul prefeitura auxiliar administrativo fundatec",
    "salario": "R$ 2.242,26 + vale-alimentação (40h)",
@@ -2188,7 +2188,7 @@
   },
   {
    "area": "Administrativa",
-   "atualizado_em": "2026-12-25",
+   "atualizado_em": "2026-12-26",
    "banca": "Instituto Social Univida",
    "cargo": "Auxiliar Administrativo",
    "data_prova": "2027-02-28",
@@ -2215,7 +2215,7 @@
       "questoes": 5
      },
      {
-      "nome": "Conhecimentos Específicos",
+      "nome": "Conhecimentos Específicos (Administrativo)",
       "peso": 4,
       "questoes": 15
      }
@@ -2227,7 +2227,7 @@
    "inscricoes_fim": "2027-02-01",
    "inscricoes_inicio": "2026-12-30",
    "link_edital": "https://www.institutounivida.org.br/concurso/kalorepref2026",
-   "observacao": "Concurso municipal efetivo (Edital nº 01.001/2026, de 22/12/2026); inscrições de 30/12/2026 a 01/02/2027. Objetiva de 30 questões (4 alternativas no edital; banco do app tem 5) em 3h, 100 pontos: Português 5 (peso 3), Matemática 5 (peso 3), Conhecimentos Gerais 5 (peso 2) e Conhecimentos Específicos 15 (peso 4); mínimo de 50 pontos. Específicos ainda sem banco próprio: simulado parcial (15 de 30).",
+   "observacao": "Concurso municipal efetivo (Edital nº 01.001/2026, de 22/12/2026); inscrições de 30/12/2026 a 01/02/2027. Objetiva de 30 questões (4 alternativas no edital; banco do app tem 5) em 3h, 100 pontos: Português 5 (peso 3), Matemática 5 (peso 3), Conhecimentos Gerais 5 (peso 2) e Conhecimentos Específicos 15 (peso 4); mínimo de 50 pontos. Simulado completo (30 de 30), com específicos administrativos (rotinas, atendimento, arquivo, redação oficial).",
    "orgao": "Prefeitura Municipal de Kaloré (PR)",
    "palavras_chave": "kalore parana prefeitura auxiliar administrativo univida",
    "salario": "R$ 2.500,00 (40h)",
@@ -2239,7 +2239,7 @@
   },
   {
    "area": "Administrativa",
-   "atualizado_em": "2026-12-25",
+   "atualizado_em": "2026-12-26",
    "banca": "Legalle Concursos",
    "cargo": "Agente Administrativo",
    "data_prova": "2027-02-13",
@@ -2271,7 +2271,7 @@
       "questoes": 8
      },
      {
-      "nome": "Conhecimentos Específicos",
+      "nome": "Conhecimentos Específicos (Administrativo)",
       "peso": 4,
       "questoes": 10
      }
@@ -2283,7 +2283,7 @@
    "inscricoes_fim": "2027-01-20",
    "inscricoes_inicio": "2026-12-22",
    "link_edital": "https://balneariorincao.sc.gov.br",
-   "observacao": "Concurso municipal efetivo (Concurso Público nº 01/2026, de 22/12/2026); inscrições até as 18h de 20/01/2027. Objetiva de 40 questões (4 alternativas no edital; banco do app tem 5) em até 3h, 100 pontos: Português 8, Matemática 7 e Informática 7 (peso 2), Legislação 8 (peso 2) e Conhecimentos Específicos 10 (peso 4); mínimo de 40 pontos. Legislação e Específicos ainda sem banco próprio: simulado parcial (22 de 40).",
+   "observacao": "Concurso municipal efetivo (Concurso Público nº 01/2026, de 22/12/2026); inscrições até as 18h de 20/01/2027. Objetiva de 40 questões (4 alternativas no edital; banco do app tem 5) em até 3h, 100 pontos: Português 8, Matemática 7 e Informática 7 (peso 2), Legislação 8 (peso 2) e Conhecimentos Específicos 10 (peso 4); mínimo de 40 pontos. Específicos administrativos agora com banco próprio; falta só Legislação: simulado parcial (32 de 40).",
    "orgao": "Prefeitura Municipal de Balneário Rincão (SC)",
    "palavras_chave": "balneario rincao santa catarina prefeitura agente administrativo legalle",
    "salario": "R$ 2.697,69 (40h)",
@@ -2493,7 +2493,7 @@
       "questoes": 8
      },
      {
-      "nome": "Conhecimentos Específicos",
+      "nome": "Conhecimentos Específicos (Administrativo)",
       "peso": 4,
       "questoes": 10
      }
@@ -2505,7 +2505,7 @@
    "inscricoes_fim": "2027-01-10",
    "inscricoes_inicio": "2026-12-17",
    "link_edital": "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2587/0880da96a8c1514cb9673e5b8ba3fb57.pdf",
-   "observacao": "Concurso municipal efetivo (Concurso Público nº 01/2026); inscrições até 10/01/2027 às 18h. Objetiva de 40 questões (4 alternativas; banco do app tem 5) em até 3h, 100 pontos: Português 8, Matemática 7, Atualidades 7 e Legislação 8 (2 pontos cada) e Conhecimentos Específicos 10 (4 pontos cada); mínimo de 50 pontos e ao menos 1 acerto em cada conteúdo; só prova objetiva. Atualidades, Legislação e Específicos ainda sem banco próprio: simulado parcial (15 de 40).",
+   "observacao": "Concurso municipal efetivo (Concurso Público nº 01/2026); inscrições até 10/01/2027 às 18h. Objetiva de 40 questões (4 alternativas; banco do app tem 5) em até 3h, 100 pontos: Português 8, Matemática 7, Atualidades 7 e Legislação 8 (2 pontos cada) e Conhecimentos Específicos 10 (4 pontos cada); mínimo de 50 pontos e ao menos 1 acerto em cada conteúdo; só prova objetiva. Específicos administrativos agora com banco próprio; faltam Atualidades e Legislação: simulado parcial (25 de 40).",
    "orgao": "Prefeitura Municipal de Jaquirana (RS)",
    "palavras_chave": "jaquirana rio grande do sul prefeitura agente administrativo legalle",
    "salario": "R$ 2.543,97 (40h)",
@@ -2600,7 +2600,7 @@
       "questoes": 8
      },
      {
-      "nome": "Conhecimentos Específicos",
+      "nome": "Conhecimentos Específicos (Administrativo)",
       "peso": 4,
       "questoes": 10
      }
@@ -2612,7 +2612,7 @@
    "inscricoes_fim": "2027-01-21",
    "inscricoes_inicio": "2026-12-23",
    "link_edital": "https://portal.editais.legalleconcursos.com.br/edital/ver/2590",
-   "observacao": "Concurso municipal efetivo (Concurso Público nº 01/2026); inscrições até 21/01/2027 às 18h. Objetiva de 40 questões (4 alternativas; banco do app tem 5) em até 3h, 100 pontos: Português 8, Matemática 7, Atualidades 7 e Legislação 8 (2 pontos cada) e Conhecimentos Específicos 10 (4 pontos cada); mínimo de 50% do total, sem mínimo por matéria; só prova teórica para o cargo. Atualidades, Legislação e Específicos ainda sem banco próprio: simulado parcial (15 de 40).",
+   "observacao": "Concurso municipal efetivo (Concurso Público nº 01/2026); inscrições até 21/01/2027 às 18h. Objetiva de 40 questões (4 alternativas; banco do app tem 5) em até 3h, 100 pontos: Português 8, Matemática 7, Atualidades 7 e Legislação 8 (2 pontos cada) e Conhecimentos Específicos 10 (4 pontos cada); mínimo de 50% do total, sem mínimo por matéria; só prova teórica para o cargo. Específicos administrativos agora com banco próprio; faltam Atualidades e Legislação: simulado parcial (25 de 40).",
    "orgao": "Prefeitura Municipal de Capão Bonito do Sul (RS)",
    "palavras_chave": "capao bonito do sul rio grande do sul prefeitura agente administrativo legalle",
    "salario": "R$ 3.503,60 + auxílio-alimentação de R$ 500,00 (40h)",
@@ -2707,7 +2707,7 @@
       "questoes": 5
      },
      {
-      "nome": "Conhecimentos Específicos",
+      "nome": "Conhecimentos Específicos (Administrativo)",
       "peso": 0.25,
       "questoes": 20
      }
@@ -2719,7 +2719,7 @@
    "inscricoes_fim": "2026-12-28",
    "inscricoes_inicio": "2026-11-27",
    "link_edital": "https://2026cpvargem.fepese.org.br",
-   "observacao": "Concurso municipal efetivo (Edital nº 001/2026); inscrições só até 28/12/2026 às 16h. Objetiva de 40 questões (5 alternativas) em 3h30, 10 pontos (0,25 por questão): Português 5, Conhecimentos Gerais 5, Noções de Matemática e Informática 5, Legislação Municipal 5 e Conhecimentos Específicos 20; mínimo de 5,00, sem mínimo por matéria; só prova objetiva para o cargo. Legislação Municipal e Específicos ainda sem banco próprio: simulado parcial (15 de 40).",
+   "observacao": "Concurso municipal efetivo (Edital nº 001/2026); inscrições só até 28/12/2026 às 16h. Objetiva de 40 questões (5 alternativas) em 3h30, 10 pontos (0,25 por questão): Português 5, Conhecimentos Gerais 5, Noções de Matemática e Informática 5, Legislação Municipal 5 e Conhecimentos Específicos 20; mínimo de 5,00, sem mínimo por matéria; só prova objetiva para o cargo. Específicos administrativos agora com banco próprio; falta só Legislação Municipal: simulado parcial (35 de 40).",
    "orgao": "Prefeitura Municipal de Vargem (SC)",
    "palavras_chave": "vargem santa catarina prefeitura tecnico administrativo fepese",
    "salario": "R$ 2.350,00 (40h)",
@@ -2730,5 +2730,5 @@
    "vagas": "1 imediata + cadastro de reserva (70 vagas no total do concurso)"
   }
  ],
- "versao_catalogo": 9
+ "versao_catalogo": 10
 }
