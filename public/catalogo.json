@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25",
+ "atualizado_em": "2026-12-26",
  "concursos": [
   {
    "area": "Segurança pública",
@@ -2346,7 +2346,389 @@
    "taxa": "R$ 100,00",
    "uf": "DF",
    "vagas": "300 imediatas + 900 cadastro de reserva (10.604 vagas no total do edital)"
+  },
+  {
+   "area": "Educação",
+   "atualizado_em": "2026-12-26",
+   "banca": "Instituto Consulplan",
+   "cargo": "Monitor de Educação",
+   "data_prova": "2027-03-07",
+   "escolaridade": "Ensino médio completo + curso de formação em educação especial inclusiva (mín. 180h)",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Raciocínio Lógico",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Informática",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Legislação Educacional",
+      "peso": 2,
+      "questoes": 10
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 2,
+      "questoes": 10
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 40
+   },
+   "id": "prefeitura-gramado-rs-monitor-educacao-2026",
+   "inscricoes_fim": "2027-01-28",
+   "inscricoes_inicio": "2026-12-28",
+   "link_edital": "https://www.institutoconsulplan.org.br",
+   "observacao": "Concurso municipal efetivo de Educação (Edital nº 01/2026, assinado em 21/12/2026); inscrições de 28/12/2026 a 28/01/2027. Objetiva de 40 questões (4 alternativas; banco do app tem 5) em 3h, 60 pontos: Português 10, Raciocínio Lógico-matemático 5, Informática 5, Legislação Educacional e Tópicos Especiais 10 (peso 2) e Conhecimentos do Cargo 10 (peso 2); mínimo de 60% do total (36/60), sem mínimo por matéria; depois, avaliação psicológica eliminatória. Legislação Educacional e Conhecimentos do Cargo ainda sem banco próprio: simulado parcial (20 de 40).",
+   "orgao": "Prefeitura Municipal de Gramado (RS) — Secretaria Municipal de Educação",
+   "palavras_chave": "gramado rio grande do sul prefeitura monitor educacao consulplan sme",
+   "salario": "R$ 2.393,87 (30h)",
+   "sigla": "Gramado RS",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 90,00",
+   "uf": "RS",
+   "vagas": "50 imediatas + cadastro de reserva (190 vagas no total do concurso)"
+  },
+  {
+   "area": "Educação Física",
+   "atualizado_em": "2026-12-26",
+   "banca": "Instituto Consulplan",
+   "cargo": "Professor de Educação Física",
+   "data_prova": "2027-03-07",
+   "escolaridade": "Licenciatura plena em Educação Física + registro no CREF",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Raciocínio Lógico",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Legislação Educacional",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Gestão de Sala de Aula",
+      "peso": 2,
+      "questoes": 10
+     },
+     {
+      "nome": "Educação Física",
+      "peso": 2,
+      "questoes": 10
+     }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 40
+   },
+   "id": "prefeitura-gramado-rs-professor-ef-2026",
+   "inscricoes_fim": "2027-01-28",
+   "inscricoes_inicio": "2026-12-28",
+   "link_edital": "https://www.institutoconsulplan.org.br",
+   "observacao": "Concurso municipal efetivo de Educação (Edital nº 01/2026, assinado em 21/12/2026); inscrições de 28/12/2026 a 28/01/2027. Objetiva de 40 questões (4 alternativas; banco do app tem 5) em 4h com a discursiva, 60 pontos: Português 10, Raciocínio Lógico-matemático 5, Legislação Educacional 5, Conhecimentos Didático-Pedagógicos 10 (peso 2) e Conhecimentos do Cargo 10 (peso 2); mínimo de 60% (36/60). Depois: discursiva (mínimo 50%), títulos e avaliação psicológica. Legislação Educacional ainda sem banco próprio: simulado parcial (35 de 40).",
+   "orgao": "Prefeitura Municipal de Gramado (RS) — Secretaria Municipal de Educação",
+   "palavras_chave": "gramado rio grande do sul prefeitura professor educacao fisica consulplan sme",
+   "salario": "R$ 4.036,31 (25h)",
+   "sigla": "Gramado RS",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 190,00",
+   "uf": "RS",
+   "vagas": "2 imediatas + cadastro de reserva (190 vagas no total do concurso)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2026-12-26",
+   "banca": "Legalle Concursos",
+   "cargo": "Agente Administrativo",
+   "data_prova": "2027-01-31",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 2,
+      "questoes": 8
+     },
+     {
+      "nome": "Matemática",
+      "peso": 2,
+      "questoes": 7
+     },
+     {
+      "nome": "Atualidades",
+      "peso": 2,
+      "questoes": 7
+     },
+     {
+      "nome": "Legislação",
+      "peso": 2,
+      "questoes": 8
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 4,
+      "questoes": 10
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 40
+   },
+   "id": "prefeitura-jaquirana-rs-agente-administrativo-2026",
+   "inscricoes_fim": "2027-01-10",
+   "inscricoes_inicio": "2026-12-17",
+   "link_edital": "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2587/0880da96a8c1514cb9673e5b8ba3fb57.pdf",
+   "observacao": "Concurso municipal efetivo (Concurso Público nº 01/2026); inscrições até 10/01/2027 às 18h. Objetiva de 40 questões (4 alternativas; banco do app tem 5) em até 3h, 100 pontos: Português 8, Matemática 7, Atualidades 7 e Legislação 8 (2 pontos cada) e Conhecimentos Específicos 10 (4 pontos cada); mínimo de 50 pontos e ao menos 1 acerto em cada conteúdo; só prova objetiva. Atualidades, Legislação e Específicos ainda sem banco próprio: simulado parcial (15 de 40).",
+   "orgao": "Prefeitura Municipal de Jaquirana (RS)",
+   "palavras_chave": "jaquirana rio grande do sul prefeitura agente administrativo legalle",
+   "salario": "R$ 2.543,97 (40h)",
+   "sigla": "Jaquirana RS",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 90,00",
+   "uf": "RS",
+   "vagas": "2 imediatas + cadastro de reserva (66 vagas no total do concurso)"
+  },
+  {
+   "area": "Educação Física",
+   "atualizado_em": "2026-12-26",
+   "banca": "Legalle Concursos",
+   "cargo": "Professor de Educação Física",
+   "data_prova": "2027-01-31",
+   "escolaridade": "Licenciatura plena em Educação Física",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1.75,
+      "questoes": 10
+     },
+     {
+      "nome": "Legislação",
+      "peso": 1.5,
+      "questoes": 10
+     },
+     {
+      "nome": "Gestão de Sala de Aula",
+      "peso": 1.75,
+      "questoes": 10
+     },
+     {
+      "nome": "Educação Física",
+      "peso": 4,
+      "questoes": 10
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 40
+   },
+   "id": "prefeitura-jaquirana-rs-professor-ef-2026",
+   "inscricoes_fim": "2027-01-10",
+   "inscricoes_inicio": "2026-12-17",
+   "link_edital": "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2587/0880da96a8c1514cb9673e5b8ba3fb57.pdf",
+   "observacao": "Concurso municipal efetivo (Concurso Público nº 01/2026); inscrições até 10/01/2027 às 18h. Objetiva de 40 questões (4 alternativas; banco do app tem 5) em até 3h, 90 pontos: Português 10 (1,75 cada), Legislação 10 (1,50), Fundamentos da Educação 10 (1,75) e Conhecimentos Específicos 10 (4,00); mínimo de 45 pontos e ao menos 1 acerto em cada conteúdo; depois, prova de títulos (até 10 pontos). Legislação ainda sem banco próprio: simulado parcial (30 de 40).",
+   "orgao": "Prefeitura Municipal de Jaquirana (RS)",
+   "palavras_chave": "jaquirana rio grande do sul prefeitura professor educacao fisica legalle",
+   "salario": "R$ 2.527,35 (20h)",
+   "sigla": "Jaquirana RS",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 120,00",
+   "uf": "RS",
+   "vagas": "1 imediata + cadastro de reserva (66 vagas no total do concurso)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2026-12-26",
+   "banca": "Legalle Concursos",
+   "cargo": "Agente Administrativo",
+   "data_prova": "2027-02-14",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 2,
+      "questoes": 8
+     },
+     {
+      "nome": "Matemática",
+      "peso": 2,
+      "questoes": 7
+     },
+     {
+      "nome": "Atualidades",
+      "peso": 2,
+      "questoes": 7
+     },
+     {
+      "nome": "Legislação",
+      "peso": 2,
+      "questoes": 8
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 4,
+      "questoes": 10
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 40
+   },
+   "id": "prefeitura-capao-bonito-do-sul-rs-agente-administrativo-2026",
+   "inscricoes_fim": "2027-01-21",
+   "inscricoes_inicio": "2026-12-23",
+   "link_edital": "https://portal.editais.legalleconcursos.com.br/edital/ver/2590",
+   "observacao": "Concurso municipal efetivo (Concurso Público nº 01/2026); inscrições até 21/01/2027 às 18h. Objetiva de 40 questões (4 alternativas; banco do app tem 5) em até 3h, 100 pontos: Português 8, Matemática 7, Atualidades 7 e Legislação 8 (2 pontos cada) e Conhecimentos Específicos 10 (4 pontos cada); mínimo de 50% do total, sem mínimo por matéria; só prova teórica para o cargo. Atualidades, Legislação e Específicos ainda sem banco próprio: simulado parcial (15 de 40).",
+   "orgao": "Prefeitura Municipal de Capão Bonito do Sul (RS)",
+   "palavras_chave": "capao bonito do sul rio grande do sul prefeitura agente administrativo legalle",
+   "salario": "R$ 3.503,60 + auxílio-alimentação de R$ 500,00 (40h)",
+   "sigla": "Capão Bonito do Sul RS",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 138,99",
+   "uf": "RS",
+   "vagas": "1 imediata + cadastro de reserva (27 vagas no total do concurso)"
+  },
+  {
+   "area": "Educação",
+   "atualizado_em": "2026-12-26",
+   "banca": "Instituto Avança São Paulo (AVANÇASP)",
+   "cargo": "Agente de Apoio Escolar",
+   "data_prova": "2027-02-28",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 2.5,
+      "questoes": 10
+     },
+     {
+      "nome": "Raciocínio Lógico",
+      "peso": 2.5,
+      "questoes": 5
+     },
+     {
+      "nome": "Informática",
+      "peso": 2.5,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 2.5,
+      "questoes": 20
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 40
+   },
+   "id": "prefeitura-sao-miguel-arcanjo-sp-agente-apoio-escolar-2026",
+   "inscricoes_fim": "2027-01-25",
+   "inscricoes_inicio": "2026-12-23",
+   "link_edital": "https://avancasp.selecao.net.br/informacoes/305/",
+   "observacao": "Concurso municipal para emprego público CLT (Edital nº 02/2026, de 23/12/2026); inscrições até 25/01/2027. Objetiva de 40 questões (5 alternativas) em 3h, 100 pontos (2,5 por questão): Português 10, Matemática e Raciocínio Lógico 5, Noções de Informática 5 e Conhecimentos Específicos 20; mínimo de 50 pontos, sem mínimo por matéria; só prova objetiva para o cargo. Específicos de apoio escolar ainda sem banco próprio: simulado parcial (20 de 40).",
+   "orgao": "Prefeitura Municipal de São Miguel Arcanjo (SP)",
+   "palavras_chave": "sao miguel arcanjo sao paulo prefeitura agente apoio escolar avancasp",
+   "salario": "R$ 1.835,81 + cartão alimentação de R$ 465,24 (40h)",
+   "sigla": "São Miguel Arcanjo SP",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 58,00",
+   "uf": "SP",
+   "vagas": "5 imediatas + cadastro de reserva (14 vagas no total do concurso)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2026-12-26",
+   "banca": "Fundação de Estudos e Pesquisas Socioeconômicos (FEPESE/UFSC)",
+   "cargo": "Técnico Administrativo",
+   "data_prova": "2027-01-31",
+   "escolaridade": "Ensino superior incompleto (cursando)",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 0.25,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Gerais",
+      "peso": 0.25,
+      "questoes": 5
+     },
+     {
+      "nome": "Matemática",
+      "peso": 0.25,
+      "questoes": 5
+     },
+     {
+      "nome": "Legislação Municipal",
+      "peso": 0.25,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 0.25,
+      "questoes": 20
+     }
+    ],
+    "tempo_minutos": 210,
+    "total_questoes": 40
+   },
+   "id": "prefeitura-vargem-sc-tecnico-administrativo-2026",
+   "inscricoes_fim": "2026-12-28",
+   "inscricoes_inicio": "2026-11-27",
+   "link_edital": "https://2026cpvargem.fepese.org.br",
+   "observacao": "Concurso municipal efetivo (Edital nº 001/2026); inscrições só até 28/12/2026 às 16h. Objetiva de 40 questões (5 alternativas) em 3h30, 10 pontos (0,25 por questão): Português 5, Conhecimentos Gerais 5, Noções de Matemática e Informática 5, Legislação Municipal 5 e Conhecimentos Específicos 20; mínimo de 5,00, sem mínimo por matéria; só prova objetiva para o cargo. Legislação Municipal e Específicos ainda sem banco próprio: simulado parcial (15 de 40).",
+   "orgao": "Prefeitura Municipal de Vargem (SC)",
+   "palavras_chave": "vargem santa catarina prefeitura tecnico administrativo fepese",
+   "salario": "R$ 2.350,00 (40h)",
+   "sigla": "Vargem SC",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 120,00",
+   "uf": "SC",
+   "vagas": "1 imediata + cadastro de reserva (70 vagas no total do concurso)"
   }
  ],
- "versao_catalogo": 8
+ "versao_catalogo": 9
 }
