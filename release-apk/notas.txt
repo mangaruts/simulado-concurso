@@ -1,1 +1,1 @@
-Contador anônimo de usuários: o app conta aparelhos de forma anônima, com cidade e estado aproximados da conexão (sem GPS e sem guardar IP), 1x/dia ao abrir, com código aleatório guardado só no aparelho e nenhum dado pessoal enviado — para saber quantas pessoas usam o app e onde. Aviso de transparência e botão "Contagem anônima de usuários" para desligar no fim da tela inicial. Banco com 2.026 questões e catálogo v11 (54 concursos) sem mudanças.
+Melhorias e correções.
