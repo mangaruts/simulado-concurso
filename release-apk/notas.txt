@@ -1,1 +1,1 @@
-Melhorias e correções.
+Botão Voltar à lista também no topo da ficha do concurso.
