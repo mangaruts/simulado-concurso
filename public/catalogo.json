@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-26",
+ "atualizado_em": "2026-12-27",
  "concursos": [
   {
    "area": "Segurança pública",
@@ -2732,7 +2732,412 @@
    "taxa": "R$ 120,00",
    "uf": "SC",
    "vagas": "1 imediata + cadastro de reserva (70 vagas no total do concurso)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2026-12-27",
+   "banca": "W2 Auditores e Consultores",
+   "cargo": "Agente Administrativo",
+   "data_prova": "2027-01-31",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 2,
+      "questoes": 10
+     },
+     {
+      "nome": "Matemática",
+      "peso": 2,
+      "questoes": 10
+     },
+     {
+      "nome": "Noções de Administração Pública",
+      "peso": 2,
+      "questoes": 10
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 4,
+      "pool": "Conhecimentos Específicos (Administrativo)",
+      "questoes": 10
+     }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 40
+   },
+   "id": "prefeitura-ponte-branca-mt-agente-administrativo-2026",
+   "inscricoes_fim": "2027-01-20",
+   "inscricoes_inicio": "2026-12-22",
+   "link_edital": "https://anexos-r2.selecao.net.br/uploads/41/concursos/303/anexos/c7dc7c74-265a-4355-8d8a-d236325714da.pdf",
+   "observacao": "Concurso municipal efetivo (Edital nº 001/2026); inscrições até 20/01/2027 às 17h (horário de Cuiabá). Objetiva de 40 questões (4 alternativas no edital; banco do app tem 5) em até 4h, 100 pontos, mínimo de 50: Português 10 (peso 2), Matemática/Raciocínio Lógico 10 (peso 2), Noções de Administração Pública 10 (peso 2) e Conhecimentos Específicos 10 (peso 4). Simulado completo no app, com banco em nível médio geral.",
+   "orgao": "Prefeitura Municipal de Ponte Branca (MT)",
+   "palavras_chave": "ponte branca mato grosso prefeitura agente administrativo w2",
+   "salario": "R$ 1.770,77",
+   "sigla": "Ponte Branca MT",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 80,00",
+   "uf": "MT",
+   "vagas": "9 + cadastro de reserva (41 vagas no total do concurso)"
+  },
+  {
+   "area": "Educação Física",
+   "atualizado_em": "2026-12-27",
+   "banca": "W2 Auditores e Consultores",
+   "cargo": "Professor de Educação Física",
+   "data_prova": "2027-01-31",
+   "escolaridade": "Licenciatura em Educação Física + registro profissional",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 2,
+      "questoes": 10
+     },
+     {
+      "nome": "Informática",
+      "peso": 2,
+      "questoes": 10
+     },
+     {
+      "nome": "Noções de Administração Pública",
+      "peso": 2,
+      "questoes": 10
+     },
+     {
+      "nome": "Educação Física",
+      "peso": 4,
+      "questoes": 10
+     }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 40
+   },
+   "id": "prefeitura-ponte-branca-mt-professor-ef-2026",
+   "inscricoes_fim": "2027-01-20",
+   "inscricoes_inicio": "2026-12-22",
+   "link_edital": "https://anexos-r2.selecao.net.br/uploads/41/concursos/303/anexos/c7dc7c74-265a-4355-8d8a-d236325714da.pdf",
+   "observacao": "Concurso municipal efetivo (Edital nº 001/2026); inscrições até 20/01/2027 às 17h (horário de Cuiabá). Objetiva de nível superior com 40 questões (4 alternativas no edital; banco do app tem 5) em até 4h, 100 pontos, mínimo de 50: Português 10 (peso 2), Informática 10 (peso 2), Noções de Administração Pública 10 (peso 2) e Conhecimentos Específicos de Educação Física 10 (peso 4); depois, prova de títulos classificatória (até 9 pontos). Simulado completo no app.",
+   "orgao": "Prefeitura Municipal de Ponte Branca (MT)",
+   "palavras_chave": "ponte branca mato grosso prefeitura professor educacao fisica w2",
+   "salario": "R$ 5.771,96 (30h)",
+   "sigla": "Ponte Branca MT",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 120,00",
+   "uf": "MT",
+   "vagas": "1 + cadastro de reserva (41 vagas no total do concurso)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2026-12-27",
+   "banca": "Instituto Brasileiro de Gestão e Pesquisa (IBGP)",
+   "cargo": "Agente Administrativo",
+   "data_prova": "2027-02-21",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 3,
+      "questoes": 10
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 3,
+      "pool": "Conhecimentos Específicos (Administrativo)",
+      "questoes": 10
+     },
+     {
+      "nome": "Raciocínio Lógico",
+      "peso": 2,
+      "questoes": 5
+     },
+     {
+      "nome": "Informática",
+      "peso": 2,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Gerais",
+      "peso": 2,
+      "questoes": 5
+     },
+     {
+      "nome": "Legislação",
+      "peso": 2,
+      "questoes": 5
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 40
+   },
+   "id": "camara-nova-mamore-ro-agente-administrativo-2026",
+   "inscricoes_fim": "2027-01-21",
+   "inscricoes_inicio": "2026-12-14",
+   "link_edital": "https://novamamore.ro.gov.br/prefeitura-e-camara-municipal-de-nova-mamore-anunciam-concurso-publico-unificado-2026-com-87-vagas-imediatas/",
+   "observacao": "Concurso efetivo unificado Prefeitura/Câmara (Edital nº 01/2026); inscrições prorrogadas até 21/01/2027. Objetiva de nível médio com 40 questões (4 alternativas no edital; banco do app tem 5) em 3h, 100 pontos, mínimo de 50: Português 10 (peso 3), Conhecimentos Específicos de Administração Pública 10 (peso 3), Raciocínio Lógico 5, Informática 5, Conhecimentos Gerais 5 e Legislação 5 (peso 2). Legislação e Conhecimentos Gerais usam o banco geral do app, sem questões específicas de Nova Mamoré. Simulado completo no app.",
+   "orgao": "Câmara Municipal de Nova Mamoré (RO) — Concurso Unificado Prefeitura/Câmara",
+   "palavras_chave": "nova mamore rondonia camara prefeitura agente administrativo ibgp unificado",
+   "salario": "R$ 2.221,09 (40h)",
+   "sigla": "Nova Mamoré RO",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 100,00",
+   "uf": "RO",
+   "vagas": "3 (87 vagas no total do concurso unificado)"
+  },
+  {
+   "area": "Segurança pública",
+   "atualizado_em": "2026-12-27",
+   "banca": "Instituto Igeduc",
+   "cargo": "Guarda Municipal",
+   "data_prova": "2027-03-14",
+   "escolaridade": "Ensino médio completo + CNH categorias A e B",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1.5,
+      "questoes": 5
+     },
+     {
+      "nome": "Raciocínio Lógico",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Informática",
+      "peso": 1.1,
+      "questoes": 5
+     },
+     {
+      "nome": "Legislação Extravagante",
+      "peso": 2.5,
+      "pool": "Legislação",
+      "questoes": 20
+     },
+     {
+      "nome": "Código Penal",
+      "peso": 2.2,
+      "pool": "Direito Penal",
+      "questoes": 10
+     },
+     {
+      "nome": "Direito Constitucional",
+      "peso": 2,
+      "questoes": 5
+     }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 50
+   },
+   "id": "prefeitura-gloria-do-goita-pe-guarda-municipal-2026",
+   "inscricoes_fim": "2027-02-15",
+   "inscricoes_inicio": "2026-12-02",
+   "link_edital": "https://igeduc.selecao.net.br/informacoes/187/",
+   "observacao": "Concurso municipal efetivo (Edital nº 001/2026, atualizado em 09/12/2026); inscrições até 15/02/2027 às 12h. Objetiva de 50 questões (5 alternativas) em 4h, 100 pontos; eliminado quem fizer menos de 50 pontos ou zerar qualquer disciplina: Português 5 (1,5 ponto cada), Raciocínio Lógico 5 (1), Informática 5 (1,1), Legislação Extravagante 20 (2,5), Código Penal 10 (2,2) e Direito Constitucional 5 (2). Depois: teste físico, avaliação psicológica, exames de saúde, investigação social e curso de formação. Legislação Extravagante usa o banco geral de Legislação do app. Simulado completo no app.",
+   "orgao": "Prefeitura Municipal de Glória do Goitá (PE)",
+   "palavras_chave": "gloria do goita pernambuco prefeitura guarda municipal gcm igeduc",
+   "salario": "R$ 2.376,00 (plantão 12x36 ou 24x72)",
+   "sigla": "Glória do Goitá PE",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 160,00",
+   "uf": "PE",
+   "vagas": "16 imediatas"
+  },
+  {
+   "area": "Segurança pública",
+   "atualizado_em": "2026-12-27",
+   "banca": "Instituto Idecan",
+   "cargo": "Oficial Investigador de Polícia",
+   "data_prova": "2027-02-28",
+   "escolaridade": "Ensino superior em qualquer área + CNH categoria AB",
+   "esfera": "estadual",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 6
+     },
+     {
+      "nome": "Raciocínio Lógico",
+      "peso": 1,
+      "questoes": 6
+     },
+     {
+      "nome": "Informática",
+      "peso": 1,
+      "questoes": 8
+     },
+     {
+      "nome": "Realidade do Acre",
+      "peso": 1,
+      "pool": "Conhecimentos Gerais",
+      "questoes": 4
+     },
+     {
+      "nome": "Direito Constitucional",
+      "peso": 1,
+      "questoes": 3
+     },
+     {
+      "nome": "Direito Administrativo",
+      "peso": 1,
+      "questoes": 3
+     },
+     {
+      "nome": "Direito Penal e Processual Penal",
+      "peso": 1,
+      "pool": "Direito Penal",
+      "questoes": 6
+     },
+     {
+      "nome": "Legislação Institucional",
+      "peso": 1,
+      "pool": "Legislação",
+      "questoes": 4
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 2,
+      "pool": "Conhecimentos Específicos (PC AC)",
+      "questoes": 60
+     }
+    ],
+    "tempo_minutos": 300,
+    "total_questoes": 100
+   },
+   "id": "pc-ac-oficial-investigador-2026",
+   "inscricoes_fim": "2027-01-14",
+   "inscricoes_inicio": "2026-11-11",
+   "link_edital": "https://agencia.ac.gov.br/governo-prorroga-as-inscricoes-para-concurso-da-policia-civil-ate-janeiro/",
+   "observacao": "Concurso estadual efetivo (Edital nº 001/2026 SEAD/PCAC; inscrições prorrogadas até 14/01/2027 e provas adiadas para 28/02/2027). Objetiva de 100 questões (5 alternativas), 160 pontos, em 5h junto com a redação: Português 6, Raciocínio Lógico 6, Informática 8, Realidade do Acre 4, Direito Constitucional 3, Direito Administrativo 3, Direito Penal e Processual Penal 6 e Legislação Institucional 4 (peso 1), mais Conhecimentos Específicos 60 (peso 2); mínimo de 50% do total, sem zerar disciplina. Depois: redação, títulos, aptidão física, psicotécnico, exames, investigação social e curso de formação. SIMULADO PARCIAL no app: monta 40 das 100 questões (faltam os 60 Conhecimentos Específicos do cargo); Realidade do Acre e Legislação Institucional usam bancos gerais do app.",
+   "orgao": "Polícia Civil do Estado do Acre (PC-AC)",
+   "palavras_chave": "pc ac acre policia civil oficial investigador idecan",
+   "salario": "R$ 6.342,07",
+   "sigla": "PC AC",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 105,00",
+   "uf": "AC",
+   "vagas": "74 (67 ampla concorrência + 7 PcD; 139 vagas no total do concurso)"
+  },
+  {
+   "area": "Segurança pública",
+   "atualizado_em": "2026-12-27",
+   "banca": "Fundação Cesgranrio",
+   "cargo": "Aluno-Oficial — Curso de Formação de Oficiais (CFO/QOEM)",
+   "data_prova": "2027-02-20",
+   "escolaridade": "Bacharelado em Direito; 18 a 32 anos",
+   "esfera": "estadual",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Direito Administrativo",
+      "peso": 1,
+      "questoes": 15
+     },
+     {
+      "nome": "Direito Constitucional",
+      "peso": 1,
+      "questoes": 15
+     },
+     {
+      "nome": "Direito Penal",
+      "peso": 1,
+      "questoes": 15
+     },
+     {
+      "nome": "Direito Processual Penal",
+      "peso": 1,
+      "questoes": 15
+     },
+     {
+      "nome": "Direito Penal Militar",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Direitos Humanos",
+      "peso": 1,
+      "questoes": 10
+     }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 80
+   },
+   "id": "pmerj-cfo-aluno-oficial-2027",
+   "inscricoes_fim": "2027-01-12",
+   "inscricoes_inicio": "2026-12-16",
+   "link_edital": "https://concursos.sepm.rj.gov.br/",
+   "observacao": "Seleção para CURSO de formação de oficiais (Edital de Abertura nº 001/2026 SEPM/RJ) — quem passa entra como Cadete, não é cargo efetivo imediato; inscrições até 12/01/2027. Objetiva só de Direito: 80 questões (5 alternativas) em 4h, 1 ponto cada; mínimo de 48 pontos (60%) sem zerar disciplina: Direito Administrativo 15, Constitucional 15, Penal 15, Processual Penal 15, Penal Militar 10 e Direitos Humanos 10. No dia seguinte, prova discursiva com 4 questões; depois, exames de saúde, físico, psicológico, social/toxicológico e documental. SIMULADO PARCIAL no app: monta 70 das 80 questões (faltam as 10 de Direito Penal Militar); banco jurídico em nível geral, abaixo do nível de bacharel em Direito da prova real.",
+   "orgao": "Polícia Militar do Estado do Rio de Janeiro (PMERJ)",
+   "palavras_chave": "pmerj rio de janeiro policia militar oficial cfo aluno oficial cesgranrio",
+   "salario": "R$ 4.604,13 como Cadete do 1º ano (sobe na carreira)",
+   "sigla": "PMERJ CFO",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 173,89",
+   "uf": "RJ",
+   "vagas": "100 + cadastro de reserva"
+  },
+  {
+   "area": "Militar",
+   "atualizado_em": "2026-12-27",
+   "banca": "Marinha do Brasil (cada Distrito Naval)",
+   "cargo": "Praça Temporário — Cabo / Marinheiro-Especializado (SMV/RM2)",
+   "data_prova": "2027-03-14",
+   "escolaridade": "Ensino fundamental + curso de formação inicial/continuada (Marinheiro-Especializado) ou ensino médio técnico (Cabo); 18 a menos de 41 anos na incorporação",
+   "esfera": "federal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 2.5,
+      "questoes": 40
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 40
+   },
+   "id": "marinha-smv-pracas-temporarios-2027",
+   "inscricoes_fim": "2027-02-03",
+   "inscricoes_inicio": "2026-12-10",
+   "link_edital": "https://www.agencia.marinha.mil.br/vem-pra-marinha/marinha-abre-selecao-com-mais-de-600-vagas-para-pracas-temporarios-em-todo-o-pais",
+   "observacao": "Processo seletivo TEMPORÁRIO (PS-SMV-PR/2027) — serviço de até 8 anos, sem estabilidade, NÃO é concurso para cargo efetivo; cada Distrito Naval tem seu Aviso de Convocação e a inscrição é no distrito escolhido, até 03/02/2027. Prova objetiva só de Língua Portuguesa: 40 questões (5 alternativas) em 3h, 2,5 pontos cada (100 no total); eliminado quem fizer menos de 40 pontos ou ficar fora das maiores notas até 3 vezes o número de vagas. Depois: títulos, verificação documental, inspeção de saúde e teste de aptidão física. Simulado completo no app.",
+   "orgao": "Marinha do Brasil — Serviço Militar Voluntário (9 Distritos Navais)",
+   "palavras_chave": "marinha smv pracas temporario cabo marinheiro especializado rm2 militar voluntario",
+   "salario": "R$ 2.792,70 (Marinheiro-Especializado) a R$ 3.835,42 (Cabo), após a formação",
+   "sigla": "Marinha SMV",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 75,00",
+   "uf": "BR",
+   "vagas": "678 (569 Cabo + 109 Marinheiro-Especializado)"
   }
  ],
- "versao_catalogo": 11
+ "versao_catalogo": 12
 }
