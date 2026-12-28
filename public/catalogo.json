@@ -433,6 +433,7 @@
      {
       "nome": "Conhecimentos Específicos",
       "peso": 4,
+      "pool": "Conhecimentos Específicos (Guarda Municipal)",
       "questoes": 15
      }
     ],
@@ -1503,6 +1504,7 @@
      {
       "nome": "Conhecimentos Específicos",
       "peso": 1,
+      "pool": "Conhecimentos Específicos (CREF)",
       "questoes": 30
      }
     ],
@@ -1641,6 +1643,7 @@
      {
       "nome": "Conhecimentos Específicos",
       "peso": 2,
+      "pool": "Conhecimentos Específicos (Defensoria)",
       "questoes": 40
      }
     ],
@@ -1707,6 +1710,7 @@
      {
       "nome": "Conhecimentos Específicos",
       "peso": 1,
+      "pool": "Conhecimentos Específicos (CRO)",
       "questoes": 40
      }
     ],
@@ -1748,6 +1752,7 @@
      {
       "nome": "Conhecimentos Específicos",
       "peso": 3,
+      "pool": "Conhecimentos Específicos (TRT)",
       "questoes": 40
      }
     ],
@@ -1789,6 +1794,7 @@
      {
       "nome": "Conhecimentos Específicos",
       "peso": 1,
+      "pool": "Conhecimentos Específicos (PGE)",
       "questoes": 60
      }
     ],
@@ -2075,6 +2081,7 @@
      {
       "nome": "Conhecimentos Específicos",
       "peso": 2,
+      "pool": "Conhecimentos Específicos (Defensoria)",
       "questoes": 40
      }
     ],
@@ -3558,5 +3565,5 @@
    "vagas": "Cadastro de reserva (55 vagas imediatas em 32 cargos nos 3 editais)"
   }
  ],
- "versao_catalogo": 13
+ "versao_catalogo": 14
 }
