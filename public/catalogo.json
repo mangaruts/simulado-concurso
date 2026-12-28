@@ -55,7 +55,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 110,00",
    "uf": "SP",
-   "vagas": "2.000"
+   "vagas": "2.000",
+   "nivel_prova": "medio"
   },
   {
    "area": "Educação",
@@ -96,7 +97,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 64,00",
    "uf": "SP",
-   "vagas": "415 (Educação Física, de 5.000 no total)"
+   "vagas": "415 (Educação Física, de 5.000 no total)",
+   "nivel_prova": "superior"
   },
   {
    "area": "Fiscal",
@@ -182,7 +184,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 130,00",
    "uf": "BR",
-   "vagas": "116"
+   "vagas": "116",
+   "nivel_prova": "superior"
   },
   {
    "area": "Educação Física",
@@ -236,7 +239,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 70,00",
    "uf": "DF",
-   "vagas": "2 imediatas + 58 cadastro de reserva"
+   "vagas": "2 imediatas + 58 cadastro de reserva",
+   "nivel_prova": "superior"
   },
   {
    "area": "Previdência",
@@ -277,7 +281,8 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 60,00",
    "uf": "MA",
-   "vagas": "13 + cadastro de reserva"
+   "vagas": "13 + cadastro de reserva",
+   "nivel_prova": "medio"
   },
   {
    "area": "Bancária",
@@ -348,7 +353,8 @@
    "situacao": "previsto",
    "taxa": "A definir (último edital: R$ 50,00)",
    "uf": "BR",
-   "vagas": "A definir"
+   "vagas": "A definir",
+   "nivel_prova": "medio"
   },
   {
    "area": "Previdência",
@@ -395,7 +401,8 @@
    "situacao": "previsto",
    "taxa": "A definir (último edital: R$ 85,00)",
    "uf": "BR",
-   "vagas": "Pedido de 8.501 vagas, sem autorização"
+   "vagas": "Pedido de 8.501 vagas, sem autorização",
+   "nivel_prova": "medio"
   },
   {
    "area": "Segurança pública",
@@ -452,7 +459,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 115,00",
    "uf": "PA",
-   "vagas": "60 imediatas + 67 cadastro de reserva"
+   "vagas": "60 imediatas + 67 cadastro de reserva",
+   "nivel_prova": "medio"
   },
   {
    "area": "Educação",
@@ -508,7 +516,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 130,00",
    "uf": "AM",
-   "vagas": "4 (Educação Física, de 301 no total) + cadastro de reserva"
+   "vagas": "4 (Educação Física, de 301 no total) + cadastro de reserva",
+   "nivel_prova": "superior"
   },
   {
    "area": "Administrativa",
@@ -559,7 +568,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 100,00",
    "uf": "GO",
-   "vagas": "5 (de 105 no total) + cadastro de reserva"
+   "vagas": "5 (de 105 no total) + cadastro de reserva",
+   "nivel_prova": "medio"
   },
   {
    "area": "Educação",
@@ -610,7 +620,8 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 170,00",
    "uf": "GO",
-   "vagas": "4 + 12 cadastro de reserva (de 261 no total)"
+   "vagas": "4 + 12 cadastro de reserva (de 261 no total)",
+   "nivel_prova": "superior"
   },
   {
    "area": "Administrativa",
@@ -666,7 +677,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 100,00",
    "uf": "PR",
-   "vagas": "3 (de 34 no total) + cadastro de reserva"
+   "vagas": "3 (de 34 no total) + cadastro de reserva",
+   "nivel_prova": "medio"
   },
   {
    "area": "Educação",
@@ -717,7 +729,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 120,00",
    "uf": "SP",
-   "vagas": "10 + cadastro de reserva"
+   "vagas": "10 + cadastro de reserva",
+   "nivel_prova": "superior"
   },
   {
    "area": "Marinha Mercante",
@@ -758,7 +771,8 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 8,00",
    "uf": "PA",
-   "vagas": "120 vagas (4 turmas de 30: 60 para 2027 e 60 para 2028)"
+   "vagas": "120 vagas (4 turmas de 30: 60 para 2027 e 60 para 2028)",
+   "nivel_prova": "fundamental"
   },
   {
    "area": "Marinha Mercante",
@@ -799,7 +813,8 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 8,00",
    "uf": "PA",
-   "vagas": "120 vagas (4 turmas de 30: 60 para 2027 e 60 para 2028)"
+   "vagas": "120 vagas (4 turmas de 30: 60 para 2027 e 60 para 2028)",
+   "nivel_prova": "fundamental"
   },
   {
    "area": "Marinha Mercante",
@@ -839,7 +854,8 @@
    "situacao": "previsto",
    "taxa": "A definir no edital da Capitania",
    "uf": "PA",
-   "vagas": "30 vagas (1 turma)"
+   "vagas": "30 vagas (1 turma)",
+   "nivel_prova": "fundamental"
   },
   {
    "area": "Marinha Mercante",
@@ -879,7 +895,8 @@
    "situacao": "previsto",
    "taxa": "A definir no edital da Capitania",
    "uf": "PA",
-   "vagas": "30 vagas (1 turma)"
+   "vagas": "30 vagas (1 turma)",
+   "nivel_prova": "fundamental"
   },
   {
    "area": "Marinha Mercante",
@@ -919,7 +936,8 @@
    "situacao": "previsto",
    "taxa": "A definir no edital da Capitania",
    "uf": "PA",
-   "vagas": "30 vagas (1 turma)"
+   "vagas": "30 vagas (1 turma)",
+   "nivel_prova": "fundamental"
   },
   {
    "area": "Marinha Mercante",
@@ -960,7 +978,8 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 85,00",
    "uf": "RJ",
-   "vagas": "50 vagas (1 turma)"
+   "vagas": "50 vagas (1 turma)",
+   "nivel_prova": "fundamental"
   },
   {
    "area": "Marinha Mercante",
@@ -1000,7 +1019,8 @@
    "situacao": "previsto",
    "taxa": "A definir no edital do CIAGA",
    "uf": "RJ",
-   "vagas": "30 vagas (1 turma)"
+   "vagas": "30 vagas (1 turma)",
+   "nivel_prova": "medio"
   },
   {
    "area": "Marinha Mercante",
@@ -1040,7 +1060,8 @@
    "situacao": "previsto",
    "taxa": "A definir no edital do CIAGA",
    "uf": "RJ",
-   "vagas": "30 vagas (1 turma)"
+   "vagas": "30 vagas (1 turma)",
+   "nivel_prova": "medio"
   },
   {
    "area": "Regulação e proteção de dados",
@@ -1087,7 +1108,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 160,00",
    "uf": "BR",
-   "vagas": "10 imediatas + cadastro de reserva (limite de 66 aprovados)"
+   "vagas": "10 imediatas + cadastro de reserva (limite de 66 aprovados)",
+   "nivel_prova": "superior"
   },
   {
    "area": "Regulação e proteção de dados",
@@ -1134,7 +1156,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 160,00",
    "uf": "BR",
-   "vagas": "25 imediatas + cadastro de reserva (limite de 117 aprovados)"
+   "vagas": "25 imediatas + cadastro de reserva (limite de 117 aprovados)",
+   "nivel_prova": "superior"
   },
   {
    "area": "Regulação e proteção de dados",
@@ -1181,7 +1204,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 160,00",
    "uf": "BR",
-   "vagas": "10 imediatas + cadastro de reserva (limite de 62 aprovados)"
+   "vagas": "10 imediatas + cadastro de reserva (limite de 62 aprovados)",
+   "nivel_prova": "superior"
   },
   {
    "area": "Regulação e proteção de dados",
@@ -1228,7 +1252,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 160,00",
    "uf": "BR",
-   "vagas": "5 imediatas + cadastro de reserva (limite de 41 aprovados)"
+   "vagas": "5 imediatas + cadastro de reserva (limite de 41 aprovados)",
+   "nivel_prova": "superior"
   },
   {
    "area": "Educação",
@@ -1282,7 +1307,8 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 190,00",
    "uf": "DF",
-   "vagas": "198 imediatas + 399 cadastro de reserva (Educação Física, de 10.604 no total)"
+   "vagas": "198 imediatas + 399 cadastro de reserva (Educação Física, de 10.604 no total)",
+   "nivel_prova": "superior"
   },
   {
    "area": "Militar — escola militar",
@@ -1333,7 +1359,8 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 56,00",
    "uf": "BR",
-   "vagas": "1.000 (840 homens e 160 mulheres)"
+   "vagas": "1.000 (840 homens e 160 mulheres)",
+   "nivel_prova": "medio"
   },
   {
    "area": "Segurança pública",
@@ -1375,7 +1402,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 250,00",
    "uf": "PE",
-   "vagas": "700"
+   "vagas": "700",
+   "nivel_prova": "superior"
   },
   {
    "area": "Segurança pública",
@@ -1466,7 +1494,8 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 220,00",
    "uf": "TO",
-   "vagas": "323 (de 452 no total, com Delegado e Perito)"
+   "vagas": "323 (de 452 no total, com Delegado e Perito)",
+   "nivel_prova": "superior"
   },
   {
    "area": "Educação Física",
@@ -1523,7 +1552,8 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 64,00",
    "uf": "BA",
-   "vagas": "2 imediatas + 20 cadastro de reserva (de 29 no total)"
+   "vagas": "2 imediatas + 20 cadastro de reserva (de 29 no total)",
+   "nivel_prova": "superior"
   },
   {
    "area": "Educação",
@@ -1579,7 +1609,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 150,00",
    "uf": "MA",
-   "vagas": "2 imediatas + 2 cadastro de reserva (1+1 urbana, 1+1 rural; de 97 imediatas no total)"
+   "vagas": "2 imediatas + 2 cadastro de reserva (1+1 urbana, 1+1 rural; de 97 imediatas no total)",
+   "nivel_prova": "superior"
   },
   {
    "area": "Educação",
@@ -1620,7 +1651,8 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 120,00",
    "uf": "MA",
-   "vagas": "118 + cadastro de reserva (de 2.317 vagas do Edital nº 01/2026)"
+   "vagas": "118 + cadastro de reserva (de 2.317 vagas do Edital nº 01/2026)",
+   "nivel_prova": "superior"
   },
   {
    "area": "Administrativa",
@@ -1662,7 +1694,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 103,00",
    "uf": "PB",
-   "vagas": "9 + cadastro de reserva (20 vagas no total do concurso)"
+   "vagas": "9 + cadastro de reserva (20 vagas no total do concurso)",
+   "nivel_prova": "medio"
   },
   {
    "area": "Administrativa",
@@ -1729,7 +1762,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 70,00",
    "uf": "PR",
-   "vagas": "4 (3 em Curitiba e 1 em Foz do Iguaçu; 12 vagas no total do concurso)"
+   "vagas": "4 (3 em Curitiba e 1 em Foz do Iguaçu; 12 vagas no total do concurso)",
+   "nivel_prova": "medio"
   },
   {
    "area": "Administrativa",
@@ -1771,7 +1805,8 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 100,00",
    "uf": "MT",
-   "vagas": "Cadastro de reserva (9 cargos no Edital nº 1/2026, sem vaga imediata)"
+   "vagas": "Cadastro de reserva (9 cargos no Edital nº 1/2026, sem vaga imediata)",
+   "nivel_prova": "superior"
   },
   {
    "area": "Administrativa",
@@ -1813,7 +1848,8 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 120,00",
    "uf": "BA",
-   "vagas": "50 (115 vagas no Edital SAEB nº 06/2026, com Analista)"
+   "vagas": "50 (115 vagas no Edital SAEB nº 06/2026, com Analista)",
+   "nivel_prova": "medio"
   },
   {
    "area": "Educação",
@@ -1864,7 +1900,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 145,00",
    "uf": "CE",
-   "vagas": "2 (191 vagas imediatas nos Editais nº 01 e 02/2026)"
+   "vagas": "2 (191 vagas imediatas nos Editais nº 01 e 02/2026)",
+   "nivel_prova": "superior"
   },
   {
    "area": "Administrativa",
@@ -1910,7 +1947,8 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 100,00",
    "uf": "BA",
-   "vagas": "19 + 5 cadastro de reserva (180 imediatas no Edital nº 001/2026)"
+   "vagas": "19 + 5 cadastro de reserva (180 imediatas no Edital nº 001/2026)",
+   "nivel_prova": "medio"
   },
   {
    "area": "Educação Física",
@@ -1956,7 +1994,8 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 120,00",
    "uf": "PR",
-   "vagas": "Cadastro de reserva (10 vagas imediatas em outros cargos do Edital nº 440/2026)"
+   "vagas": "Cadastro de reserva (10 vagas imediatas em outros cargos do Edital nº 440/2026)",
+   "nivel_prova": "superior"
   },
   {
    "area": "Educação",
@@ -2007,7 +2046,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 145,00",
    "uf": "CE",
-   "vagas": "5 imediatas de 40h (+ 2 de 20h; 328 vagas no total dos três editais)"
+   "vagas": "5 imediatas de 40h (+ 2 de 20h; 328 vagas no total dos três editais)",
+   "nivel_prova": "superior"
   },
   {
    "area": "Administrativa",
@@ -2058,7 +2098,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 115,00",
    "uf": "CE",
-   "vagas": "15 imediatas (328 vagas no total dos três editais)"
+   "vagas": "15 imediatas (328 vagas no total dos três editais)",
+   "nivel_prova": "medio"
   },
   {
    "area": "Administrativa",
@@ -2100,7 +2141,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 100,00",
    "uf": "AM",
-   "vagas": "1 imediata (Polo Rio Negro-Solimões, Manacapuru) + cadastro de reserva nos 12 polos do interior; sem vaga em Manaus"
+   "vagas": "1 imediata (Polo Rio Negro-Solimões, Manacapuru) + cadastro de reserva nos 12 polos do interior; sem vaga em Manaus",
+   "nivel_prova": "medio"
   },
   {
    "area": "Segurança pública",
@@ -2142,7 +2184,8 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 77,00",
    "uf": "SP",
-   "vagas": "20 (37 vagas em 18 cargos no total do edital)"
+   "vagas": "20 (37 vagas em 18 cargos no total do edital)",
+   "nivel_prova": "medio"
   },
   {
    "area": "Administrativa",
@@ -2193,7 +2236,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 130,00",
    "uf": "RS",
-   "vagas": "6 imediatas + cadastro de reserva (80 vagas no total do concurso)"
+   "vagas": "6 imediatas + cadastro de reserva (80 vagas no total do concurso)",
+   "nivel_prova": "medio"
   },
   {
    "area": "Administrativa",
@@ -2244,7 +2288,8 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 90,00",
    "uf": "PR",
-   "vagas": "4 imediatas + cadastro de reserva (69 vagas no total do concurso)"
+   "vagas": "4 imediatas + cadastro de reserva (69 vagas no total do concurso)",
+   "nivel_prova": "medio"
   },
   {
    "area": "Administrativa",
@@ -2300,7 +2345,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 80,00",
    "uf": "SC",
-   "vagas": "1 imediata + cadastro de reserva (15 vagas no total do concurso)"
+   "vagas": "1 imediata + cadastro de reserva (15 vagas no total do concurso)",
+   "nivel_prova": "medio"
   },
   {
    "area": "Administrativa",
@@ -2354,7 +2400,8 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 100,00",
    "uf": "DF",
-   "vagas": "300 imediatas + 900 cadastro de reserva (10.604 vagas no total do edital)"
+   "vagas": "300 imediatas + 900 cadastro de reserva (10.604 vagas no total do edital)",
+   "nivel_prova": "superior"
   },
   {
    "area": "Educação",
@@ -2411,7 +2458,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 90,00",
    "uf": "RS",
-   "vagas": "50 imediatas + cadastro de reserva (190 vagas no total do concurso)"
+   "vagas": "50 imediatas + cadastro de reserva (190 vagas no total do concurso)",
+   "nivel_prova": "medio"
   },
   {
    "area": "Educação Física",
@@ -2467,7 +2515,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 190,00",
    "uf": "RS",
-   "vagas": "2 imediatas + cadastro de reserva (190 vagas no total do concurso)"
+   "vagas": "2 imediatas + cadastro de reserva (190 vagas no total do concurso)",
+   "nivel_prova": "superior"
   },
   {
    "area": "Administrativa",
@@ -2523,7 +2572,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 90,00",
    "uf": "RS",
-   "vagas": "2 imediatas + cadastro de reserva (66 vagas no total do concurso)"
+   "vagas": "2 imediatas + cadastro de reserva (66 vagas no total do concurso)",
+   "nivel_prova": "medio"
   },
   {
    "area": "Educação Física",
@@ -2574,7 +2624,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 120,00",
    "uf": "RS",
-   "vagas": "1 imediata + cadastro de reserva (66 vagas no total do concurso)"
+   "vagas": "1 imediata + cadastro de reserva (66 vagas no total do concurso)",
+   "nivel_prova": "superior"
   },
   {
    "area": "Administrativa",
@@ -2630,7 +2681,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 138,99",
    "uf": "RS",
-   "vagas": "1 imediata + cadastro de reserva (27 vagas no total do concurso)"
+   "vagas": "1 imediata + cadastro de reserva (27 vagas no total do concurso)",
+   "nivel_prova": "medio"
   },
   {
    "area": "Educação",
@@ -2682,7 +2734,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 58,00",
    "uf": "SP",
-   "vagas": "5 imediatas + cadastro de reserva (14 vagas no total do concurso)"
+   "vagas": "5 imediatas + cadastro de reserva (14 vagas no total do concurso)",
+   "nivel_prova": "medio"
   },
   {
    "area": "Administrativa",
@@ -2738,7 +2791,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 120,00",
    "uf": "SC",
-   "vagas": "1 imediata + cadastro de reserva (70 vagas no total do concurso)"
+   "vagas": "1 imediata + cadastro de reserva (70 vagas no total do concurso)",
+   "nivel_prova": "medio"
   },
   {
    "area": "Administrativa",
@@ -2790,7 +2844,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 80,00",
    "uf": "MT",
-   "vagas": "9 + cadastro de reserva (41 vagas no total do concurso)"
+   "vagas": "9 + cadastro de reserva (41 vagas no total do concurso)",
+   "nivel_prova": "medio"
   },
   {
    "area": "Educação Física",
@@ -2841,7 +2896,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 120,00",
    "uf": "MT",
-   "vagas": "1 + cadastro de reserva (41 vagas no total do concurso)"
+   "vagas": "1 + cadastro de reserva (41 vagas no total do concurso)",
+   "nivel_prova": "superior"
   },
   {
    "area": "Administrativa",
@@ -2903,7 +2959,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 100,00",
    "uf": "RO",
-   "vagas": "3 (87 vagas no total do concurso unificado)"
+   "vagas": "3 (87 vagas no total do concurso unificado)",
+   "nivel_prova": "medio"
   },
   {
    "area": "Segurança pública",
@@ -2966,7 +3023,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 160,00",
    "uf": "PE",
-   "vagas": "16 imediatas"
+   "vagas": "16 imediatas",
+   "nivel_prova": "medio"
   },
   {
    "area": "Segurança pública",
@@ -3046,7 +3104,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 105,00",
    "uf": "AC",
-   "vagas": "74 (67 ampla concorrência + 7 PcD; 139 vagas no total do concurso)"
+   "vagas": "74 (67 ampla concorrência + 7 PcD; 139 vagas no total do concurso)",
+   "nivel_prova": "superior"
   },
   {
    "area": "Segurança pública",
@@ -3107,7 +3166,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 173,89",
    "uf": "RJ",
-   "vagas": "100 + cadastro de reserva"
+   "vagas": "100 + cadastro de reserva",
+   "nivel_prova": "superior"
   },
   {
    "area": "Militar",
@@ -3143,7 +3203,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 75,00",
    "uf": "BR",
-   "vagas": "678 (569 Cabo + 109 Marinheiro-Especializado)"
+   "vagas": "678 (569 Cabo + 109 Marinheiro-Especializado)",
+   "nivel_prova": "fundamental"
   },
   {
    "area": "Administrativa",
@@ -3195,7 +3256,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 46,00",
    "uf": "ES",
-   "vagas": "45 (356 vagas no total do concurso) + cadastro de reserva"
+   "vagas": "45 (356 vagas no total do concurso) + cadastro de reserva",
+   "nivel_prova": "medio"
   },
   {
    "area": "Educação",
@@ -3247,7 +3309,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 46,00",
    "uf": "ES",
-   "vagas": "50 (356 vagas no total do concurso) + cadastro de reserva"
+   "vagas": "50 (356 vagas no total do concurso) + cadastro de reserva",
+   "nivel_prova": "medio"
   },
   {
    "area": "Administrativa",
@@ -3299,7 +3362,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 90,00",
    "uf": "PB",
-   "vagas": "16 (168 vagas no total do concurso)"
+   "vagas": "16 (168 vagas no total do concurso)",
+   "nivel_prova": "medio"
   },
   {
    "area": "Educação",
@@ -3351,7 +3415,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 90,00",
    "uf": "PB",
-   "vagas": "12 (168 vagas no total do concurso)"
+   "vagas": "12 (168 vagas no total do concurso)",
+   "nivel_prova": "medio"
   },
   {
    "area": "Administrativa",
@@ -3403,7 +3468,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 100,00",
    "uf": "RS",
-   "vagas": "2 (88 vagas + cadastro de reserva no total do concurso)"
+   "vagas": "2 (88 vagas + cadastro de reserva no total do concurso)",
+   "nivel_prova": "medio"
   },
   {
    "area": "Administrativa",
@@ -3450,7 +3516,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 48,00",
    "uf": "SP",
-   "vagas": "3 (78 vagas + cadastro de reserva no total da seleção)"
+   "vagas": "3 (78 vagas + cadastro de reserva no total da seleção)",
+   "nivel_prova": "medio"
   },
   {
    "area": "Educação Física",
@@ -3503,7 +3570,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 90,00",
    "uf": "SP",
-   "vagas": "1 + cadastro de reserva (13 vagas + CR no total do concurso)"
+   "vagas": "1 + cadastro de reserva (13 vagas + CR no total do concurso)",
+   "nivel_prova": "superior"
   },
   {
    "area": "Administrativa",
@@ -3562,7 +3630,8 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 95,00",
    "uf": "SP",
-   "vagas": "Cadastro de reserva (55 vagas imediatas em 32 cargos nos 3 editais)"
+   "vagas": "Cadastro de reserva (55 vagas imediatas em 32 cargos nos 3 editais)",
+   "nivel_prova": "medio"
   },
   {
    "area": "Bancária",
@@ -3633,7 +3702,8 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 70,00",
    "uf": "BR",
-   "vagas": "50 + cadastro de reserva"
+   "vagas": "50 + cadastro de reserva",
+   "nivel_prova": "medio"
   },
   {
    "area": "Bancária",
@@ -3709,7 +3779,8 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 100,00",
    "uf": "BR",
-   "vagas": "37 (Brasília 19, São Paulo 18) + cadastro de reserva"
+   "vagas": "37 (Brasília 19, São Paulo 18) + cadastro de reserva",
+   "nivel_prova": "superior"
   },
   {
    "area": "Bancária",
@@ -3780,7 +3851,8 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 100,00",
    "uf": "BR",
-   "vagas": "10 (Brasília) + cadastro de reserva"
+   "vagas": "10 (Brasília) + cadastro de reserva",
+   "nivel_prova": "superior"
   },
   {
    "area": "Bancária",
@@ -3846,7 +3918,8 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 100,00",
    "uf": "BR",
-   "vagas": "38 (Brasília 26, Rio de Janeiro 5, São Paulo 7) + cadastro de reserva"
+   "vagas": "38 (Brasília 26, Rio de Janeiro 5, São Paulo 7) + cadastro de reserva",
+   "nivel_prova": "superior"
   },
   {
    "area": "Bancária",
@@ -3907,8 +3980,9 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 100,00",
    "uf": "BR",
-   "vagas": "15 (Brasília) + cadastro de reserva"
+   "vagas": "15 (Brasília) + cadastro de reserva",
+   "nivel_prova": "superior"
   }
  ],
- "versao_catalogo": 17
+ "versao_catalogo": 18
 }
