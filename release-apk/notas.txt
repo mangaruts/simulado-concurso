@@ -1,1 +1,1 @@
-Banco ampliado com 600 questões novas (300 do núcleo + 300 específicas), total 3.212 questões, para evitar repetição nos simulados.
+Questões separadas por escolaridade: fundamental, médio e superior não se misturam mais no simulado. Banco com 3.232 questões.
