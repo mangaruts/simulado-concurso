@@ -3563,7 +3563,352 @@
    "taxa": "R$ 95,00",
    "uf": "SP",
    "vagas": "Cadastro de reserva (55 vagas imediatas em 32 cargos nos 3 editais)"
+  },
+  {
+   "area": "Bancária",
+   "atualizado_em": "2026-12-28",
+   "banca": "FGV",
+   "cargo": "Técnico do Banco Central — Suporte Técnico Administrativo",
+   "data_prova": "2027-04-11",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "federal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Raciocínio Lógico",
+      "peso": 1,
+      "questoes": 6
+     },
+     {
+      "nome": "Informática",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Conhecimentos Gerais",
+      "peso": 1,
+      "questoes": 4
+     },
+     {
+      "nome": "Direito Constitucional",
+      "peso": 1.2,
+      "questoes": 5
+     },
+     {
+      "nome": "Direito Administrativo",
+      "peso": 1.2,
+      "questoes": 5
+     },
+     {
+      "nome": "Noções de Administração Pública",
+      "peso": 1.2,
+      "questoes": 8
+     },
+     {
+      "nome": "Conhecimentos Específicos (Administrativo)",
+      "peso": 1.2,
+      "questoes": 32
+     }
+    ],
+    "tempo_minutos": 330,
+    "total_questoes": 80
+   },
+   "id": "bacen-tecnico-2026",
+   "inscricoes_fim": "2027-02-04",
+   "inscricoes_inicio": "2027-01-04",
+   "link_edital": "https://conhecimento.fgv.br/concursos/bcb26",
+   "observacao": "Edital nº 2/2026 publicado no DOU em 28/12/2026. Inscrições de 04/01 a 04/02/2027 no site da FGV. Prova objetiva e redação (20 a 30 linhas) em 11/04/2027, das 8h às 13h30, nas capitais; o simulado cobre a parte objetiva (80 questões, específicos com peso 1,2). Mínimos: 15 acertos em gerais e 25 em específicos.",
+   "orgao": "Banco Central do Brasil (Bacen)",
+   "palavras_chave": "bacen banco central tecnico bcb",
+   "salario": "R$ 8.300,00",
+   "sigla": "BACEN",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 70,00",
+   "uf": "BR",
+   "vagas": "50 + cadastro de reserva"
+  },
+  {
+   "area": "Bancária",
+   "atualizado_em": "2026-12-28",
+   "banca": "FGV",
+   "cargo": "Auditor do Banco Central — Perfil 1 — Supervisão do Sistema Financeiro Nacional",
+   "data_prova": "2027-04-11",
+   "escolaridade": "Superior em qualquer área",
+   "esfera": "federal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Língua Inglesa",
+      "peso": 1,
+      "questoes": 8
+     },
+     {
+      "nome": "Raciocínio Lógico",
+      "peso": 1,
+      "questoes": 6
+     },
+     {
+      "nome": "Legislação",
+      "peso": 1,
+      "questoes": 6
+     },
+     {
+      "nome": "Contabilidade Geral",
+      "peso": 1,
+      "questoes": 12
+     },
+     {
+      "nome": "Conhecimentos Bancários",
+      "peso": 1,
+      "questoes": 12
+     },
+     {
+      "nome": "Direito Administrativo",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Direito Penal",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Matemática Financeira",
+      "peso": 1,
+      "questoes": 16
+     }
+    ],
+    "tempo_minutos": 300,
+    "total_questoes": 90
+   },
+   "id": "bacen-auditor-supervisao-2026",
+   "inscricoes_fim": "2027-02-04",
+   "inscricoes_inicio": "2027-01-04",
+   "link_edital": "https://conhecimento.fgv.br/concursos/bcb26",
+   "observacao": "Edital nº 1/2026 publicado no DOU em 28/12/2026. Inscrições de 04/01 a 04/02/2027 no site da FGV, com escolha de perfil e praça. Prova objetiva (90 questões) em 11/04/2027 das 8h às 13h e discursiva das 16h às 20h, nas capitais; o simulado cobre a parte objetiva. Mínimos: 15 acertos em gerais e 30 em específicos.",
+   "orgao": "Banco Central do Brasil (Bacen)",
+   "palavras_chave": "bacen banco central auditor bcb supervisao",
+   "salario": "R$ 20.000,00",
+   "sigla": "BACEN",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 100,00",
+   "uf": "BR",
+   "vagas": "37 (Brasília 19, São Paulo 18) + cadastro de reserva"
+  },
+  {
+   "area": "Bancária",
+   "atualizado_em": "2026-12-28",
+   "banca": "FGV",
+   "cargo": "Auditor do Banco Central — Perfil 2 — Política Econômica",
+   "data_prova": "2027-04-11",
+   "escolaridade": "Superior em qualquer área",
+   "esfera": "federal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Língua Inglesa",
+      "peso": 1,
+      "questoes": 8
+     },
+     {
+      "nome": "Raciocínio Lógico",
+      "peso": 1,
+      "questoes": 6
+     },
+     {
+      "nome": "Legislação",
+      "peso": 1,
+      "questoes": 6
+     },
+     {
+      "nome": "Macroeconomia",
+      "peso": 1,
+      "questoes": 20
+     },
+     {
+      "nome": "Microeconomia",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Matemática Financeira",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Estatística",
+      "peso": 1,
+      "questoes": 20
+     }
+    ],
+    "tempo_minutos": 300,
+    "total_questoes": 90
+   },
+   "id": "bacen-auditor-politica-economica-2026",
+   "inscricoes_fim": "2027-02-04",
+   "inscricoes_inicio": "2027-01-04",
+   "link_edital": "https://conhecimento.fgv.br/concursos/bcb26",
+   "observacao": "Edital nº 1/2026 publicado no DOU em 28/12/2026. Inscrições de 04/01 a 04/02/2027 no site da FGV, com escolha de perfil e praça. Prova objetiva (90 questões) em 11/04/2027 das 8h às 13h e discursiva das 16h às 20h, nas capitais; o simulado cobre a parte objetiva. Mínimos: 15 acertos em gerais e 30 em específicos. Simulado parcial: o banco ainda não cobre Macroeconomia, Microeconomia e Econometria no nível do edital.",
+   "orgao": "Banco Central do Brasil (Bacen)",
+   "palavras_chave": "bacen banco central auditor bcb politica economica",
+   "salario": "R$ 20.000,00",
+   "sigla": "BACEN",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 100,00",
+   "uf": "BR",
+   "vagas": "10 (Brasília) + cadastro de reserva"
+  },
+  {
+   "area": "Bancária",
+   "atualizado_em": "2026-12-28",
+   "banca": "FGV",
+   "cargo": "Auditor do Banco Central — Perfil 3 — Inteligência de Dados",
+   "data_prova": "2027-04-11",
+   "escolaridade": "Superior em qualquer área",
+   "esfera": "federal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Língua Inglesa",
+      "peso": 1,
+      "questoes": 8
+     },
+     {
+      "nome": "Raciocínio Lógico",
+      "peso": 1,
+      "questoes": 6
+     },
+     {
+      "nome": "Legislação",
+      "peso": 1,
+      "questoes": 6
+     },
+     {
+      "nome": "Informática",
+      "peso": 1,
+      "questoes": 30
+     },
+     {
+      "nome": "Estatística",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Ciência de Dados e Inteligência Artificial",
+      "peso": 1,
+      "questoes": 20
+     }
+    ],
+    "tempo_minutos": 300,
+    "total_questoes": 90
+   },
+   "id": "bacen-auditor-inteligencia-dados-2026",
+   "inscricoes_fim": "2027-02-04",
+   "inscricoes_inicio": "2027-01-04",
+   "link_edital": "https://conhecimento.fgv.br/concursos/bcb26",
+   "observacao": "Edital nº 1/2026 publicado no DOU em 28/12/2026. Inscrições de 04/01 a 04/02/2027 no site da FGV, com escolha de perfil e praça. Prova objetiva (90 questões) em 11/04/2027 das 8h às 13h e discursiva das 16h às 20h, nas capitais; o simulado cobre a parte objetiva. Mínimos: 15 acertos em gerais e 30 em específicos. Simulado parcial: o banco cobre parte de dados/TI e estatística; aprendizado de máquina e governança de dados ainda sem pool próprio.",
+   "orgao": "Banco Central do Brasil (Bacen)",
+   "palavras_chave": "bacen banco central auditor bcb inteligencia dados",
+   "salario": "R$ 20.000,00",
+   "sigla": "BACEN",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 100,00",
+   "uf": "BR",
+   "vagas": "38 (Brasília 26, Rio de Janeiro 5, São Paulo 7) + cadastro de reserva"
+  },
+  {
+   "area": "Bancária",
+   "atualizado_em": "2026-12-28",
+   "banca": "FGV",
+   "cargo": "Auditor do Banco Central — Perfil 4 — Segurança Cibernética",
+   "data_prova": "2027-04-11",
+   "escolaridade": "Superior em qualquer área",
+   "esfera": "federal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Língua Inglesa",
+      "peso": 1,
+      "questoes": 8
+     },
+     {
+      "nome": "Raciocínio Lógico",
+      "peso": 1,
+      "questoes": 6
+     },
+     {
+      "nome": "Legislação",
+      "peso": 1,
+      "questoes": 6
+     },
+     {
+      "nome": "Informática",
+      "peso": 1,
+      "questoes": 30
+     },
+     {
+      "nome": "Segurança Cibernética",
+      "peso": 1,
+      "questoes": 30
+     }
+    ],
+    "tempo_minutos": 300,
+    "total_questoes": 90
+   },
+   "id": "bacen-auditor-seguranca-cibernetica-2026",
+   "inscricoes_fim": "2027-02-04",
+   "inscricoes_inicio": "2027-01-04",
+   "link_edital": "https://conhecimento.fgv.br/concursos/bcb26",
+   "observacao": "Edital nº 1/2026 publicado no DOU em 28/12/2026. Inscrições de 04/01 a 04/02/2027 no site da FGV, com escolha de perfil e praça. Prova objetiva (90 questões) em 11/04/2027 das 8h às 13h e discursiva das 16h às 20h, nas capitais; o simulado cobre a parte objetiva. Mínimos: 15 acertos em gerais e 30 em específicos. Simulado parcial: o banco cobre informática geral; segurança cibernética especializada ainda sem pool próprio.",
+   "orgao": "Banco Central do Brasil (Bacen)",
+   "palavras_chave": "bacen banco central auditor bcb seguranca cibernetica",
+   "salario": "R$ 20.000,00",
+   "sigla": "BACEN",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 100,00",
+   "uf": "BR",
+   "vagas": "15 (Brasília) + cadastro de reserva"
   }
  ],
- "versao_catalogo": 14
+ "versao_catalogo": 15
 }
