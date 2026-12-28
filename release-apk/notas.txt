@@ -1,1 +1,1 @@
-Todos os 74 simulados completos: Guarulhos, PC-TO, Solonópole, Itaitinga e Vargem completados com conteúdo local. Banco com 3.287 questões.
+Regra de níveis ajustada: fundamental só questões fundamentais; médio com ênfase em médio podendo cair fundamental; superior com ênfase em médio e superior podendo cair fundamental. Questão acima do nível da prova nunca cai. Banco com 3.287 questões e 74 simulados completos.
