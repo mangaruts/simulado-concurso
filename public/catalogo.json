@@ -3772,7 +3772,7 @@
    "inscricoes_fim": "2027-02-04",
    "inscricoes_inicio": "2027-01-04",
    "link_edital": "https://conhecimento.fgv.br/concursos/bcb26",
-   "observacao": "Edital nº 1/2026 publicado no DOU em 28/12/2026. Inscrições de 04/01 a 04/02/2027 no site da FGV, com escolha de perfil e praça. Prova objetiva (90 questões) em 11/04/2027 das 8h às 13h e discursiva das 16h às 20h, nas capitais; o simulado cobre a parte objetiva. Mínimos: 15 acertos em gerais e 30 em específicos. Simulado parcial: o banco ainda não cobre Macroeconomia, Microeconomia e Econometria no nível do edital.",
+   "observacao": "Edital nº 1/2026 publicado no DOU em 28/12/2026. Inscrições de 04/01 a 04/02/2027 no site da FGV, com escolha de perfil e praça. Prova objetiva (90 questões) em 11/04/2027 das 8h às 13h e discursiva das 16h às 20h, nas capitais; o simulado cobre a parte objetiva. Mínimos: 15 acertos em gerais e 30 em específicos. Simulado completo conforme o edital.",
    "orgao": "Banco Central do Brasil (Bacen)",
    "palavras_chave": "bacen banco central auditor bcb politica economica",
    "salario": "R$ 20.000,00",
@@ -3838,7 +3838,7 @@
    "inscricoes_fim": "2027-02-04",
    "inscricoes_inicio": "2027-01-04",
    "link_edital": "https://conhecimento.fgv.br/concursos/bcb26",
-   "observacao": "Edital nº 1/2026 publicado no DOU em 28/12/2026. Inscrições de 04/01 a 04/02/2027 no site da FGV, com escolha de perfil e praça. Prova objetiva (90 questões) em 11/04/2027 das 8h às 13h e discursiva das 16h às 20h, nas capitais; o simulado cobre a parte objetiva. Mínimos: 15 acertos em gerais e 30 em específicos. Simulado parcial: o banco cobre parte de dados/TI e estatística; aprendizado de máquina e governança de dados ainda sem pool próprio.",
+   "observacao": "Edital nº 1/2026 publicado no DOU em 28/12/2026. Inscrições de 04/01 a 04/02/2027 no site da FGV, com escolha de perfil e praça. Prova objetiva (90 questões) em 11/04/2027 das 8h às 13h e discursiva das 16h às 20h, nas capitais; o simulado cobre a parte objetiva. Mínimos: 15 acertos em gerais e 30 em específicos. Simulado completo conforme o edital.",
    "orgao": "Banco Central do Brasil (Bacen)",
    "palavras_chave": "bacen banco central auditor bcb inteligencia dados",
    "salario": "R$ 20.000,00",
@@ -3899,7 +3899,7 @@
    "inscricoes_fim": "2027-02-04",
    "inscricoes_inicio": "2027-01-04",
    "link_edital": "https://conhecimento.fgv.br/concursos/bcb26",
-   "observacao": "Edital nº 1/2026 publicado no DOU em 28/12/2026. Inscrições de 04/01 a 04/02/2027 no site da FGV, com escolha de perfil e praça. Prova objetiva (90 questões) em 11/04/2027 das 8h às 13h e discursiva das 16h às 20h, nas capitais; o simulado cobre a parte objetiva. Mínimos: 15 acertos em gerais e 30 em específicos. Simulado parcial: o banco cobre informática geral; segurança cibernética especializada ainda sem pool próprio.",
+   "observacao": "Edital nº 1/2026 publicado no DOU em 28/12/2026. Inscrições de 04/01 a 04/02/2027 no site da FGV, com escolha de perfil e praça. Prova objetiva (90 questões) em 11/04/2027 das 8h às 13h e discursiva das 16h às 20h, nas capitais; o simulado cobre a parte objetiva. Mínimos: 15 acertos em gerais e 30 em específicos. Simulado completo conforme o edital.",
    "orgao": "Banco Central do Brasil (Bacen)",
    "palavras_chave": "bacen banco central auditor bcb seguranca cibernetica",
    "salario": "R$ 20.000,00",
@@ -3910,5 +3910,5 @@
    "vagas": "15 (Brasília) + cadastro de reserva"
   }
  ],
- "versao_catalogo": 15
+ "versao_catalogo": 16
 }
