@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-27",
+ "atualizado_em": "2026-12-28",
  "concursos": [
   {
    "area": "Segurança pública",
@@ -1043,7 +1043,7 @@
   },
   {
    "area": "Regulação e proteção de dados",
-   "atualizado_em": "2026-12-22",
+   "atualizado_em": "2026-12-28",
    "banca": "Cebraspe",
    "cargo": "Especialista em Regulação de Proteção de Dados — Dados e Regulação",
    "data_prova": "2027-04-18",
@@ -1083,14 +1083,14 @@
    "palavras_chave": "anpd lgpd protecao dados agencia reguladora especialista regulacao dados estatistica ciencia dados inteligencia artificial",
    "salario": "R$ 17.726,42",
    "sigla": "ANPD",
-   "situacao": "edital_publicado",
+   "situacao": "inscricoes_abertas",
    "taxa": "R$ 160,00",
    "uf": "BR",
    "vagas": "10 imediatas + cadastro de reserva (limite de 66 aprovados)"
   },
   {
    "area": "Regulação e proteção de dados",
-   "atualizado_em": "2026-12-22",
+   "atualizado_em": "2026-12-28",
    "banca": "Cebraspe",
    "cargo": "Especialista em Regulação de Proteção de Dados — Direito",
    "data_prova": "2027-04-18",
@@ -1130,14 +1130,14 @@
    "palavras_chave": "anpd lgpd protecao dados agencia reguladora especialista regulacao direito juridico digital",
    "salario": "R$ 17.726,42",
    "sigla": "ANPD",
-   "situacao": "edital_publicado",
+   "situacao": "inscricoes_abertas",
    "taxa": "R$ 160,00",
    "uf": "BR",
    "vagas": "25 imediatas + cadastro de reserva (limite de 117 aprovados)"
   },
   {
    "area": "Regulação e proteção de dados",
-   "atualizado_em": "2026-12-22",
+   "atualizado_em": "2026-12-28",
    "banca": "Cebraspe",
    "cargo": "Especialista em Regulação de Proteção de Dados — Qualquer Formação",
    "data_prova": "2027-04-18",
@@ -1177,14 +1177,14 @@
    "palavras_chave": "anpd lgpd protecao dados agencia reguladora especialista regulacao qualquer formacao geral gestao",
    "salario": "R$ 17.726,42",
    "sigla": "ANPD",
-   "situacao": "edital_publicado",
+   "situacao": "inscricoes_abertas",
    "taxa": "R$ 160,00",
    "uf": "BR",
    "vagas": "10 imediatas + cadastro de reserva (limite de 62 aprovados)"
   },
   {
    "area": "Regulação e proteção de dados",
-   "atualizado_em": "2026-12-22",
+   "atualizado_em": "2026-12-28",
    "banca": "Cebraspe",
    "cargo": "Especialista em Regulação de Proteção de Dados — Tecnologia da Informação",
    "data_prova": "2027-04-18",
@@ -1224,7 +1224,7 @@
    "palavras_chave": "anpd lgpd protecao dados agencia reguladora especialista regulacao ti tecnologia informacao computacao",
    "salario": "R$ 17.726,42",
    "sigla": "ANPD",
-   "situacao": "edital_publicado",
+   "situacao": "inscricoes_abertas",
    "taxa": "R$ 160,00",
    "uf": "BR",
    "vagas": "5 imediatas + cadastro de reserva (limite de 41 aprovados)"
@@ -2351,7 +2351,7 @@
   },
   {
    "area": "Educação",
-   "atualizado_em": "2026-12-26",
+   "atualizado_em": "2026-12-28",
    "banca": "Instituto Consulplan",
    "cargo": "Monitor de Educação",
    "data_prova": "2027-03-07",
@@ -2401,14 +2401,14 @@
    "palavras_chave": "gramado rio grande do sul prefeitura monitor educacao consulplan sme",
    "salario": "R$ 2.393,87 (30h)",
    "sigla": "Gramado RS",
-   "situacao": "edital_publicado",
+   "situacao": "inscricoes_abertas",
    "taxa": "R$ 90,00",
    "uf": "RS",
    "vagas": "50 imediatas + cadastro de reserva (190 vagas no total do concurso)"
   },
   {
    "area": "Educação Física",
-   "atualizado_em": "2026-12-26",
+   "atualizado_em": "2026-12-28",
    "banca": "Instituto Consulplan",
    "cargo": "Professor de Educação Física",
    "data_prova": "2027-03-07",
@@ -2457,7 +2457,7 @@
    "palavras_chave": "gramado rio grande do sul prefeitura professor educacao fisica consulplan sme",
    "salario": "R$ 4.036,31 (25h)",
    "sigla": "Gramado RS",
-   "situacao": "edital_publicado",
+   "situacao": "inscricoes_abertas",
    "taxa": "R$ 190,00",
    "uf": "RS",
    "vagas": "2 imediatas + cadastro de reserva (190 vagas no total do concurso)"
@@ -3137,7 +3137,426 @@
    "taxa": "R$ 75,00",
    "uf": "BR",
    "vagas": "678 (569 Cabo + 109 Marinheiro-Especializado)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2026-12-28",
+   "banca": "Instituto ACCESS",
+   "cargo": "Assistente Administrativo",
+   "data_prova": "2027-02-14",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Raciocínio Lógico",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Conhecimentos Gerais",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 1,
+      "pool": "Conhecimentos Específicos (Administrativo)",
+      "questoes": 10
+     }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 40
+   },
+   "id": "prefeitura-santa-teresa-es-assistente-administrativo-2026",
+   "inscricoes_fim": "2027-01-14",
+   "inscricoes_inicio": "2026-12-09",
+   "link_edital": "https://anexos-r2.selecao.net.br/uploads/422/concursos/194/anexos/6551624d-b637-43e3-938c-f004696b407d.pdf",
+   "observacao": "Concurso municipal efetivo (Edital nº 1/2026); inscrições até 14/01/2027 às 23h59. Objetiva de 40 questões (4 alternativas no edital; banco do app tem 5) em 4h, peso 1 cada, mínimo de 50% e nota diferente de zero em todas as disciplinas: Português 10, Raciocínio Lógico e Matemático 10, Conhecimentos Gerais 10 e Conhecimentos Específicos 10. Simulado parcial no conteúdo: Conhecimentos Gerais é fortemente local (Santa Teresa/ES) e os específicos incluem tributação municipal, E-Docs do ES e leis municipais, fora do banco do app.",
+   "orgao": "Prefeitura Municipal de Santa Teresa (ES)",
+   "palavras_chave": "santa teresa espirito santo prefeitura assistente administrativo access",
+   "salario": "R$ 1.712,83 + ticket-alimentação de R$ 800,00 (30h)",
+   "sigla": "Santa Teresa ES",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 46,00",
+   "uf": "ES",
+   "vagas": "45 (356 vagas no total do concurso) + cadastro de reserva"
+  },
+  {
+   "area": "Educação",
+   "atualizado_em": "2026-12-28",
+   "banca": "Instituto ACCESS",
+   "cargo": "Agente de Apoio Educacional",
+   "data_prova": "2027-02-14",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Raciocínio Lógico",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Conhecimentos Gerais",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 1,
+      "pool": "Conhecimentos Específicos (Apoio Escolar)",
+      "questoes": 10
+     }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 40
+   },
+   "id": "prefeitura-santa-teresa-es-agente-apoio-educacional-2026",
+   "inscricoes_fim": "2027-01-14",
+   "inscricoes_inicio": "2026-12-09",
+   "link_edital": "https://anexos-r2.selecao.net.br/uploads/422/concursos/194/anexos/6551624d-b637-43e3-938c-f004696b407d.pdf",
+   "observacao": "Concurso municipal efetivo (Edital nº 1/2026); inscrições até 14/01/2027 às 23h59. Objetiva de 40 questões (4 alternativas no edital; banco do app tem 5) em 4h, peso 1 cada, mínimo de 50% e nota diferente de zero em todas as disciplinas: Português 10, Raciocínio Lógico e Matemático 10, Conhecimentos Gerais 10 e Conhecimentos Específicos 10. Simulado parcial no conteúdo: Conhecimentos Gerais local (Santa Teresa/ES), E-Docs e leis municipais estão fora do banco do app.",
+   "orgao": "Prefeitura Municipal de Santa Teresa (ES)",
+   "palavras_chave": "santa teresa espirito santo prefeitura agente apoio educacional access escola",
+   "salario": "R$ 1.662,46 + ticket-alimentação de R$ 800,00 (30h)",
+   "sigla": "Santa Teresa ES",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 46,00",
+   "uf": "ES",
+   "vagas": "50 (356 vagas no total do concurso) + cadastro de reserva"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2026-12-28",
+   "banca": "Instituto Educa Assessoria",
+   "cargo": "Agente Administrativo",
+   "data_prova": "2027-02-21",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 2,
+      "questoes": 15
+     },
+     {
+      "nome": "Informática",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Gerais",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 4,
+      "pool": "Conhecimentos Específicos (Administrativo)",
+      "questoes": 15
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 40
+   },
+   "id": "prefeitura-santa-luzia-pb-agente-administrativo-2026",
+   "inscricoes_fim": "2027-01-10",
+   "inscricoes_inicio": "2026-12-08",
+   "link_edital": "https://anexos-r2.selecao.net.br/uploads/871/concursos/9/anexos/fb40543c-ece3-434d-9cea-339303d7f0fa.pdf",
+   "observacao": "Concurso municipal efetivo (Edital nº 01/2026, com Retificação nº 02/2026); inscrições até 10/01/2027 às 23h59. Objetiva de 40 questões (4 alternativas no edital; banco do app tem 5) em 3h, 100 pontos, mínimo de 50% e nota diferente de zero em qualquer disciplina: Português 15 (peso 2), Informática 5, Conhecimentos Gerais 5 e Conhecimentos Específicos 15 (peso 4). Atenção: o edital diverge na data da prova — cronograma e Prefeitura dizem 21/02/2027, um item interno diz 14/02/2027; acompanhe retificação. Simulado parcial no conteúdo: Conhecimentos Gerais inclui Paraíba/Santa Luzia e Lei Orgânica do Município, fora do banco.",
+   "orgao": "Prefeitura Municipal de Santa Luzia (PB)",
+   "palavras_chave": "santa luzia paraiba prefeitura agente administrativo educa",
+   "salario": "R$ 1.650,00 (40h)",
+   "sigla": "Santa Luzia PB",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 90,00",
+   "uf": "PB",
+   "vagas": "16 (168 vagas no total do concurso)"
+  },
+  {
+   "area": "Educação",
+   "atualizado_em": "2026-12-28",
+   "banca": "Instituto Educa Assessoria",
+   "cargo": "Assistente de Sala",
+   "data_prova": "2027-02-21",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 2,
+      "questoes": 15
+     },
+     {
+      "nome": "Informática",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Gerais",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 4,
+      "pool": "Conhecimentos Específicos (Apoio Escolar)",
+      "questoes": 15
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 40
+   },
+   "id": "prefeitura-santa-luzia-pb-assistente-de-sala-2026",
+   "inscricoes_fim": "2027-01-10",
+   "inscricoes_inicio": "2026-12-08",
+   "link_edital": "https://anexos-r2.selecao.net.br/uploads/871/concursos/9/anexos/fb40543c-ece3-434d-9cea-339303d7f0fa.pdf",
+   "observacao": "Concurso municipal efetivo (Edital nº 01/2026, com Retificação nº 02/2026); inscrições até 10/01/2027 às 23h59. Objetiva de 40 questões (4 alternativas no edital; banco do app tem 5) em 3h, 100 pontos, mínimo de 50% e nota diferente de zero em qualquer disciplina: Português 15 (peso 2), Informática 5, Conhecimentos Gerais 5 e Conhecimentos Específicos 15 (peso 4). Atenção: o edital diverge na data da prova — cronograma e Prefeitura dizem 21/02/2027, um item interno diz 14/02/2027. Simulado parcial no conteúdo: bloco de assistência social (LOAS/SUAS/SINASE) e parte local de Conhecimentos Gerais estão fora do banco.",
+   "orgao": "Prefeitura Municipal de Santa Luzia (PB)",
+   "palavras_chave": "santa luzia paraiba prefeitura assistente de sala educa escola",
+   "salario": "R$ 1.650,00 (40h)",
+   "sigla": "Santa Luzia PB",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 90,00",
+   "uf": "PB",
+   "vagas": "12 (168 vagas no total do concurso)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2026-12-28",
+   "banca": "FUNDATEC",
+   "cargo": "Oficial Administrativo",
+   "data_prova": "2027-01-31",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 15
+     },
+     {
+      "nome": "Matemática/Raciocínio Lógico",
+      "peso": 1,
+      "pool": "Matemática",
+      "questoes": 10
+     },
+     {
+      "nome": "Conhecimentos Gerais",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Legislação",
+      "peso": 1,
+      "questoes": 10
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 40
+   },
+   "id": "prefeitura-tres-arroios-rs-oficial-administrativo-2026",
+   "inscricoes_fim": "2026-12-30",
+   "inscricoes_inicio": "2026-12-02",
+   "link_edital": "https://www.fundatec.org.br/portal/concursos/index_concursos.php?concurso=1147",
+   "observacao": "Concurso municipal efetivo, regime estatutário (Concurso Público nº 01/2026); inscrições até 30/12/2026 às 17h. Objetiva de 40 questões (4 alternativas no edital; banco do app tem 5) em 3h, 100 pontos (2,5 por questão), mínimo de 50 pontos e 1 acerto por componente: Português 15, Matemática/Raciocínio Lógico 10, Conhecimentos Gerais 5 e Legislação 10 — sem Conhecimentos Específicos no nível médio. Simulado parcial no conteúdo: Legislação é em grande parte municipal/estadual (Lei Orgânica, regime jurídico do município, Constituição do RS), fora do banco do app.",
+   "orgao": "Prefeitura Municipal de Três Arroios (RS)",
+   "palavras_chave": "tres arroios rio grande do sul prefeitura oficial administrativo fundatec",
+   "salario": "R$ 2.735,11 (40h)",
+   "sigla": "Três Arroios RS",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 100,00",
+   "uf": "RS",
+   "vagas": "2 (88 vagas + cadastro de reserva no total do concurso)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2026-12-28",
+   "banca": "INEPAM",
+   "cargo": "Auxiliar de Secretariado I",
+   "data_prova": "2027-01-10",
+   "escolaridade": "Ensino médio",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Matemática",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 1,
+      "pool": "Conhecimentos Específicos (Administrativo)",
+      "questoes": 10
+     }
+    ],
+    "tempo_minutos": 120,
+    "total_questoes": 25
+   },
+   "id": "prefeitura-engenheiro-coelho-sp-auxiliar-secretariado-2026",
+   "inscricoes_fim": "2026-12-30",
+   "inscricoes_inicio": "2026-12-17",
+   "link_edital": "https://app.inepam.org.br/concurso/downloadAnexo.do?idAnexo=3184",
+   "observacao": "PROCESSO SELETIVO TEMPORÁRIO (contratação por prazo determinado, regime celetista — não é cargo efetivo; Processo Seletivo nº 002/2026); inscrições até 30/12/2026 às 16h. Objetiva de 25 questões (5 alternativas) em 2h, 4 pontos por questão, mínimo de 50 pontos: Português 10, Matemática 5 e Conhecimentos Específicos 10. Simulado parcial no conteúdo: os específicos misturam redação oficial detalhada, arquivo e um bloco extenso de Informática, só em parte cobertos pelo banco.",
+   "orgao": "Prefeitura Municipal de Engenheiro Coelho (SP)",
+   "palavras_chave": "engenheiro coelho sao paulo prefeitura auxiliar secretariado inepam processo seletivo temporario",
+   "salario": "R$ 1.717,49 (40h)",
+   "sigla": "Engenheiro Coelho SP",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 48,00",
+   "uf": "SP",
+   "vagas": "3 (78 vagas + cadastro de reserva no total da seleção)"
+  },
+  {
+   "area": "Educação Física",
+   "atualizado_em": "2026-12-28",
+   "banca": "Instituto Avança São Paulo (Avança SP)",
+   "cargo": "Professor de Educação Básica II — Educação Física",
+   "data_prova": "2027-01-31",
+   "escolaridade": "Licenciatura plena em Educação Física + registro no conselho de classe",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Matemática e Raciocínio Lógico",
+      "peso": 1,
+      "pool": "Matemática",
+      "questoes": 10
+     },
+     {
+      "nome": "Informática",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 1,
+      "pool": "Educação Física",
+      "questoes": 25
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 50
+   },
+   "id": "prefeitura-taiuva-sp-professor-ef-2026",
+   "inscricoes_fim": "2027-01-04",
+   "inscricoes_inicio": "2026-12-02",
+   "link_edital": "https://dosp.com.br/exibe_do?i=OTE0OTU2",
+   "observacao": "Concurso municipal efetivo, emprego público sob regime CLT (Concurso Público nº 03/2026); inscrições até 04/01/2027. Objetiva de 50 questões (5 alternativas) em 3h, 2 pontos por questão, mínimo de 50 pontos: Português 10, Matemática e Raciocínio Lógico 10, Noções de Informática 5 e Conhecimentos Específicos 25; depois, prova de títulos classificatória (até 5 pontos). Data da prova retificada para 31/01/2027. Simulado parcial no conteúdo: os específicos misturam Educação Física com didática/legislação educacional detalhada, além do banco.",
+   "orgao": "Prefeitura Municipal de Taiúva (SP)",
+   "palavras_chave": "taiuva sao paulo prefeitura professor educacao fisica avanca",
+   "salario": "R$ 25,66 por hora-aula (25h) + auxílio-alimentação de R$ 650,00",
+   "sigla": "Taiúva SP",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 90,00",
+   "uf": "SP",
+   "vagas": "1 + cadastro de reserva (13 vagas + CR no total do concurso)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2026-12-28",
+   "banca": "ESDN",
+   "cargo": "Apoio Administrativo",
+   "data_prova": "2027-01-31",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 15
+     },
+     {
+      "nome": "Matemática e Raciocínio Lógico",
+      "peso": 1,
+      "pool": "Matemática",
+      "questoes": 15
+     },
+     {
+      "nome": "Conhecimentos Gerais e Atualidades",
+      "peso": 1,
+      "pool": "Conhecimentos Gerais",
+      "questoes": 10
+     },
+     {
+      "nome": "Informática",
+      "peso": 2,
+      "questoes": 20
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 2,
+      "pool": "Conhecimentos Específicos (Administrativo)",
+      "questoes": 10
+     }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 70
+   },
+   "id": "prefeitura-duartina-sp-apoio-administrativo-2026",
+   "inscricoes_fim": "2027-01-08",
+   "inscricoes_inicio": "2026-12-03",
+   "link_edital": "https://www.duartina.sp.gov.br/concurso/download/82/",
+   "observacao": "Concurso municipal efetivo (Edital nº 02/2026); inscrições até 08/01/2027 às 23h59. Objetiva de 70 questões (4 alternativas no edital; banco do app tem 5) em 4h, 100 pontos, mínimo de 50: Português 15 (peso 1), Matemática e Raciocínio Lógico 15 (peso 1), Conhecimentos Gerais e Atualidades 10 (peso 1), Informática 20 (peso 2 — atenção, é a matéria que mais pesa) e Conhecimentos Específicos 10 (peso 2, conteúdo só Lei nº 14.133/2021, licitações e contratos). Simulado parcial no conteúdo específico, focado nessa lei.",
+   "orgao": "Prefeitura Municipal de Duartina (SP)",
+   "palavras_chave": "duartina sao paulo prefeitura apoio administrativo esdn",
+   "salario": "R$ 2.210,78 + vale-alimentação de R$ 900,00 (40h)",
+   "sigla": "Duartina SP",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 95,00",
+   "uf": "SP",
+   "vagas": "Cadastro de reserva (55 vagas imediatas em 32 cargos nos 3 editais)"
   }
  ],
- "versao_catalogo": 12
+ "versao_catalogo": 13
 }
