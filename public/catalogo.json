@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29",
+ "atualizado_em": "2026-12-30",
  "concursos": [
   {
    "area": "Segurança pública",
@@ -47,6 +47,7 @@
    "inscricoes_fim": "2027-01-07",
    "inscricoes_inicio": "2026-11-09",
    "link_edital": "https://www.vunesp.com.br",
+   "nivel_prova": "medio",
    "observacao": "Inscrições prorrogadas até 07/01/2027. Prova objetiva e redação no mesmo dia, 5 horas no total; o simulado cobre a parte objetiva.",
    "orgao": "Polícia Militar do Estado de São Paulo",
    "palavras_chave": "pm policia militar soldado aluno soldado pmesp",
@@ -55,8 +56,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 110,00",
    "uf": "SP",
-   "vagas": "2.000",
-   "nivel_prova": "medio"
+   "vagas": "2.000"
   },
   {
    "area": "Educação",
@@ -89,6 +89,7 @@
    "inscricoes_fim": "2027-02-15",
    "inscricoes_inicio": "2026-11-26",
    "link_edital": "https://conhecimento.fgv.br",
+   "nivel_prova": "superior",
    "observacao": "Provas objetiva e discursiva no mesmo dia, 4 horas no total; o simulado cobre a parte objetiva.",
    "orgao": "Secretaria da Educação do Estado de São Paulo (SEE-SP)",
    "palavras_chave": "see seduc secretaria educacao professor educacao fisica pef",
@@ -97,8 +98,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 64,00",
    "uf": "SP",
-   "vagas": "415 (Educação Física, de 5.000 no total)",
-   "nivel_prova": "superior"
+   "vagas": "415 (Educação Física, de 5.000 no total)"
   },
   {
    "area": "Fiscal",
@@ -176,6 +176,7 @@
    "inscricoes_fim": "2027-02-04",
    "inscricoes_inicio": "2026-12-21",
    "link_edital": "https://conhecimento.fgv.br/concursos/rfb26",
+   "nivel_prova": "superior",
    "observacao": "Objetiva em dois turnos (manhã básicos, tarde específicos) mais discursiva. Simulado completo no app, com as 140 questões na distribuição do edital (contabilidade, tributário e legislação tributária/aduaneira incluídos).",
    "orgao": "Receita Federal do Brasil",
    "palavras_chave": "rfb receita federal analista tributario fiscal",
@@ -184,8 +185,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 130,00",
    "uf": "BR",
-   "vagas": "116",
-   "nivel_prova": "superior"
+   "vagas": "116"
   },
   {
    "area": "Educação Física",
@@ -231,6 +231,7 @@
    "inscricoes_fim": "2027-01-11",
    "inscricoes_inicio": "2026-12-02",
    "link_edital": "https://www.quadrix.org.br",
+   "nivel_prova": "superior",
    "observacao": "Prova de 120 itens certo/errado (acerto +1, erro -1, branco 0) + discursiva, 4 horas no total. Mínimos do edital: 10 pontos em Básicos, 8 em Complementares, 12 em Específicos e 34 no total. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Legislação e Ética na Administração Pública, incluindo normas do Sistema CONFEF/CREFs.",
    "orgao": "Conselho Federal de Educação Física (Confef)",
    "palavras_chave": "confef cref conselho educacao fisica analista",
@@ -239,8 +240,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 70,00",
    "uf": "DF",
-   "vagas": "2 imediatas + 58 cadastro de reserva",
-   "nivel_prova": "superior"
+   "vagas": "2 imediatas + 58 cadastro de reserva"
   },
   {
    "area": "Previdência",
@@ -273,6 +273,7 @@
    "inscricoes_fim": "2027-02-04",
    "inscricoes_inicio": "2027-01-05",
    "link_edital": "https://www.concursosfcc.com.br",
+   "nivel_prova": "medio",
    "observacao": "ATENÇÃO: concurso suspenso por decisão do TCE-MA em 11/12/2026; inscrições e datas do edital estão suspensas até nova deliberação. Estrutura conforme o edital publicado.",
    "orgao": "Governo do Maranhão — IPREV (Concurso Unificado, 2º edital)",
    "palavras_chave": "iprev maranhao unificado previdencia tecnico",
@@ -281,8 +282,7 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 60,00",
    "uf": "MA",
-   "vagas": "13 + cadastro de reserva",
-   "nivel_prova": "medio"
+   "vagas": "13 + cadastro de reserva"
   },
   {
    "area": "Bancária",
@@ -345,6 +345,7 @@
    "inscricoes_fim": null,
    "inscricoes_inicio": null,
    "link_edital": "https://www.bb.com.br",
+   "nivel_prova": "medio",
    "observacao": "Sem edital nem previsão oficial confirmada; estrutura é previsão pelo último edital (2022, prova em 2023), que também tinha redação eliminatória. Prova de 5 horas no total.",
    "orgao": "Banco do Brasil",
    "palavras_chave": "bb banco brasil agente comercial escriturario bancario",
@@ -353,8 +354,7 @@
    "situacao": "previsto",
    "taxa": "A definir (último edital: R$ 50,00)",
    "uf": "BR",
-   "vagas": "A definir",
-   "nivel_prova": "medio"
+   "vagas": "A definir"
   },
   {
    "area": "Previdência",
@@ -393,6 +393,7 @@
    "inscricoes_fim": null,
    "inscricoes_inicio": null,
    "link_edital": "https://www.gov.br/inss",
+   "nivel_prova": "medio",
    "observacao": "Pedido feito, ainda sem autorização do governo; previsão de decisão em 2027. Estrutura é previsão pelo último edital (2022, Cebraspe): 120 itens certo/errado em 3h30 (acerto +1, erro -1, branco 0). Mínimos do último edital: 10 pontos em Básicos, 21 em Seguridade Social e 36 no total.",
    "orgao": "Instituto Nacional do Seguro Social (INSS)",
    "palavras_chave": "inss previdencia social tecnico seguro social",
@@ -401,8 +402,7 @@
    "situacao": "previsto",
    "taxa": "A definir (último edital: R$ 85,00)",
    "uf": "BR",
-   "vagas": "Pedido de 8.501 vagas, sem autorização",
-   "nivel_prova": "medio"
+   "vagas": "Pedido de 8.501 vagas, sem autorização"
   },
   {
    "area": "Segurança pública",
@@ -451,6 +451,7 @@
    "inscricoes_fim": "2026-12-28",
    "inscricoes_inicio": "2026-11-17",
    "link_edital": "https://portalfadesp.org.br/?page_id=28663",
+   "nivel_prova": "medio",
    "observacao": "Concurso público efetivo municipal. Prova objetiva de 40 questões (100 pontos, mínimo 60); depois há teste físico, avaliação psicológica e curso de formação. Conhecimentos do Município e Específicos ainda sem banco próprio: simulado parcial.",
    "orgao": "Prefeitura de Marabá — Guarda Municipal",
    "palavras_chave": "guarda municipal maraba gcm",
@@ -459,8 +460,7 @@
    "situacao": "inscricoes_encerradas",
    "taxa": "R$ 115,00",
    "uf": "PA",
-   "vagas": "60 imediatas + 67 cadastro de reserva",
-   "nivel_prova": "medio"
+   "vagas": "60 imediatas + 67 cadastro de reserva"
   },
   {
    "area": "Educação",
@@ -508,6 +508,7 @@
    "inscricoes_fim": "2027-01-21",
    "inscricoes_inicio": "2026-12-21",
    "link_edital": "https://conhecimento.fgv.br/concursos/prefparintins",
+   "nivel_prova": "superior",
    "observacao": "Concurso público efetivo municipal. Prova de nível superior com 70 questões; mínimo de 50% em cada parte e sem zerar disciplina. História/Geografia/Legislação de Parintins entra como Conhecimentos Gerais no simulado.",
    "orgao": "Prefeitura de Parintins",
    "palavras_chave": "parintins professor educacao fisica prefeitura",
@@ -516,8 +517,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 130,00",
    "uf": "AM",
-   "vagas": "4 (Educação Física, de 301 no total) + cadastro de reserva",
-   "nivel_prova": "superior"
+   "vagas": "4 (Educação Física, de 301 no total) + cadastro de reserva"
   },
   {
    "area": "Administrativa",
@@ -560,6 +560,7 @@
    "inscricoes_fim": "2027-01-21",
    "inscricoes_inicio": "2026-12-21",
    "link_edital": "https://www.itame.com.br",
+   "nivel_prova": "medio",
    "observacao": "Concurso público efetivo municipal (Prefeitura e Câmara). Prova de nível médio com 40 questões e 4 alternativas no edital; o banco do app tem 5 alternativas. Simulado completo (40 de 40), com específicos administrativos (rotinas, atendimento, arquivo, redação oficial).",
    "orgao": "Prefeitura de Campo Limpo de Goiás",
    "palavras_chave": "campo limpo goias auxiliar administrativo prefeitura",
@@ -568,8 +569,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 100,00",
    "uf": "GO",
-   "vagas": "5 (de 105 no total) + cadastro de reserva",
-   "nivel_prova": "medio"
+   "vagas": "5 (de 105 no total) + cadastro de reserva"
   },
   {
    "area": "Educação",
@@ -612,6 +612,7 @@
    "inscricoes_fim": "2027-03-04",
    "inscricoes_inicio": "2027-02-10",
    "link_edital": "https://www.aroeira.org.br",
+   "nivel_prova": "superior",
    "observacao": "Concurso público efetivo municipal, edital publicado; inscrições de 10/02 a 04/03/2027. Prova objetiva de 40 questões com 4 alternativas no edital (banco do app tem 5), mais redação e títulos para professor.",
    "orgao": "Prefeitura de Silvânia",
    "palavras_chave": "silvania professor educacao fisica prefeitura",
@@ -620,8 +621,7 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 170,00",
    "uf": "GO",
-   "vagas": "4 + 12 cadastro de reserva (de 261 no total)",
-   "nivel_prova": "superior"
+   "vagas": "4 + 12 cadastro de reserva (de 261 no total)"
   },
   {
    "area": "Administrativa",
@@ -669,6 +669,7 @@
    "inscricoes_fim": "2027-02-03",
    "inscricoes_inicio": "2026-12-21",
    "link_edital": "https://concursos.unioeste.br/concursos/publicacoes/PREFEITURA MUNICIPAL DE JESUÍTAS/181",
+   "nivel_prova": "medio",
    "observacao": "Concurso público efetivo municipal. Prova de nível médio com 35 questões e 4 alternativas no edital (banco do app tem 5). Simulado completo (35 de 35), com específicos administrativos (rotinas, atendimento, arquivo, redação oficial).",
    "orgao": "Prefeitura de Jesuítas",
    "palavras_chave": "jesuitas agente administrativo prefeitura",
@@ -677,8 +678,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 100,00",
    "uf": "PR",
-   "vagas": "3 (de 34 no total) + cadastro de reserva",
-   "nivel_prova": "medio"
+   "vagas": "3 (de 34 no total) + cadastro de reserva"
   },
   {
    "area": "Educação",
@@ -721,6 +721,7 @@
    "inscricoes_fim": "2027-01-21",
    "inscricoes_inicio": "2026-12-19",
    "link_edital": "https://www.ibamsp-concursos.org.br",
+   "nivel_prova": "superior",
    "observacao": "Concurso público efetivo municipal. Prova de 60 questões (100 pontos, mínimo 50% sem zerar área), mais títulos. Legislação Esportiva ainda sem banco próprio e Pedagogia do Esporte entra como Gestão de Sala de Aula: simulado parcial.",
    "orgao": "Prefeitura de Guarulhos",
    "palavras_chave": "guarulhos professor educacao fisica prefeitura",
@@ -729,8 +730,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 120,00",
    "uf": "SP",
-   "vagas": "10 + cadastro de reserva",
-   "nivel_prova": "superior"
+   "vagas": "10 + cadastro de reserva"
   },
   {
    "area": "Marinha Mercante",
@@ -763,6 +763,7 @@
    "inscricoes_fim": "2027-01-29",
    "inscricoes_inicio": "2027-01-18",
    "link_edital": "https://www.marinha.mil.br/ciaba/",
+   "nivel_prova": "fundamental",
    "observacao": "Processo seletivo para curso de aquaviário do PREPOM-Aquaviários 2027 (1º semestre), não é concurso para cargo efetivo: a aprovação dá vaga no curso gratuito da Marinha e, após o estágio embarcado, acesso à CIR. Seleção com prova de Português e Matemática e Teste de Suficiência Física (nadar 25 m e flutuar 10 min sem apoio). Edital do CIABA publicado em 21/12/2026, inscrições de 18 a 29/01/2027, exame de conhecimentos em 28/02/2027. Prova em nível do 9º ano; estrutura de 40 questões (20 Português + 20 Matemática) pelo padrão dos editais anteriores do CIABA — confirme no edital. Banco do app pode estar acima do nível da prova.",
    "orgao": "CIABA — Centro de Instrução Almirante Braz de Aguiar (Belém)",
    "palavras_chave": "prepom marinha mercante aquaviario cfaq caaq moco marinheiro ciaba belem",
@@ -771,8 +772,7 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 8,00",
    "uf": "PA",
-   "vagas": "120 vagas (4 turmas de 30: 60 para 2027 e 60 para 2028)",
-   "nivel_prova": "fundamental"
+   "vagas": "120 vagas (4 turmas de 30: 60 para 2027 e 60 para 2028)"
   },
   {
    "area": "Marinha Mercante",
@@ -805,6 +805,7 @@
    "inscricoes_fim": "2027-01-29",
    "inscricoes_inicio": "2027-01-18",
    "link_edital": "https://www.marinha.mil.br/ciaba/",
+   "nivel_prova": "fundamental",
    "observacao": "Processo seletivo para curso de aquaviário do PREPOM-Aquaviários 2027 (1º semestre), não é concurso para cargo efetivo: a aprovação dá vaga no curso gratuito da Marinha e, após o estágio embarcado, acesso à CIR. Seleção com prova de Português e Matemática e Teste de Suficiência Física (nadar 25 m e flutuar 10 min sem apoio). Edital do CIABA publicado em 21/12/2026 (mesmo processo do CFAQ-MOM), inscrições de 18 a 29/01/2027, exame em 28/02/2027. Prova em nível do 9º ano; estrutura de 40 questões (20+20) pelo padrão dos editais anteriores — confirme no edital.",
    "orgao": "CIABA — Centro de Instrução Almirante Braz de Aguiar (Belém)",
    "palavras_chave": "prepom marinha mercante aquaviario cfaq caaq moco marinheiro ciaba belem",
@@ -813,8 +814,7 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 8,00",
    "uf": "PA",
-   "vagas": "120 vagas (4 turmas de 30: 60 para 2027 e 60 para 2028)",
-   "nivel_prova": "fundamental"
+   "vagas": "120 vagas (4 turmas de 30: 60 para 2027 e 60 para 2028)"
   },
   {
    "area": "Marinha Mercante",
@@ -846,6 +846,7 @@
    "inscricoes_fim": "2027-03-12",
    "inscricoes_inicio": "2027-03-08",
    "link_edital": "https://www.marinha.mil.br/dpc/cursos-prepom",
+   "nivel_prova": "fundamental",
    "observacao": "Processo seletivo para curso de aquaviário do PREPOM-Aquaviários 2027 (1º semestre), não é concurso para cargo efetivo: a aprovação dá vaga no curso gratuito da Marinha e, após o estágio embarcado, acesso à CIR. Seleção com prova de Português e Matemática e Teste de Suficiência Física (nadar 25 m e flutuar 10 min sem apoio). Turma prevista no PREPOM-Aquaviários 2027/1 com inscrições programadas de 08 a 12/03/2027 na CPAOR (Belém); o edital da Capitania ainda vai confirmar datas, taxa, documentos e estrutura da prova (padrão: 40 questões, 20 Português + 20 Matemática, nível 9º ano).",
    "orgao": "Capitania dos Portos da Amazônia Oriental — CPAOR (Belém)",
    "palavras_chave": "prepom marinha mercante aquaviario cfaq caaq moco marinheiro cpaor belem",
@@ -854,8 +855,7 @@
    "situacao": "previsto",
    "taxa": "A definir no edital da Capitania",
    "uf": "PA",
-   "vagas": "30 vagas (1 turma)",
-   "nivel_prova": "fundamental"
+   "vagas": "30 vagas (1 turma)"
   },
   {
    "area": "Marinha Mercante",
@@ -887,6 +887,7 @@
    "inscricoes_fim": "2027-03-12",
    "inscricoes_inicio": "2027-03-08",
    "link_edital": "https://www.marinha.mil.br/dpc/cursos-prepom",
+   "nivel_prova": "fundamental",
    "observacao": "Processo seletivo para curso de aquaviário do PREPOM-Aquaviários 2027 (1º semestre), não é concurso para cargo efetivo: a aprovação dá vaga no curso gratuito da Marinha e, após o estágio embarcado, acesso à CIR. Seleção com prova de Português e Matemática e Teste de Suficiência Física (nadar 25 m e flutuar 10 min sem apoio). Turma prevista no PREPOM-Aquaviários 2027/1 com inscrições programadas de 08 a 12/03/2027 na CPAOR (Belém); edital da Capitania confirma datas, taxa e estrutura (padrão: 40 questões, 20+20, nível 9º ano).",
    "orgao": "Capitania dos Portos da Amazônia Oriental — CPAOR (Belém)",
    "palavras_chave": "prepom marinha mercante aquaviario cfaq caaq moco marinheiro cpaor belem",
@@ -895,8 +896,7 @@
    "situacao": "previsto",
    "taxa": "A definir no edital da Capitania",
    "uf": "PA",
-   "vagas": "30 vagas (1 turma)",
-   "nivel_prova": "fundamental"
+   "vagas": "30 vagas (1 turma)"
   },
   {
    "area": "Marinha Mercante",
@@ -928,6 +928,7 @@
    "inscricoes_fim": "2027-03-15",
    "inscricoes_inicio": "2027-02-11",
    "link_edital": "https://www.marinha.mil.br/dpc/cursos-prepom",
+   "nivel_prova": "fundamental",
    "observacao": "Processo seletivo para curso de aquaviário do PREPOM-Aquaviários 2027 (1º semestre), não é concurso para cargo efetivo: a aprovação dá vaga no curso gratuito da Marinha e, após o estágio embarcado, acesso à CIR. Seleção com prova de Português e Matemática e Teste de Suficiência Física (nadar 25 m e flutuar 10 min sem apoio). Turma prevista no PREPOM-Aquaviários 2027/1 em Santarém/PA, inscrições programadas de 11/02 a 15/03/2027; não há turma de CTS em Belém neste semestre. Edital da Capitania confirma requisitos (formação na área), taxa e estrutura (padrão: 40 questões, 20+20).",
    "orgao": "Capitania Fluvial de Santarém — CFS (Santarém)",
    "palavras_chave": "prepom marinha mercante aquaviario cfaq caaq moco marinheiro santarem",
@@ -936,8 +937,7 @@
    "situacao": "previsto",
    "taxa": "A definir no edital da Capitania",
    "uf": "PA",
-   "vagas": "30 vagas (1 turma)",
-   "nivel_prova": "fundamental"
+   "vagas": "30 vagas (1 turma)"
   },
   {
    "area": "Marinha Mercante",
@@ -970,6 +970,7 @@
    "inscricoes_fim": "2027-01-14",
    "inscricoes_inicio": "2027-01-08",
    "link_edital": "https://www.marinha.mil.br/ciaga/",
+   "nivel_prova": "fundamental",
    "observacao": "Processo seletivo para curso de aquaviário do PREPOM-Aquaviários 2027 (1º semestre), não é concurso para cargo efetivo: a aprovação dá vaga no curso gratuito da Marinha e, após o estágio embarcado, acesso à CIR. Seleção com prova de Português e Matemática e Teste de Suficiência Física (nadar 25 m e flutuar 10 min sem apoio). Edital CFAQ-MOM-01/2027 publicado: inscrições de 08 a 14/01/2027 pela internet, taxa de R$ 85,00 (pagamento até 15/01), exame de conhecimentos em 07/03/2027 das 10h às 13h no Rio de Janeiro. Estrutura de 40 questões (20+20) pelo padrão dos editais anteriores — confirme no edital.",
    "orgao": "CIAGA — Centro de Instrução Almirante Graça Aranha (Rio de Janeiro)",
    "palavras_chave": "prepom marinha mercante aquaviario cfaq caaq moco marinheiro ciaga rio janeiro",
@@ -978,8 +979,7 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 85,00",
    "uf": "RJ",
-   "vagas": "50 vagas (1 turma)",
-   "nivel_prova": "fundamental"
+   "vagas": "50 vagas (1 turma)"
   },
   {
    "area": "Marinha Mercante",
@@ -1011,6 +1011,7 @@
    "inscricoes_fim": "2027-01-18",
    "inscricoes_inicio": "2027-01-11",
    "link_edital": "https://www.marinha.mil.br/dpc/cursos-prepom",
+   "nivel_prova": "medio",
    "observacao": "Processo seletivo para curso de aquaviário do PREPOM-Aquaviários 2027 (1º semestre), não é concurso para cargo efetivo: a aprovação dá vaga no curso gratuito da Marinha e, após o estágio embarcado, acesso à CIR. Seleção com prova de Português e Matemática e Teste de Suficiência Física (nadar 25 m e flutuar 10 min sem apoio). Turma prevista no PREPOM-Aquaviários 2027/1 no CIAGA (Rio), inscrições programadas de 11 a 18/01/2027; edital do CIAGA confirma requisitos, taxa e estrutura. Prova de Português e Matemática em nível do Ensino Médio, padrão de 20 questões (10+10) dos editais anteriores.",
    "orgao": "CIAGA — Centro de Instrução Almirante Graça Aranha (Rio de Janeiro)",
    "palavras_chave": "prepom marinha mercante aquaviario cfaq caaq moco marinheiro ciaga rio janeiro",
@@ -1019,8 +1020,7 @@
    "situacao": "previsto",
    "taxa": "A definir no edital do CIAGA",
    "uf": "RJ",
-   "vagas": "30 vagas (1 turma)",
-   "nivel_prova": "medio"
+   "vagas": "30 vagas (1 turma)"
   },
   {
    "area": "Marinha Mercante",
@@ -1052,6 +1052,7 @@
    "inscricoes_fim": "2027-01-18",
    "inscricoes_inicio": "2027-01-11",
    "link_edital": "https://www.marinha.mil.br/dpc/cursos-prepom",
+   "nivel_prova": "medio",
    "observacao": "Processo seletivo para curso de aquaviário do PREPOM-Aquaviários 2027 (1º semestre), não é concurso para cargo efetivo: a aprovação dá vaga no curso gratuito da Marinha e, após o estágio embarcado, acesso à CIR. Seleção com prova de Português e Matemática e Teste de Suficiência Física (nadar 25 m e flutuar 10 min sem apoio). Turma prevista no PREPOM-Aquaviários 2027/1 no CIAGA (Rio), inscrições programadas de 11 a 18/01/2027; edital do CIAGA confirma requisitos, taxa e estrutura. Prova de Português e Matemática em nível do Ensino Médio, padrão de 20 questões (10+10) dos editais anteriores.",
    "orgao": "CIAGA — Centro de Instrução Almirante Graça Aranha (Rio de Janeiro)",
    "palavras_chave": "prepom marinha mercante aquaviario cfaq caaq moco marinheiro ciaga rio janeiro",
@@ -1060,8 +1061,7 @@
    "situacao": "previsto",
    "taxa": "A definir no edital do CIAGA",
    "uf": "RJ",
-   "vagas": "30 vagas (1 turma)",
-   "nivel_prova": "medio"
+   "vagas": "30 vagas (1 turma)"
   },
   {
    "area": "Regulação e proteção de dados",
@@ -1100,6 +1100,7 @@
    "inscricoes_fim": "2027-01-25",
    "inscricoes_inicio": "2026-12-28",
    "link_edital": "https://www.cebraspe.org.br/concursos/anpd_26",
+   "nivel_prova": "superior",
    "observacao": "Primeiro concurso da ANPD (Edital nº 1, de 18/12/2026, DOU 21/12/2026). Objetiva certo/errado: 50 básicos + 70 específicos, erro anula acerto, mínimos 10/21/36; no mesmo dia, discursiva (redação + questão, 40 pontos) — tempo total de 5h. Lotação em Brasília/DF, provas nas 27 capitais. Simulado completo no app: 50 básicos + 70 específicos no formato certo/errado do edital.",
    "orgao": "Agência Nacional de Proteção de Dados (ANPD)",
    "palavras_chave": "anpd lgpd protecao dados agencia reguladora especialista regulacao dados estatistica ciencia dados inteligencia artificial",
@@ -1108,8 +1109,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 160,00",
    "uf": "BR",
-   "vagas": "10 imediatas + cadastro de reserva (limite de 66 aprovados)",
-   "nivel_prova": "superior"
+   "vagas": "10 imediatas + cadastro de reserva (limite de 66 aprovados)"
   },
   {
    "area": "Regulação e proteção de dados",
@@ -1148,6 +1148,7 @@
    "inscricoes_fim": "2027-01-25",
    "inscricoes_inicio": "2026-12-28",
    "link_edital": "https://www.cebraspe.org.br/concursos/anpd_26",
+   "nivel_prova": "superior",
    "observacao": "Primeiro concurso da ANPD (Edital nº 1, de 18/12/2026, DOU 21/12/2026). Objetiva certo/errado: 50 básicos + 70 específicos, erro anula acerto, mínimos 10/21/36; no mesmo dia, discursiva (redação + questão, 40 pontos) — tempo total de 5h. Lotação em Brasília/DF, provas nas 27 capitais. Simulado completo no app: 50 básicos + 70 específicos no formato certo/errado do edital.",
    "orgao": "Agência Nacional de Proteção de Dados (ANPD)",
    "palavras_chave": "anpd lgpd protecao dados agencia reguladora especialista regulacao direito juridico digital",
@@ -1156,8 +1157,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 160,00",
    "uf": "BR",
-   "vagas": "25 imediatas + cadastro de reserva (limite de 117 aprovados)",
-   "nivel_prova": "superior"
+   "vagas": "25 imediatas + cadastro de reserva (limite de 117 aprovados)"
   },
   {
    "area": "Regulação e proteção de dados",
@@ -1196,6 +1196,7 @@
    "inscricoes_fim": "2027-01-25",
    "inscricoes_inicio": "2026-12-28",
    "link_edital": "https://www.cebraspe.org.br/concursos/anpd_26",
+   "nivel_prova": "superior",
    "observacao": "Primeiro concurso da ANPD (Edital nº 1, de 18/12/2026, DOU 21/12/2026). Objetiva certo/errado: 50 básicos + 70 específicos, erro anula acerto, mínimos 10/21/36; no mesmo dia, discursiva (redação + questão, 40 pontos) — tempo total de 5h. Lotação em Brasília/DF, provas nas 27 capitais. Simulado completo no app: 50 básicos + 70 específicos no formato certo/errado do edital.",
    "orgao": "Agência Nacional de Proteção de Dados (ANPD)",
    "palavras_chave": "anpd lgpd protecao dados agencia reguladora especialista regulacao qualquer formacao geral gestao",
@@ -1204,8 +1205,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 160,00",
    "uf": "BR",
-   "vagas": "10 imediatas + cadastro de reserva (limite de 62 aprovados)",
-   "nivel_prova": "superior"
+   "vagas": "10 imediatas + cadastro de reserva (limite de 62 aprovados)"
   },
   {
    "area": "Regulação e proteção de dados",
@@ -1244,6 +1244,7 @@
    "inscricoes_fim": "2027-01-25",
    "inscricoes_inicio": "2026-12-28",
    "link_edital": "https://www.cebraspe.org.br/concursos/anpd_26",
+   "nivel_prova": "superior",
    "observacao": "Primeiro concurso da ANPD (Edital nº 1, de 18/12/2026, DOU 21/12/2026). Objetiva certo/errado: 50 básicos + 70 específicos, erro anula acerto, mínimos 10/21/36; no mesmo dia, discursiva (redação + questão, 40 pontos) — tempo total de 5h. Lotação em Brasília/DF, provas nas 27 capitais. Simulado completo no app: 50 básicos + 70 específicos no formato certo/errado do edital.",
    "orgao": "Agência Nacional de Proteção de Dados (ANPD)",
    "palavras_chave": "anpd lgpd protecao dados agencia reguladora especialista regulacao ti tecnologia informacao computacao",
@@ -1252,8 +1253,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 160,00",
    "uf": "BR",
-   "vagas": "5 imediatas + cadastro de reserva (limite de 41 aprovados)",
-   "nivel_prova": "superior"
+   "vagas": "5 imediatas + cadastro de reserva (limite de 41 aprovados)"
   },
   {
    "area": "Educação",
@@ -1299,6 +1299,7 @@
    "inscricoes_fim": "2027-03-08",
    "inscricoes_inicio": "2027-01-26",
    "link_edital": "https://quadrix.org.br/informacoes/3081/",
+   "nivel_prova": "superior",
    "observacao": "Edital nº 50/2026, publicado no DODF de 22/12/2026. Objetiva de 120 itens certo/errado (30 básicos, 40 complementares, 50 específicos; acerto +1, erro -1, branco 0; mínimos 8/12/16 e 38 no total) em 3h, mais redação e estudo de caso em outra data. Isenção da taxa só em 07 e 08/01/2027, antes das inscrições. Atenção: o banco do app reaproveita itens de básicos/complementares e de Educação Física do Confef; legislação do DF e educação inclusiva ainda não têm banco próprio, então o conteúdo é parcial apesar dos 120 itens.",
    "orgao": "Secretaria de Estado de Educação do Distrito Federal (SEEDF)",
    "palavras_chave": "seedf sedf secretaria educacao distrito federal professor educacao fisica df brasilia magisterio",
@@ -1307,8 +1308,7 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 190,00",
    "uf": "DF",
-   "vagas": "198 imediatas + 399 cadastro de reserva (Educação Física, de 10.604 no total)",
-   "nivel_prova": "superior"
+   "vagas": "198 imediatas + 399 cadastro de reserva (Educação Física, de 10.604 no total)"
   },
   {
    "area": "Militar — escola militar",
@@ -1351,6 +1351,7 @@
    "inscricoes_fim": "2027-02-24",
    "inscricoes_inicio": "2027-01-25",
    "link_edital": "https://www.marinha.mil.br/sspm",
+   "nivel_prova": "medio",
    "observacao": "Seleção para curso de formação militar (escola militar), não cargo efetivo imediato: curso de 48 semanas em internato, início previsto em 24/01/2028. Prova objetiva de 50 questões em 4h, 2 pontos cada; elimina quem fizer menos de 40 pontos ou zerar disciplina. Depois há inspeção de saúde, TAF (natação e corrida) e avaliação psicológica. Simulado completo no app, incluindo Ciências (Física e Química).",
    "orgao": "Marinha do Brasil — Escolas de Aprendizes-Marinheiros (SSPM)",
    "palavras_chave": "marinha eam aprendiz marinheiro cpaeam escola militar sspm",
@@ -1359,8 +1360,7 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 56,00",
    "uf": "BR",
-   "vagas": "1.000 (840 homens e 160 mulheres)",
-   "nivel_prova": "medio"
+   "vagas": "1.000 (840 homens e 160 mulheres)"
   },
   {
    "area": "Segurança pública",
@@ -1394,6 +1394,7 @@
    "inscricoes_fim": "2027-01-04",
    "inscricoes_inicio": "2026-11-12",
    "link_edital": "https://www.cebraspe.org.br/concursos/SEAP_PE_26",
+   "nivel_prova": "superior",
    "observacao": "Concurso efetivo estadual. Objetiva de 60 questões de múltipla escolha (5 alternativas, sem desconto por erro; mínimo de 30 pontos) + redação, 4h30 no total; o edital divide só em 20 de conhecimentos gerais e 40 de específicos, sem quantidade por disciplina. Depois: exames médicos, TAF, avaliação psicológica, investigação social e curso de formação. Simulado completo no app, com específicos de execução penal e segurança prisional.",
    "orgao": "Secretaria de Administração Penitenciária e Ressocialização de Pernambuco (SEAP-PE)",
    "palavras_chave": "policia penal pernambuco seap pe policial penal sistema prisional",
@@ -1402,8 +1403,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 250,00",
    "uf": "PE",
-   "vagas": "700",
-   "nivel_prova": "superior"
+   "vagas": "700"
   },
   {
    "area": "Segurança pública",
@@ -1486,6 +1486,7 @@
    "inscricoes_fim": "2027-02-01",
    "inscricoes_inicio": "2027-01-11",
    "link_edital": "https://www.cebraspe.org.br/concursos/pc_to_26_oficial",
+   "nivel_prova": "superior",
    "observacao": "Concurso efetivo estadual (Edital nº 1, de 17/12/2026). Objetiva de 80 questões de múltipla escolha (5 alternativas, sem desconto por erro; mínimo de 40 pontos) + redação, 4h30 no total. Quase completo no app (76 de 80): faltam só História e Geografia do Tocantins, ainda sem banco próprio; simulado parcial avisado.",
    "orgao": "Polícia Civil do Estado do Tocantins (PC-TO)",
    "palavras_chave": "pc to policia civil tocantins oficial investigador cebraspe",
@@ -1494,8 +1495,7 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 220,00",
    "uf": "TO",
-   "vagas": "323 (de 452 no total, com Delegado e Perito)",
-   "nivel_prova": "superior"
+   "vagas": "323 (de 452 no total, com Delegado e Perito)"
   },
   {
    "area": "Educação Física",
@@ -1544,6 +1544,7 @@
    "inscricoes_fim": "2027-02-11",
    "inscricoes_inicio": "2027-01-04",
    "link_edital": "https://www.access.org.br",
+   "nivel_prova": "superior",
    "observacao": "Edital nº 01/2026. Objetiva de 50 questões (4 alternativas no edital; banco do app tem 5) + redação, 4h no total; mínimo de 50% e sem zerar disciplina. Legislação do CREF13/BA e conhecimentos específicos ainda sem banco próprio no app: simulado parcial (15 de 50).",
    "orgao": "Conselho Regional de Educação Física da 13ª Região — Bahia (CREF13/BA)",
    "palavras_chave": "cref cref13 bahia conselho educacao fisica agente orientacao fiscalizacao salvador",
@@ -1552,8 +1553,7 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 64,00",
    "uf": "BA",
-   "vagas": "2 imediatas + 20 cadastro de reserva (de 29 no total)",
-   "nivel_prova": "superior"
+   "vagas": "2 imediatas + 20 cadastro de reserva (de 29 no total)"
   },
   {
    "area": "Educação",
@@ -1601,6 +1601,7 @@
    "inscricoes_fim": "2027-01-23",
    "inscricoes_inicio": "2026-12-23",
    "link_edital": "https://concursos.icap-to.com.br/informacoes/212/",
+   "nivel_prova": "superior",
    "observacao": "Concurso público efetivo municipal (Edital nº 001/2026). Objetiva de 40 questões (4 alternativas no edital; banco do app tem 5), 100 pontos, mínimo de 50, em 4h; professores têm também prova de títulos. Atualidades/Conhecimentos Municipais usa o banco geral do app, sem questões específicas de Sambaíba.",
    "orgao": "Prefeitura de Sambaíba",
    "palavras_chave": "sambaiba maranhao professor educacao fisica prefeitura icap",
@@ -1609,8 +1610,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 150,00",
    "uf": "MA",
-   "vagas": "2 imediatas + 2 cadastro de reserva (1+1 urbana, 1+1 rural; de 97 imediatas no total)",
-   "nivel_prova": "superior"
+   "vagas": "2 imediatas + 2 cadastro de reserva (1+1 urbana, 1+1 rural; de 97 imediatas no total)"
   },
   {
    "area": "Educação",
@@ -1643,6 +1643,7 @@
    "inscricoes_fim": "2027-01-29",
    "inscricoes_inicio": "2026-12-14",
    "link_edital": "https://www.concursosfcc.com.br",
+   "nivel_prova": "superior",
    "observacao": "ATENÇÃO: concurso SUSPENSO por decisão do TCE-MA em 11/12/2026 (comunicado SEAD/FCC em 14/12); inscrições e prova do edital estão sem confirmação até nova deliberação. Estrutura do Edital nº 01/2026: objetiva de 50 questões em 4h junto com a redação — 20 de Conhecimentos Gerais peso 1 (Português, Matemática/Raciocínio Lógico, Geografia e História do Maranhão e Informática; o edital não divide as 20 entre as matérias) e 30 de Conhecimentos Específicos de Educação Física peso 2; média ponderada mínima de 6,00 e prova de títulos.",
    "orgao": "Secretaria de Estado da Educação do Maranhão (SEDUC-MA) — Concurso Unificado MA",
    "palavras_chave": "seduc ma maranhao professor educacao fisica unificado fcc",
@@ -1651,8 +1652,7 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 120,00",
    "uf": "MA",
-   "vagas": "118 + cadastro de reserva (de 2.317 vagas do Edital nº 01/2026)",
-   "nivel_prova": "superior"
+   "vagas": "118 + cadastro de reserva (de 2.317 vagas do Edital nº 01/2026)"
   },
   {
    "area": "Administrativa",
@@ -1686,6 +1686,7 @@
    "inscricoes_fim": "2027-01-04",
    "inscricoes_inicio": "2026-12-02",
    "link_edital": "https://www.concursosfcc.com.br",
+   "nivel_prova": "medio",
    "observacao": "Concurso efetivo para servidores da Defensoria; retificação reabriu as inscrições até 04/01/2027. Objetiva de 60 questões em 3h: 20 de Conhecimentos Gerais peso 1 (Português, Legislação da Defensoria e Conhecimentos Jurídicos e Institucionais) e 40 de Conhecimentos Específicos peso 2 (administração pública, consumidor, constitucional, administrativo e direitos humanos, entre outros); média ponderada mínima de 6,00, sem prova discursiva para Técnico. Específicos ainda sem banco próprio no app: simulado parcial (20 de 60).",
    "orgao": "Defensoria Pública do Estado da Paraíba (DPE-PB)",
    "palavras_chave": "dpe pb paraiba defensoria tecnico fcc",
@@ -1694,12 +1695,11 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 103,00",
    "uf": "PB",
-   "vagas": "9 + cadastro de reserva (20 vagas no total do concurso)",
-   "nivel_prova": "medio"
+   "vagas": "9 + cadastro de reserva (20 vagas no total do concurso)"
   },
   {
    "area": "Administrativa",
-   "atualizado_em": "2026-12-24",
+   "atualizado_em": "2026-12-30",
    "banca": "Fundação Getulio Vargas (FGV)",
    "cargo": "Auxiliar Administrativo",
    "data_prova": "2027-02-28",
@@ -1754,16 +1754,16 @@
    "inscricoes_fim": "2026-12-29",
    "inscricoes_inicio": "2026-11-30",
    "link_edital": "https://conhecimento.fgv.br/concursos/cropr",
+   "nivel_prova": "medio",
    "observacao": "Emprego público em regime CLT (Edital nº 01/2026). Inscrições até as 16h de 29/12/2026. Objetiva de 80 questões em 4h30, em Curitiba: 40 de Conhecimentos Básicos e 40 de Conhecimentos Específicos; é preciso pelo menos 50% em cada bloco e não zerar disciplina. Legislação do CRO e Específicos ainda sem banco próprio: simulado parcial (34 de 80).",
    "orgao": "Conselho Regional de Odontologia do Paraná (CRO-PR)",
    "palavras_chave": "cro pr parana odontologia auxiliar administrativo fgv conselho",
    "salario": "R$ 4.300,26",
    "sigla": "CRO PR",
-   "situacao": "inscricoes_abertas",
+   "situacao": "inscricoes_encerradas",
    "taxa": "R$ 70,00",
    "uf": "PR",
-   "vagas": "4 (3 em Curitiba e 1 em Foz do Iguaçu; 12 vagas no total do concurso)",
-   "nivel_prova": "medio"
+   "vagas": "4 (3 em Curitiba e 1 em Foz do Iguaçu; 12 vagas no total do concurso)"
   },
   {
    "area": "Administrativa",
@@ -1797,6 +1797,7 @@
    "inscricoes_fim": "2027-02-12",
    "inscricoes_inicio": "2027-01-11",
    "link_edital": "https://www.concursosfcc.com.br",
+   "nivel_prova": "superior",
    "observacao": "Concurso federal efetivo, só cadastro de reserva. Objetiva de 60 questões em 4h30 junto com a redação, em Cuiabá: 20 de Conhecimentos Básicos peso 1 (Português, Matemática/Raciocínio Lógico, legislação, direitos humanos, gestão de pessoas e informática; o edital não divide as 20) e 40 de Conhecimentos Específicos peso 3 (noções de Direito Constitucional, Administrativo, Administração Pública, Direito do Trabalho e Processual do Trabalho); média mínima de 6,00 na ampla concorrência. Específicos ainda sem banco próprio: simulado parcial (20 de 60).",
    "orgao": "Tribunal Regional do Trabalho da 23ª Região (TRT 23 — MT)",
    "palavras_chave": "trt 23 mt mato grosso tribunal trabalho tecnico judiciario administrativo fcc",
@@ -1805,8 +1806,7 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 100,00",
    "uf": "MT",
-   "vagas": "Cadastro de reserva (9 cargos no Edital nº 1/2026, sem vaga imediata)",
-   "nivel_prova": "superior"
+   "vagas": "Cadastro de reserva (9 cargos no Edital nº 1/2026, sem vaga imediata)"
   },
   {
    "area": "Administrativa",
@@ -1840,6 +1840,7 @@
    "inscricoes_fim": "2027-02-19",
    "inscricoes_inicio": "2027-01-11",
    "link_edital": "https://www.concursosfcc.com.br",
+   "nivel_prova": "medio",
    "observacao": "Concurso estadual efetivo (Edital SAEB nº 06/2026). Objetiva de 100 questões em 4h pela manhã, em Salvador: 40 de Conhecimentos Gerais (Português, Raciocínio Lógico-Matemático e igualdade racial e de gênero; o edital não divide as 40) e 60 de Conhecimentos Específicos (Informática, Direito Constitucional e Direito Administrativo), 1 ponto cada, mínimo de 70 pontos; à tarde, redação de 20 a 30 linhas. Específicos ainda sem banco próprio: simulado parcial (40 de 100).",
    "orgao": "Procuradoria-Geral do Estado da Bahia (PGE-BA)",
    "palavras_chave": "pge ba bahia procuradoria assistente fcc saeb",
@@ -1848,8 +1849,7 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 120,00",
    "uf": "BA",
-   "vagas": "50 (115 vagas no Edital SAEB nº 06/2026, com Analista)",
-   "nivel_prova": "medio"
+   "vagas": "50 (115 vagas no Edital SAEB nº 06/2026, com Analista)"
   },
   {
    "area": "Educação",
@@ -1892,6 +1892,7 @@
    "inscricoes_fim": "2027-01-25",
    "inscricoes_inicio": "2026-12-23",
    "link_edital": "https://concurso.idib.org.br/editais/388",
+   "nivel_prova": "superior",
    "observacao": "Concurso municipal efetivo (Edital nº 01/2026, publicado em 23/12/2026); isenção da taxa só em 28 e 29/12/2026. Objetiva de 50 questões (5 alternativas, 2 pontos cada) em 4h: Português 15, História de Solonópole 5, Raciocínio Lógico 5 e Conhecimentos Específicos de Educação Física 25; mínimo de 50% em cada disciplina e no total, mais prova de títulos. História de Solonópole ainda sem banco: simulado parcial (45 de 50). O mesmo edital tem Educador Físico (bacharelado + CREF), 4 vagas.",
    "orgao": "Prefeitura de Solonópole",
    "palavras_chave": "solonopole ceara professor educacao fisica prefeitura idib",
@@ -1900,8 +1901,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 145,00",
    "uf": "CE",
-   "vagas": "2 (191 vagas imediatas nos Editais nº 01 e 02/2026)",
-   "nivel_prova": "superior"
+   "vagas": "2 (191 vagas imediatas nos Editais nº 01 e 02/2026)"
   },
   {
    "area": "Administrativa",
@@ -1939,6 +1939,7 @@
    "inscricoes_fim": "2027-02-28",
    "inscricoes_inicio": "2027-01-11",
    "link_edital": "https://www.serrinha.ba.gov.br/concurso-publico-de-serrinha-tem-edital-publicado-com-286-vagas/",
+   "nivel_prova": "medio",
    "observacao": "Concurso municipal efetivo (Edital nº 001/2026, de 22/12/2026). Objetiva de 40 questões em 3h, 100 pontos: Português 15 peso 2, Raciocínio Lógico-Matemático 5 peso 2 e Conhecimentos Específicos 20 peso 3 (rotinas administrativas, arquivamento, gestão de materiais, redação oficial e atendimento); mínimo de 50% do total. Simulado completo (40 de 40), com específicos de rotinas administrativas, arquivamento, gestão de materiais, redação oficial e atendimento.",
    "orgao": "Prefeitura de Serrinha",
    "palavras_chave": "serrinha bahia auxiliar administrativo prefeitura ipge",
@@ -1947,8 +1948,7 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 100,00",
    "uf": "BA",
-   "vagas": "19 + 5 cadastro de reserva (180 imediatas no Edital nº 001/2026)",
-   "nivel_prova": "medio"
+   "vagas": "19 + 5 cadastro de reserva (180 imediatas no Edital nº 001/2026)"
   },
   {
    "area": "Educação Física",
@@ -1986,6 +1986,7 @@
    "inscricoes_fim": "2027-01-31",
    "inscricoes_inicio": "2027-01-01",
    "link_edital": "https://prefa.cascavel.pr.gov.br/cidadao/pagina",
+   "nivel_prova": "superior",
    "observacao": "Concurso municipal efetivo (Edital nº 440/2026, de 22/12/2026), cargo só em cadastro de reserva. Objetiva de 40 questões em 3h, 100 pontos, mínimo de 60: Português 10, Legislação Geral 10 e Conhecimentos Específicos de Educação Física 20. Simulado completo no app; Legislação Geral usa banco de legislação geral.",
    "orgao": "Prefeitura de Cascavel",
    "palavras_chave": "cascavel parana orientador tecnico esportivo educacao fisica prefeitura fafipa",
@@ -1994,8 +1995,7 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 120,00",
    "uf": "PR",
-   "vagas": "Cadastro de reserva (10 vagas imediatas em outros cargos do Edital nº 440/2026)",
-   "nivel_prova": "superior"
+   "vagas": "Cadastro de reserva (10 vagas imediatas em outros cargos do Edital nº 440/2026)"
   },
   {
    "area": "Educação",
@@ -2038,6 +2038,7 @@
    "inscricoes_fim": "2027-01-25",
    "inscricoes_inicio": "2026-12-24",
    "link_edital": "https://concurso.idib.org.br/editais/385",
+   "nivel_prova": "superior",
    "observacao": "Concurso municipal efetivo (Edital nº 01/2026, publicado em 24/12/2026); isenção da taxa só em 28 e 29/12/2026. Objetiva de 60 questões (5 alternativas) em 4h, 90 pontos: Português 20, Conhecimentos Gerais do Município 5, Raciocínio Lógico-Matemático 5 e Conhecimentos Específicos de Educação Física 30 (peso 2); mínimo de 50% em cada disciplina e no total, mais prova de títulos. Conhecimentos do Município ainda sem banco no app: simulado parcial (55 de 60).",
    "orgao": "Prefeitura Municipal de Itaitinga (CE)",
    "palavras_chave": "itaitinga ceara prefeitura professor educacao fisica idib",
@@ -2046,8 +2047,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 145,00",
    "uf": "CE",
-   "vagas": "5 imediatas de 40h (+ 2 de 20h; 328 vagas no total dos três editais)",
-   "nivel_prova": "superior"
+   "vagas": "5 imediatas de 40h (+ 2 de 20h; 328 vagas no total dos três editais)"
   },
   {
    "area": "Administrativa",
@@ -2090,6 +2090,7 @@
    "inscricoes_fim": "2027-01-25",
    "inscricoes_inicio": "2026-12-24",
    "link_edital": "https://concurso.idib.org.br/editais/385",
+   "nivel_prova": "medio",
    "observacao": "Concurso municipal efetivo (Edital nº 01/2026, publicado em 24/12/2026); isenção da taxa só em 28 e 29/12/2026. Objetiva de 50 questões (5 alternativas) em 4h, 75 pontos: Português 15, Conhecimentos Gerais do Município 5, Raciocínio Lógico-Matemático 5 e Conhecimentos Específicos 25 (peso 2); mínimo de 50% em cada disciplina e no total. Específicos administrativos agora com banco próprio; falta só Conhecimentos Gerais do Município: simulado parcial (45 de 50).",
    "orgao": "Prefeitura Municipal de Itaitinga (CE)",
    "palavras_chave": "itaitinga ceara prefeitura tecnico administrativo idib",
@@ -2098,8 +2099,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 115,00",
    "uf": "CE",
-   "vagas": "15 imediatas (328 vagas no total dos três editais)",
-   "nivel_prova": "medio"
+   "vagas": "15 imediatas (328 vagas no total dos três editais)"
   },
   {
    "area": "Administrativa",
@@ -2133,6 +2133,7 @@
    "inscricoes_fim": "2027-01-04",
    "inscricoes_inicio": "2026-11-30",
    "link_edital": "https://www.concursosfcc.com.br/concursos/dpeam124/index.html",
+   "nivel_prova": "medio",
    "observacao": "Concurso estadual efetivo (Edital nº 01/2026, VI Concurso de Servidores Auxiliares). Objetiva de 60 questões (5 alternativas) em 3h, na cidade do polo: 20 de Conhecimentos Gerais peso 1 (Português 12, Legislação da Defensoria 4 e Conhecimentos Jurídicos/Institucionais 4) e 40 de Conhecimentos Específicos peso 2 (Direito Administrativo, Direito Constitucional e Administração, sem divisão por disciplina no edital); habilitação com nota final igual ou maior que 6,00. Específicos ainda sem banco próprio: simulado parcial (20 de 60).",
    "orgao": "Defensoria Pública do Estado do Amazonas (DPE-AM)",
    "palavras_chave": "dpe am amazonas defensoria assistente tecnico administrativo fcc manacapuru",
@@ -2141,8 +2142,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 100,00",
    "uf": "AM",
-   "vagas": "1 imediata (Polo Rio Negro-Solimões, Manacapuru) + cadastro de reserva nos 12 polos do interior; sem vaga em Manaus",
-   "nivel_prova": "medio"
+   "vagas": "1 imediata (Polo Rio Negro-Solimões, Manacapuru) + cadastro de reserva nos 12 polos do interior; sem vaga em Manaus"
   },
   {
    "area": "Segurança pública",
@@ -2176,6 +2176,7 @@
    "inscricoes_fim": "2027-02-12",
    "inscricoes_inicio": "2027-01-06",
    "link_edital": "https://www.concursosfcc.com.br/concursos/pmsor126/index.html",
+   "nivel_prova": "medio",
    "observacao": "Concurso municipal efetivo (Edital nº 02/2026, de 18/12/2026); inscrições de 06/01 a 12/02/2027. Objetiva de 50 questões (5 alternativas) em 3h: 25 de Conhecimentos Gerais peso 1 (Português e Raciocínio Lógico-Matemático, sem divisão por disciplina no edital) e 25 de Conhecimentos Específicos peso 2 (CTB e resoluções do CONTRAN); habilitação com 150 pontos ponderados, mais avaliação psicológica. Simulado completo no app, com específicos de legislação de trânsito (CTB).",
    "orgao": "Prefeitura Municipal de Sorocaba (SP)",
    "palavras_chave": "sorocaba sao paulo prefeitura agente transito fcc ctb",
@@ -2184,8 +2185,7 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 77,00",
    "uf": "SP",
-   "vagas": "20 (37 vagas em 18 cargos no total do edital)",
-   "nivel_prova": "medio"
+   "vagas": "20 (37 vagas em 18 cargos no total do edital)"
   },
   {
    "area": "Administrativa",
@@ -2228,6 +2228,7 @@
    "inscricoes_fim": "2027-02-01",
    "inscricoes_inicio": "2026-12-22",
    "link_edital": "https://www.fundatec.org.br",
+   "nivel_prova": "medio",
    "observacao": "Concurso municipal efetivo (Concurso Público nº 01/2026, de 22/12/2026); isenção da taxa só em 28 e 29/12/2026. Objetiva de 40 questões (4 alternativas no edital; banco do app tem 5) em 3h, 100 pontos: Português 15, Matemática/Raciocínio Lógico 5, Legislação 10 e Conhecimentos Específicos 10, valendo 2,50 pontos cada; mínimo de 50 pontos no total e acertos mínimos por componente. Simulado completo no app; a parte de Legislação usa banco de legislação geral (CF, servidor, LAI), não a lei orgânica local.",
    "orgao": "Prefeitura Municipal de Hulha Negra (RS)",
    "palavras_chave": "hulha negra rio grande do sul prefeitura auxiliar administrativo fundatec",
@@ -2236,12 +2237,11 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 130,00",
    "uf": "RS",
-   "vagas": "6 imediatas + cadastro de reserva (80 vagas no total do concurso)",
-   "nivel_prova": "medio"
+   "vagas": "6 imediatas + cadastro de reserva (80 vagas no total do concurso)"
   },
   {
    "area": "Administrativa",
-   "atualizado_em": "2026-12-26",
+   "atualizado_em": "2026-12-30",
    "banca": "Instituto Social Univida",
    "cargo": "Auxiliar Administrativo",
    "data_prova": "2027-02-28",
@@ -2280,16 +2280,16 @@
    "inscricoes_fim": "2027-02-01",
    "inscricoes_inicio": "2026-12-30",
    "link_edital": "https://www.institutounivida.org.br/concurso/kalorepref2026",
+   "nivel_prova": "medio",
    "observacao": "Concurso municipal efetivo (Edital nº 01.001/2026, de 22/12/2026); inscrições de 30/12/2026 a 01/02/2027. Objetiva de 30 questões (4 alternativas no edital; banco do app tem 5) em 3h, 100 pontos: Português 5 (peso 3), Matemática 5 (peso 3), Conhecimentos Gerais 5 (peso 2) e Conhecimentos Específicos 15 (peso 4); mínimo de 50 pontos. Simulado completo (30 de 30), com específicos administrativos (rotinas, atendimento, arquivo, redação oficial).",
    "orgao": "Prefeitura Municipal de Kaloré (PR)",
    "palavras_chave": "kalore parana prefeitura auxiliar administrativo univida",
    "salario": "R$ 2.500,00 (40h)",
    "sigla": "Kaloré PR",
-   "situacao": "edital_publicado",
+   "situacao": "inscricoes_abertas",
    "taxa": "R$ 90,00",
    "uf": "PR",
-   "vagas": "4 imediatas + cadastro de reserva (69 vagas no total do concurso)",
-   "nivel_prova": "medio"
+   "vagas": "4 imediatas + cadastro de reserva (69 vagas no total do concurso)"
   },
   {
    "area": "Administrativa",
@@ -2337,6 +2337,7 @@
    "inscricoes_fim": "2027-01-20",
    "inscricoes_inicio": "2026-12-22",
    "link_edital": "https://balneariorincao.sc.gov.br",
+   "nivel_prova": "medio",
    "observacao": "Concurso municipal efetivo (Concurso Público nº 01/2026, de 22/12/2026); inscrições até as 18h de 20/01/2027. Objetiva de 40 questões (4 alternativas no edital; banco do app tem 5) em até 3h, 100 pontos: Português 8, Matemática 7 e Informática 7 (peso 2), Legislação 8 (peso 2) e Conhecimentos Específicos 10 (peso 4); mínimo de 40 pontos. Simulado completo no app; a parte de Legislação usa banco de legislação geral (CF, servidor, LAI), não a lei orgânica local.",
    "orgao": "Prefeitura Municipal de Balneário Rincão (SC)",
    "palavras_chave": "balneario rincao santa catarina prefeitura agente administrativo legalle",
@@ -2345,8 +2346,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 80,00",
    "uf": "SC",
-   "vagas": "1 imediata + cadastro de reserva (15 vagas no total do concurso)",
-   "nivel_prova": "medio"
+   "vagas": "1 imediata + cadastro de reserva (15 vagas no total do concurso)"
   },
   {
    "area": "Administrativa",
@@ -2392,6 +2392,7 @@
    "inscricoes_fim": "2027-03-08",
    "inscricoes_inicio": "2027-01-26",
    "link_edital": "https://quadrix.org.br/informacoes/3081/",
+   "nivel_prova": "superior",
    "observacao": "Mesmo Edital nº 50/2026 do SEEDF Professor (DODF de 22/12/2026), carreira PPGE; inscrições de 26/01 a 08/03/2027 e prova provável em 06/06/2027 à tarde. Objetiva de 120 itens certo/errado (30 básicos, 40 complementares, 50 específicos; acerto +1, erro -1, branco 0; mínimos 8/12/16 e 38 no total) em 4h, mais redação e prova de títulos. Atenção: o banco do app reaproveita itens de básicos/administração pública do Confef e de gestão geral; os específicos do cargo usam banco de gestão/administração geral: simulado completo em itens (120), com essa ressalva de conteúdo.",
    "orgao": "Secretaria de Estado de Educação do Distrito Federal (SEEDF)",
    "palavras_chave": "seedf sedf secretaria educacao distrito federal analista ppge apoio administrativo df brasilia",
@@ -2400,8 +2401,7 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 100,00",
    "uf": "DF",
-   "vagas": "300 imediatas + 900 cadastro de reserva (10.604 vagas no total do edital)",
-   "nivel_prova": "superior"
+   "vagas": "300 imediatas + 900 cadastro de reserva (10.604 vagas no total do edital)"
   },
   {
    "area": "Educação",
@@ -2450,6 +2450,7 @@
    "inscricoes_fim": "2027-01-28",
    "inscricoes_inicio": "2026-12-28",
    "link_edital": "https://www.institutoconsulplan.org.br",
+   "nivel_prova": "medio",
    "observacao": "Concurso municipal efetivo de Educação (Edital nº 01/2026, assinado em 21/12/2026); inscrições de 28/12/2026 a 28/01/2027. Objetiva de 40 questões (4 alternativas; banco do app tem 5) em 3h, 60 pontos: Português 10, Raciocínio Lógico-matemático 5, Informática 5, Legislação Educacional e Tópicos Especiais 10 (peso 2) e Conhecimentos do Cargo 10 (peso 2); mínimo de 60% do total (36/60), sem mínimo por matéria; depois, avaliação psicológica eliminatória. Simulado completo no app.",
    "orgao": "Prefeitura Municipal de Gramado (RS) — Secretaria Municipal de Educação",
    "palavras_chave": "gramado rio grande do sul prefeitura monitor educacao consulplan sme",
@@ -2458,8 +2459,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 90,00",
    "uf": "RS",
-   "vagas": "50 imediatas + cadastro de reserva (190 vagas no total do concurso)",
-   "nivel_prova": "medio"
+   "vagas": "50 imediatas + cadastro de reserva (190 vagas no total do concurso)"
   },
   {
    "area": "Educação Física",
@@ -2507,6 +2507,7 @@
    "inscricoes_fim": "2027-01-28",
    "inscricoes_inicio": "2026-12-28",
    "link_edital": "https://www.institutoconsulplan.org.br",
+   "nivel_prova": "superior",
    "observacao": "Concurso municipal efetivo de Educação (Edital nº 01/2026, assinado em 21/12/2026); inscrições de 28/12/2026 a 28/01/2027. Objetiva de 40 questões (4 alternativas; banco do app tem 5) em 4h com a discursiva, 60 pontos: Português 10, Raciocínio Lógico-matemático 5, Legislação Educacional 5, Conhecimentos Didático-Pedagógicos 10 (peso 2) e Conhecimentos do Cargo 10 (peso 2); mínimo de 60% (36/60). Depois: discursiva (mínimo 50%), títulos e avaliação psicológica. Simulado completo no app.",
    "orgao": "Prefeitura Municipal de Gramado (RS) — Secretaria Municipal de Educação",
    "palavras_chave": "gramado rio grande do sul prefeitura professor educacao fisica consulplan sme",
@@ -2515,8 +2516,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 190,00",
    "uf": "RS",
-   "vagas": "2 imediatas + cadastro de reserva (190 vagas no total do concurso)",
-   "nivel_prova": "superior"
+   "vagas": "2 imediatas + cadastro de reserva (190 vagas no total do concurso)"
   },
   {
    "area": "Administrativa",
@@ -2564,6 +2564,7 @@
    "inscricoes_fim": "2027-01-10",
    "inscricoes_inicio": "2026-12-17",
    "link_edital": "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2587/0880da96a8c1514cb9673e5b8ba3fb57.pdf",
+   "nivel_prova": "medio",
    "observacao": "Concurso municipal efetivo (Concurso Público nº 01/2026); inscrições até 10/01/2027 às 18h. Objetiva de 40 questões (4 alternativas; banco do app tem 5) em até 3h, 100 pontos: Português 8, Matemática 7, Atualidades 7 e Legislação 8 (2 pontos cada) e Conhecimentos Específicos 10 (4 pontos cada); mínimo de 50 pontos e ao menos 1 acerto em cada conteúdo; só prova objetiva. Simulado completo no app.",
    "orgao": "Prefeitura Municipal de Jaquirana (RS)",
    "palavras_chave": "jaquirana rio grande do sul prefeitura agente administrativo legalle",
@@ -2572,8 +2573,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 90,00",
    "uf": "RS",
-   "vagas": "2 imediatas + cadastro de reserva (66 vagas no total do concurso)",
-   "nivel_prova": "medio"
+   "vagas": "2 imediatas + cadastro de reserva (66 vagas no total do concurso)"
   },
   {
    "area": "Educação Física",
@@ -2616,6 +2616,7 @@
    "inscricoes_fim": "2027-01-10",
    "inscricoes_inicio": "2026-12-17",
    "link_edital": "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2587/0880da96a8c1514cb9673e5b8ba3fb57.pdf",
+   "nivel_prova": "superior",
    "observacao": "Concurso municipal efetivo (Concurso Público nº 01/2026); inscrições até 10/01/2027 às 18h. Objetiva de 40 questões (4 alternativas; banco do app tem 5) em até 3h, 90 pontos: Português 10 (1,75 cada), Legislação 10 (1,50), Fundamentos da Educação 10 (1,75) e Conhecimentos Específicos 10 (4,00); mínimo de 45 pontos e ao menos 1 acerto em cada conteúdo; depois, prova de títulos (até 10 pontos). Simulado completo no app.",
    "orgao": "Prefeitura Municipal de Jaquirana (RS)",
    "palavras_chave": "jaquirana rio grande do sul prefeitura professor educacao fisica legalle",
@@ -2624,8 +2625,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 120,00",
    "uf": "RS",
-   "vagas": "1 imediata + cadastro de reserva (66 vagas no total do concurso)",
-   "nivel_prova": "superior"
+   "vagas": "1 imediata + cadastro de reserva (66 vagas no total do concurso)"
   },
   {
    "area": "Administrativa",
@@ -2673,6 +2673,7 @@
    "inscricoes_fim": "2027-01-21",
    "inscricoes_inicio": "2026-12-23",
    "link_edital": "https://portal.editais.legalleconcursos.com.br/edital/ver/2590",
+   "nivel_prova": "medio",
    "observacao": "Concurso municipal efetivo (Concurso Público nº 01/2026); inscrições até 21/01/2027 às 18h. Objetiva de 40 questões (4 alternativas; banco do app tem 5) em até 3h, 100 pontos: Português 8, Matemática 7, Atualidades 7 e Legislação 8 (2 pontos cada) e Conhecimentos Específicos 10 (4 pontos cada); mínimo de 50% do total, sem mínimo por matéria; só prova teórica para o cargo. Simulado completo no app.",
    "orgao": "Prefeitura Municipal de Capão Bonito do Sul (RS)",
    "palavras_chave": "capao bonito do sul rio grande do sul prefeitura agente administrativo legalle",
@@ -2681,8 +2682,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 138,99",
    "uf": "RS",
-   "vagas": "1 imediata + cadastro de reserva (27 vagas no total do concurso)",
-   "nivel_prova": "medio"
+   "vagas": "1 imediata + cadastro de reserva (27 vagas no total do concurso)"
   },
   {
    "area": "Educação",
@@ -2726,6 +2726,7 @@
    "inscricoes_fim": "2027-01-25",
    "inscricoes_inicio": "2026-12-23",
    "link_edital": "https://avancasp.selecao.net.br/informacoes/305/",
+   "nivel_prova": "medio",
    "observacao": "Concurso municipal para emprego público CLT (Edital nº 02/2026, de 23/12/2026); inscrições até 25/01/2027. Objetiva de 40 questões (5 alternativas) em 3h, 100 pontos (2,5 por questão): Português 10, Matemática e Raciocínio Lógico 5, Noções de Informática 5 e Conhecimentos Específicos 20; mínimo de 50 pontos, sem mínimo por matéria; só prova objetiva para o cargo. Simulado completo no app.",
    "orgao": "Prefeitura Municipal de São Miguel Arcanjo (SP)",
    "palavras_chave": "sao miguel arcanjo sao paulo prefeitura agente apoio escolar avancasp",
@@ -2734,8 +2735,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 58,00",
    "uf": "SP",
-   "vagas": "5 imediatas + cadastro de reserva (14 vagas no total do concurso)",
-   "nivel_prova": "medio"
+   "vagas": "5 imediatas + cadastro de reserva (14 vagas no total do concurso)"
   },
   {
    "area": "Administrativa",
@@ -2783,6 +2783,7 @@
    "inscricoes_fim": "2026-12-28",
    "inscricoes_inicio": "2026-11-27",
    "link_edital": "https://2026cpvargem.fepese.org.br",
+   "nivel_prova": "medio",
    "observacao": "Concurso municipal efetivo (Edital nº 001/2026); inscrições só até 28/12/2026 às 16h. Objetiva de 40 questões (5 alternativas) em 3h30, 10 pontos (0,25 por questão): Português 5, Conhecimentos Gerais 5, Noções de Matemática e Informática 5, Legislação Municipal 5 e Conhecimentos Específicos 20; mínimo de 5,00, sem mínimo por matéria; só prova objetiva para o cargo. Específicos administrativos agora com banco próprio; falta só Legislação Municipal: simulado parcial (35 de 40).",
    "orgao": "Prefeitura Municipal de Vargem (SC)",
    "palavras_chave": "vargem santa catarina prefeitura tecnico administrativo fepese",
@@ -2791,8 +2792,7 @@
    "situacao": "inscricoes_encerradas",
    "taxa": "R$ 120,00",
    "uf": "SC",
-   "vagas": "1 imediata + cadastro de reserva (70 vagas no total do concurso)",
-   "nivel_prova": "medio"
+   "vagas": "1 imediata + cadastro de reserva (70 vagas no total do concurso)"
   },
   {
    "area": "Administrativa",
@@ -2836,6 +2836,7 @@
    "inscricoes_fim": "2027-01-20",
    "inscricoes_inicio": "2026-12-22",
    "link_edital": "https://anexos-r2.selecao.net.br/uploads/41/concursos/303/anexos/c7dc7c74-265a-4355-8d8a-d236325714da.pdf",
+   "nivel_prova": "medio",
    "observacao": "Concurso municipal efetivo (Edital nº 001/2026); inscrições até 20/01/2027 às 17h (horário de Cuiabá). Objetiva de 40 questões (4 alternativas no edital; banco do app tem 5) em até 4h, 100 pontos, mínimo de 50: Português 10 (peso 2), Matemática/Raciocínio Lógico 10 (peso 2), Noções de Administração Pública 10 (peso 2) e Conhecimentos Específicos 10 (peso 4). Simulado completo no app, com banco em nível médio geral.",
    "orgao": "Prefeitura Municipal de Ponte Branca (MT)",
    "palavras_chave": "ponte branca mato grosso prefeitura agente administrativo w2",
@@ -2844,8 +2845,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 80,00",
    "uf": "MT",
-   "vagas": "9 + cadastro de reserva (41 vagas no total do concurso)",
-   "nivel_prova": "medio"
+   "vagas": "9 + cadastro de reserva (41 vagas no total do concurso)"
   },
   {
    "area": "Educação Física",
@@ -2888,6 +2888,7 @@
    "inscricoes_fim": "2027-01-20",
    "inscricoes_inicio": "2026-12-22",
    "link_edital": "https://anexos-r2.selecao.net.br/uploads/41/concursos/303/anexos/c7dc7c74-265a-4355-8d8a-d236325714da.pdf",
+   "nivel_prova": "superior",
    "observacao": "Concurso municipal efetivo (Edital nº 001/2026); inscrições até 20/01/2027 às 17h (horário de Cuiabá). Objetiva de nível superior com 40 questões (4 alternativas no edital; banco do app tem 5) em até 4h, 100 pontos, mínimo de 50: Português 10 (peso 2), Informática 10 (peso 2), Noções de Administração Pública 10 (peso 2) e Conhecimentos Específicos de Educação Física 10 (peso 4); depois, prova de títulos classificatória (até 9 pontos). Simulado completo no app.",
    "orgao": "Prefeitura Municipal de Ponte Branca (MT)",
    "palavras_chave": "ponte branca mato grosso prefeitura professor educacao fisica w2",
@@ -2896,8 +2897,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 120,00",
    "uf": "MT",
-   "vagas": "1 + cadastro de reserva (41 vagas no total do concurso)",
-   "nivel_prova": "superior"
+   "vagas": "1 + cadastro de reserva (41 vagas no total do concurso)"
   },
   {
    "area": "Administrativa",
@@ -2951,6 +2951,7 @@
    "inscricoes_fim": "2027-01-21",
    "inscricoes_inicio": "2026-12-14",
    "link_edital": "https://novamamore.ro.gov.br/prefeitura-e-camara-municipal-de-nova-mamore-anunciam-concurso-publico-unificado-2026-com-87-vagas-imediatas/",
+   "nivel_prova": "medio",
    "observacao": "Concurso efetivo unificado Prefeitura/Câmara (Edital nº 01/2026); inscrições prorrogadas até 21/01/2027. Objetiva de nível médio com 40 questões (4 alternativas no edital; banco do app tem 5) em 3h, 100 pontos, mínimo de 50: Português 10 (peso 3), Conhecimentos Específicos de Administração Pública 10 (peso 3), Raciocínio Lógico 5, Informática 5, Conhecimentos Gerais 5 e Legislação 5 (peso 2). Legislação e Conhecimentos Gerais usam o banco geral do app, sem questões específicas de Nova Mamoré. Simulado completo no app.",
    "orgao": "Câmara Municipal de Nova Mamoré (RO) — Concurso Unificado Prefeitura/Câmara",
    "palavras_chave": "nova mamore rondonia camara prefeitura agente administrativo ibgp unificado",
@@ -2959,8 +2960,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 100,00",
    "uf": "RO",
-   "vagas": "3 (87 vagas no total do concurso unificado)",
-   "nivel_prova": "medio"
+   "vagas": "3 (87 vagas no total do concurso unificado)"
   },
   {
    "area": "Segurança pública",
@@ -3015,6 +3015,7 @@
    "inscricoes_fim": "2027-02-15",
    "inscricoes_inicio": "2026-12-02",
    "link_edital": "https://igeduc.selecao.net.br/informacoes/187/",
+   "nivel_prova": "medio",
    "observacao": "Concurso municipal efetivo (Edital nº 001/2026, atualizado em 09/12/2026); inscrições até 15/02/2027 às 12h. Objetiva de 50 questões (5 alternativas) em 4h, 100 pontos; eliminado quem fizer menos de 50 pontos ou zerar qualquer disciplina: Português 5 (1,5 ponto cada), Raciocínio Lógico 5 (1), Informática 5 (1,1), Legislação Extravagante 20 (2,5), Código Penal 10 (2,2) e Direito Constitucional 5 (2). Depois: teste físico, avaliação psicológica, exames de saúde, investigação social e curso de formação. Legislação Extravagante usa o banco geral de Legislação do app. Simulado completo no app.",
    "orgao": "Prefeitura Municipal de Glória do Goitá (PE)",
    "palavras_chave": "gloria do goita pernambuco prefeitura guarda municipal gcm igeduc",
@@ -3023,8 +3024,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 160,00",
    "uf": "PE",
-   "vagas": "16 imediatas",
-   "nivel_prova": "medio"
+   "vagas": "16 imediatas"
   },
   {
    "area": "Segurança pública",
@@ -3096,6 +3096,7 @@
    "inscricoes_fim": "2027-01-14",
    "inscricoes_inicio": "2026-11-11",
    "link_edital": "https://agencia.ac.gov.br/governo-prorroga-as-inscricoes-para-concurso-da-policia-civil-ate-janeiro/",
+   "nivel_prova": "superior",
    "observacao": "Concurso estadual efetivo (Edital nº 001/2026 SEAD/PCAC; inscrições prorrogadas até 14/01/2027 e provas adiadas para 28/02/2027). Objetiva de 100 questões (5 alternativas), 160 pontos, em 5h junto com a redação: Português 6, Raciocínio Lógico 6, Informática 8, Realidade do Acre 4, Direito Constitucional 3, Direito Administrativo 3, Direito Penal e Processual Penal 6 e Legislação Institucional 4 (peso 1), mais Conhecimentos Específicos 60 (peso 2); mínimo de 50% do total, sem zerar disciplina. Depois: redação, títulos, aptidão física, psicotécnico, exames, investigação social e curso de formação. SIMULADO PARCIAL no app: monta 40 das 100 questões (faltam os 60 Conhecimentos Específicos do cargo); Realidade do Acre e Legislação Institucional usam bancos gerais do app.",
    "orgao": "Polícia Civil do Estado do Acre (PC-AC)",
    "palavras_chave": "pc ac acre policia civil oficial investigador idecan",
@@ -3104,12 +3105,11 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 105,00",
    "uf": "AC",
-   "vagas": "74 (67 ampla concorrência + 7 PcD; 139 vagas no total do concurso)",
-   "nivel_prova": "superior"
+   "vagas": "74 (67 ampla concorrência + 7 PcD; 139 vagas no total do concurso)"
   },
   {
    "area": "Segurança pública",
-   "atualizado_em": "2026-12-27",
+   "atualizado_em": "2026-12-30",
    "banca": "Fundação Cesgranrio",
    "cargo": "Aluno-Oficial — Curso de Formação de Oficiais (CFO/QOEM)",
    "data_prova": "2027-02-20",
@@ -3158,7 +3158,8 @@
    "inscricoes_fim": "2027-01-12",
    "inscricoes_inicio": "2026-12-16",
    "link_edital": "https://concursos.sepm.rj.gov.br/",
-   "observacao": "Seleção para CURSO de formação de oficiais (Edital de Abertura nº 001/2026 SEPM/RJ) — quem passa entra como Cadete, não é cargo efetivo imediato; inscrições até 12/01/2027. Objetiva só de Direito: 80 questões (5 alternativas) em 4h, 1 ponto cada; mínimo de 48 pontos (60%) sem zerar disciplina: Direito Administrativo 15, Constitucional 15, Penal 15, Processual Penal 15, Penal Militar 10 e Direitos Humanos 10. No dia seguinte, prova discursiva com 4 questões; depois, exames de saúde, físico, psicológico, social/toxicológico e documental. SIMULADO PARCIAL no app: monta 70 das 80 questões (faltam as 10 de Direito Penal Militar); banco jurídico em nível geral, abaixo do nível de bacharel em Direito da prova real.",
+   "nivel_prova": "superior",
+   "observacao": "Seleção para CURSO de formação de oficiais (Edital de Abertura nº 001/2026 SEPM/RJ) — quem passa entra como Cadete, não é cargo efetivo imediato; inscrições até 12/01/2027. Objetiva só de Direito: 80 questões (5 alternativas) em 4h, 1 ponto cada; mínimo de 48 pontos (60%) sem zerar disciplina: Direito Administrativo 15, Constitucional 15, Penal 15, Processual Penal 15, Penal Militar 10 e Direitos Humanos 10. No dia seguinte, prova discursiva com 4 questões; depois, exames de saúde, físico, psicológico, social/toxicológico e documental. SIMULADO PARCIAL no app: monta 70 das 80 questões (faltam as 10 de Direito Penal Militar); banco jurídico em nível geral, abaixo do nível de bacharel em Direito da prova real. Retificação de 29/12/2026 (Diário Oficial RJ): idade máxima subiu de 32 para 35 anos completos na data do edital (15/12/2026); prazo inalterado, até 12/01/2027.",
    "orgao": "Polícia Militar do Estado do Rio de Janeiro (PMERJ)",
    "palavras_chave": "pmerj rio de janeiro policia militar oficial cfo aluno oficial cesgranrio",
    "salario": "R$ 4.604,13 como Cadete do 1º ano (sobe na carreira)",
@@ -3166,8 +3167,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 173,89",
    "uf": "RJ",
-   "vagas": "100 + cadastro de reserva",
-   "nivel_prova": "superior"
+   "vagas": "100 + cadastro de reserva"
   },
   {
    "area": "Militar",
@@ -3195,6 +3195,7 @@
    "inscricoes_fim": "2027-02-03",
    "inscricoes_inicio": "2026-12-10",
    "link_edital": "https://www.agencia.marinha.mil.br/vem-pra-marinha/marinha-abre-selecao-com-mais-de-600-vagas-para-pracas-temporarios-em-todo-o-pais",
+   "nivel_prova": "fundamental",
    "observacao": "Processo seletivo TEMPORÁRIO (PS-SMV-PR/2027) — serviço de até 8 anos, sem estabilidade, NÃO é concurso para cargo efetivo; cada Distrito Naval tem seu Aviso de Convocação e a inscrição é no distrito escolhido, até 03/02/2027. Prova objetiva só de Língua Portuguesa: 40 questões (5 alternativas) em 3h, 2,5 pontos cada (100 no total); eliminado quem fizer menos de 40 pontos ou ficar fora das maiores notas até 3 vezes o número de vagas. Depois: títulos, verificação documental, inspeção de saúde e teste de aptidão física. Simulado completo no app.",
    "orgao": "Marinha do Brasil — Serviço Militar Voluntário (9 Distritos Navais)",
    "palavras_chave": "marinha smv pracas temporario cabo marinheiro especializado rm2 militar voluntario",
@@ -3203,8 +3204,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 75,00",
    "uf": "BR",
-   "vagas": "678 (569 Cabo + 109 Marinheiro-Especializado)",
-   "nivel_prova": "fundamental"
+   "vagas": "678 (569 Cabo + 109 Marinheiro-Especializado)"
   },
   {
    "area": "Administrativa",
@@ -3248,6 +3248,7 @@
    "inscricoes_fim": "2027-01-14",
    "inscricoes_inicio": "2026-12-09",
    "link_edital": "https://anexos-r2.selecao.net.br/uploads/422/concursos/194/anexos/6551624d-b637-43e3-938c-f004696b407d.pdf",
+   "nivel_prova": "medio",
    "observacao": "Concurso municipal efetivo (Edital nº 1/2026); inscrições até 14/01/2027 às 23h59. Objetiva de 40 questões (4 alternativas no edital; banco do app tem 5) em 4h, peso 1 cada, mínimo de 50% e nota diferente de zero em todas as disciplinas: Português 10, Raciocínio Lógico e Matemático 10, Conhecimentos Gerais 10 e Conhecimentos Específicos 10. Simulado parcial no conteúdo: Conhecimentos Gerais é fortemente local (Santa Teresa/ES) e os específicos incluem tributação municipal, E-Docs do ES e leis municipais, fora do banco do app.",
    "orgao": "Prefeitura Municipal de Santa Teresa (ES)",
    "palavras_chave": "santa teresa espirito santo prefeitura assistente administrativo access",
@@ -3256,8 +3257,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 46,00",
    "uf": "ES",
-   "vagas": "45 (356 vagas no total do concurso) + cadastro de reserva",
-   "nivel_prova": "medio"
+   "vagas": "45 (356 vagas no total do concurso) + cadastro de reserva"
   },
   {
    "area": "Educação",
@@ -3301,6 +3301,7 @@
    "inscricoes_fim": "2027-01-14",
    "inscricoes_inicio": "2026-12-09",
    "link_edital": "https://anexos-r2.selecao.net.br/uploads/422/concursos/194/anexos/6551624d-b637-43e3-938c-f004696b407d.pdf",
+   "nivel_prova": "medio",
    "observacao": "Concurso municipal efetivo (Edital nº 1/2026); inscrições até 14/01/2027 às 23h59. Objetiva de 40 questões (4 alternativas no edital; banco do app tem 5) em 4h, peso 1 cada, mínimo de 50% e nota diferente de zero em todas as disciplinas: Português 10, Raciocínio Lógico e Matemático 10, Conhecimentos Gerais 10 e Conhecimentos Específicos 10. Simulado parcial no conteúdo: Conhecimentos Gerais local (Santa Teresa/ES), E-Docs e leis municipais estão fora do banco do app.",
    "orgao": "Prefeitura Municipal de Santa Teresa (ES)",
    "palavras_chave": "santa teresa espirito santo prefeitura agente apoio educacional access escola",
@@ -3309,8 +3310,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 46,00",
    "uf": "ES",
-   "vagas": "50 (356 vagas no total do concurso) + cadastro de reserva",
-   "nivel_prova": "medio"
+   "vagas": "50 (356 vagas no total do concurso) + cadastro de reserva"
   },
   {
    "area": "Administrativa",
@@ -3354,6 +3354,7 @@
    "inscricoes_fim": "2027-01-10",
    "inscricoes_inicio": "2026-12-08",
    "link_edital": "https://anexos-r2.selecao.net.br/uploads/871/concursos/9/anexos/fb40543c-ece3-434d-9cea-339303d7f0fa.pdf",
+   "nivel_prova": "medio",
    "observacao": "Concurso municipal efetivo (Edital nº 01/2026, com Retificação nº 02/2026); inscrições até 10/01/2027 às 23h59. Objetiva de 40 questões (4 alternativas no edital; banco do app tem 5) em 3h, 100 pontos, mínimo de 50% e nota diferente de zero em qualquer disciplina: Português 15 (peso 2), Informática 5, Conhecimentos Gerais 5 e Conhecimentos Específicos 15 (peso 4). Atenção: o edital diverge na data da prova — cronograma e Prefeitura dizem 21/02/2027, um item interno diz 14/02/2027; acompanhe retificação. Simulado parcial no conteúdo: Conhecimentos Gerais inclui Paraíba/Santa Luzia e Lei Orgânica do Município, fora do banco.",
    "orgao": "Prefeitura Municipal de Santa Luzia (PB)",
    "palavras_chave": "santa luzia paraiba prefeitura agente administrativo educa",
@@ -3362,8 +3363,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 90,00",
    "uf": "PB",
-   "vagas": "16 (168 vagas no total do concurso)",
-   "nivel_prova": "medio"
+   "vagas": "16 (168 vagas no total do concurso)"
   },
   {
    "area": "Educação",
@@ -3407,6 +3407,7 @@
    "inscricoes_fim": "2027-01-10",
    "inscricoes_inicio": "2026-12-08",
    "link_edital": "https://anexos-r2.selecao.net.br/uploads/871/concursos/9/anexos/fb40543c-ece3-434d-9cea-339303d7f0fa.pdf",
+   "nivel_prova": "medio",
    "observacao": "Concurso municipal efetivo (Edital nº 01/2026, com Retificação nº 02/2026); inscrições até 10/01/2027 às 23h59. Objetiva de 40 questões (4 alternativas no edital; banco do app tem 5) em 3h, 100 pontos, mínimo de 50% e nota diferente de zero em qualquer disciplina: Português 15 (peso 2), Informática 5, Conhecimentos Gerais 5 e Conhecimentos Específicos 15 (peso 4). Atenção: o edital diverge na data da prova — cronograma e Prefeitura dizem 21/02/2027, um item interno diz 14/02/2027. Simulado parcial no conteúdo: bloco de assistência social (LOAS/SUAS/SINASE) e parte local de Conhecimentos Gerais estão fora do banco.",
    "orgao": "Prefeitura Municipal de Santa Luzia (PB)",
    "palavras_chave": "santa luzia paraiba prefeitura assistente de sala educa escola",
@@ -3415,8 +3416,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 90,00",
    "uf": "PB",
-   "vagas": "12 (168 vagas no total do concurso)",
-   "nivel_prova": "medio"
+   "vagas": "12 (168 vagas no total do concurso)"
   },
   {
    "area": "Administrativa",
@@ -3460,6 +3460,7 @@
    "inscricoes_fim": "2026-12-30",
    "inscricoes_inicio": "2026-12-02",
    "link_edital": "https://www.fundatec.org.br/portal/concursos/index_concursos.php?concurso=1147",
+   "nivel_prova": "medio",
    "observacao": "Concurso municipal efetivo, regime estatutário (Concurso Público nº 01/2026); inscrições até 30/12/2026 às 17h. Objetiva de 40 questões (4 alternativas no edital; banco do app tem 5) em 3h, 100 pontos (2,5 por questão), mínimo de 50 pontos e 1 acerto por componente: Português 15, Matemática/Raciocínio Lógico 10, Conhecimentos Gerais 5 e Legislação 10 — sem Conhecimentos Específicos no nível médio. Simulado parcial no conteúdo: Legislação é em grande parte municipal/estadual (Lei Orgânica, regime jurídico do município, Constituição do RS), fora do banco do app.",
    "orgao": "Prefeitura Municipal de Três Arroios (RS)",
    "palavras_chave": "tres arroios rio grande do sul prefeitura oficial administrativo fundatec",
@@ -3468,8 +3469,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 100,00",
    "uf": "RS",
-   "vagas": "2 (88 vagas + cadastro de reserva no total do concurso)",
-   "nivel_prova": "medio"
+   "vagas": "2 (88 vagas + cadastro de reserva no total do concurso)"
   },
   {
    "area": "Administrativa",
@@ -3508,6 +3508,7 @@
    "inscricoes_fim": "2026-12-30",
    "inscricoes_inicio": "2026-12-17",
    "link_edital": "https://app.inepam.org.br/concurso/downloadAnexo.do?idAnexo=3184",
+   "nivel_prova": "medio",
    "observacao": "PROCESSO SELETIVO TEMPORÁRIO (contratação por prazo determinado, regime celetista — não é cargo efetivo; Processo Seletivo nº 002/2026); inscrições até 30/12/2026 às 16h. Objetiva de 25 questões (5 alternativas) em 2h, 4 pontos por questão, mínimo de 50 pontos: Português 10, Matemática 5 e Conhecimentos Específicos 10. Simulado parcial no conteúdo: os específicos misturam redação oficial detalhada, arquivo e um bloco extenso de Informática, só em parte cobertos pelo banco.",
    "orgao": "Prefeitura Municipal de Engenheiro Coelho (SP)",
    "palavras_chave": "engenheiro coelho sao paulo prefeitura auxiliar secretariado inepam processo seletivo temporario",
@@ -3516,8 +3517,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 48,00",
    "uf": "SP",
-   "vagas": "3 (78 vagas + cadastro de reserva no total da seleção)",
-   "nivel_prova": "medio"
+   "vagas": "3 (78 vagas + cadastro de reserva no total da seleção)"
   },
   {
    "area": "Educação Física",
@@ -3538,7 +3538,7 @@
       "questoes": 10
      },
      {
-      "nome": "Matemática e Raciocínio Lógico",
+      "nome": "Matemática/Raciocínio Lógico",
       "peso": 1,
       "pool": "Matemática",
       "questoes": 10
@@ -3562,6 +3562,7 @@
    "inscricoes_fim": "2027-01-04",
    "inscricoes_inicio": "2026-12-02",
    "link_edital": "https://dosp.com.br/exibe_do?i=OTE0OTU2",
+   "nivel_prova": "superior",
    "observacao": "Concurso municipal efetivo, emprego público sob regime CLT (Concurso Público nº 03/2026); inscrições até 04/01/2027. Objetiva de 50 questões (5 alternativas) em 3h, 2 pontos por questão, mínimo de 50 pontos: Português 10, Matemática e Raciocínio Lógico 10, Noções de Informática 5 e Conhecimentos Específicos 25; depois, prova de títulos classificatória (até 5 pontos). Data da prova retificada para 31/01/2027. Simulado parcial no conteúdo: os específicos misturam Educação Física com didática/legislação educacional detalhada, além do banco.",
    "orgao": "Prefeitura Municipal de Taiúva (SP)",
    "palavras_chave": "taiuva sao paulo prefeitura professor educacao fisica avanca",
@@ -3570,8 +3571,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 90,00",
    "uf": "SP",
-   "vagas": "1 + cadastro de reserva (13 vagas + CR no total do concurso)",
-   "nivel_prova": "superior"
+   "vagas": "1 + cadastro de reserva (13 vagas + CR no total do concurso)"
   },
   {
    "area": "Administrativa",
@@ -3592,7 +3592,7 @@
       "questoes": 15
      },
      {
-      "nome": "Matemática e Raciocínio Lógico",
+      "nome": "Matemática/Raciocínio Lógico",
       "peso": 1,
       "pool": "Matemática",
       "questoes": 15
@@ -3622,6 +3622,7 @@
    "inscricoes_fim": "2027-01-08",
    "inscricoes_inicio": "2026-12-03",
    "link_edital": "https://www.duartina.sp.gov.br/concurso/download/82/",
+   "nivel_prova": "medio",
    "observacao": "Concurso municipal efetivo (Edital nº 02/2026); inscrições até 08/01/2027 às 23h59. Objetiva de 70 questões (4 alternativas no edital; banco do app tem 5) em 4h, 100 pontos, mínimo de 50: Português 15 (peso 1), Matemática e Raciocínio Lógico 15 (peso 1), Conhecimentos Gerais e Atualidades 10 (peso 1), Informática 20 (peso 2 — atenção, é a matéria que mais pesa) e Conhecimentos Específicos 10 (peso 2, conteúdo só Lei nº 14.133/2021, licitações e contratos). Simulado parcial no conteúdo específico, focado nessa lei.",
    "orgao": "Prefeitura Municipal de Duartina (SP)",
    "palavras_chave": "duartina sao paulo prefeitura apoio administrativo esdn",
@@ -3630,8 +3631,7 @@
    "situacao": "inscricoes_abertas",
    "taxa": "R$ 95,00",
    "uf": "SP",
-   "vagas": "Cadastro de reserva (55 vagas imediatas em 32 cargos nos 3 editais)",
-   "nivel_prova": "medio"
+   "vagas": "Cadastro de reserva (55 vagas imediatas em 32 cargos nos 3 editais)"
   },
   {
    "area": "Bancária",
@@ -3694,6 +3694,7 @@
    "inscricoes_fim": "2027-02-04",
    "inscricoes_inicio": "2027-01-04",
    "link_edital": "https://conhecimento.fgv.br/concursos/bcb26",
+   "nivel_prova": "medio",
    "observacao": "Edital nº 2/2026 publicado no DOU em 28/12/2026. Inscrições de 04/01 a 04/02/2027 no site da FGV. Prova objetiva e redação (20 a 30 linhas) em 11/04/2027, das 8h às 13h30, nas capitais; o simulado cobre a parte objetiva (80 questões, específicos com peso 1,2). Mínimos: 15 acertos em gerais e 25 em específicos.",
    "orgao": "Banco Central do Brasil (Bacen)",
    "palavras_chave": "bacen banco central tecnico bcb",
@@ -3702,8 +3703,7 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 70,00",
    "uf": "BR",
-   "vagas": "50 + cadastro de reserva",
-   "nivel_prova": "medio"
+   "vagas": "50 + cadastro de reserva"
   },
   {
    "area": "Bancária",
@@ -3771,6 +3771,7 @@
    "inscricoes_fim": "2027-02-04",
    "inscricoes_inicio": "2027-01-04",
    "link_edital": "https://conhecimento.fgv.br/concursos/bcb26",
+   "nivel_prova": "superior",
    "observacao": "Edital nº 1/2026 publicado no DOU em 28/12/2026. Inscrições de 04/01 a 04/02/2027 no site da FGV, com escolha de perfil e praça. Prova objetiva (90 questões) em 11/04/2027 das 8h às 13h e discursiva das 16h às 20h, nas capitais; o simulado cobre a parte objetiva. Mínimos: 15 acertos em gerais e 30 em específicos.",
    "orgao": "Banco Central do Brasil (Bacen)",
    "palavras_chave": "bacen banco central auditor bcb supervisao",
@@ -3779,8 +3780,7 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 100,00",
    "uf": "BR",
-   "vagas": "37 (Brasília 19, São Paulo 18) + cadastro de reserva",
-   "nivel_prova": "superior"
+   "vagas": "37 (Brasília 19, São Paulo 18) + cadastro de reserva"
   },
   {
    "area": "Bancária",
@@ -3843,6 +3843,7 @@
    "inscricoes_fim": "2027-02-04",
    "inscricoes_inicio": "2027-01-04",
    "link_edital": "https://conhecimento.fgv.br/concursos/bcb26",
+   "nivel_prova": "superior",
    "observacao": "Edital nº 1/2026 publicado no DOU em 28/12/2026. Inscrições de 04/01 a 04/02/2027 no site da FGV, com escolha de perfil e praça. Prova objetiva (90 questões) em 11/04/2027 das 8h às 13h e discursiva das 16h às 20h, nas capitais; o simulado cobre a parte objetiva. Mínimos: 15 acertos em gerais e 30 em específicos. Simulado completo conforme o edital.",
    "orgao": "Banco Central do Brasil (Bacen)",
    "palavras_chave": "bacen banco central auditor bcb politica economica",
@@ -3851,8 +3852,7 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 100,00",
    "uf": "BR",
-   "vagas": "10 (Brasília) + cadastro de reserva",
-   "nivel_prova": "superior"
+   "vagas": "10 (Brasília) + cadastro de reserva"
   },
   {
    "area": "Bancária",
@@ -3910,6 +3910,7 @@
    "inscricoes_fim": "2027-02-04",
    "inscricoes_inicio": "2027-01-04",
    "link_edital": "https://conhecimento.fgv.br/concursos/bcb26",
+   "nivel_prova": "superior",
    "observacao": "Edital nº 1/2026 publicado no DOU em 28/12/2026. Inscrições de 04/01 a 04/02/2027 no site da FGV, com escolha de perfil e praça. Prova objetiva (90 questões) em 11/04/2027 das 8h às 13h e discursiva das 16h às 20h, nas capitais; o simulado cobre a parte objetiva. Mínimos: 15 acertos em gerais e 30 em específicos. Simulado completo conforme o edital.",
    "orgao": "Banco Central do Brasil (Bacen)",
    "palavras_chave": "bacen banco central auditor bcb inteligencia dados",
@@ -3918,8 +3919,7 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 100,00",
    "uf": "BR",
-   "vagas": "38 (Brasília 26, Rio de Janeiro 5, São Paulo 7) + cadastro de reserva",
-   "nivel_prova": "superior"
+   "vagas": "38 (Brasília 26, Rio de Janeiro 5, São Paulo 7) + cadastro de reserva"
   },
   {
    "area": "Bancária",
@@ -3972,6 +3972,7 @@
    "inscricoes_fim": "2027-02-04",
    "inscricoes_inicio": "2027-01-04",
    "link_edital": "https://conhecimento.fgv.br/concursos/bcb26",
+   "nivel_prova": "superior",
    "observacao": "Edital nº 1/2026 publicado no DOU em 28/12/2026. Inscrições de 04/01 a 04/02/2027 no site da FGV, com escolha de perfil e praça. Prova objetiva (90 questões) em 11/04/2027 das 8h às 13h e discursiva das 16h às 20h, nas capitais; o simulado cobre a parte objetiva. Mínimos: 15 acertos em gerais e 30 em específicos. Simulado completo conforme o edital.",
    "orgao": "Banco Central do Brasil (Bacen)",
    "palavras_chave": "bacen banco central auditor bcb seguranca cibernetica",
@@ -3980,814 +3981,1194 @@
    "situacao": "edital_publicado",
    "taxa": "R$ 100,00",
    "uf": "BR",
-   "vagas": "15 (Brasília) + cadastro de reserva",
-   "nivel_prova": "superior"
+   "vagas": "15 (Brasília) + cadastro de reserva"
   },
   {
-   "id": "seduc-am-professor-educacao-fisica-20h-2026",
-   "orgao": "Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM)",
-   "cargo": "Professor 20 horas — Educação Física (Edital nº 01/2026)",
-   "esfera": "estadual",
-   "uf": "AM",
    "area": "Educação",
-   "situacao": "inscricoes_abertas",
-   "banca": "Fundação Cesgranrio",
-   "vagas": "5.174 (Professor 20h, todas as opções/modalidades; Educação Física distribuída por município no Anexo I)",
-   "salario": "R$ 2.932,18 (20h)",
-   "escolaridade": "Superior — Licenciatura Plena em Educação Física + registro no CREF válido",
-   "taxa": "R$ 73,30",
-   "inscricoes_inicio": "2026-12-29",
-   "inscricoes_fim": "2027-01-25",
-   "data_prova": "2027-03-21",
-   "link_edital": "https://www.seduc.am.gov.br/images/ascom_dezembro/TEXTO%20EDITAL%2001%20CAP%20E%20INTERIOR%2028.12.26.pdf",
-   "sigla": "SEDUC-AM",
-   "palavras_chave": "seduc am amazonas secretaria educacao professor educacao fisica pef cesgranrio",
-   "observacao": "Edital nº 01/2026 (6.608 vagas no edital; 7.862 somando o edital da área indígena): prova objetiva (50 questões) + redação eliminatória (mín. 50/100) no mesmo período de 4h (21/03/2027, 8h–12h, horário de Manaus) + avaliação de títulos (até 10 pontos). O simulado cobre a parte objetiva. Geo-história do Amazonas sem pool próprio (mapeada para Conhecimentos Gerais) e Conhecimentos Pedagógicos mapeados para Gestão de Sala de Aula — aproximações. Também há opção Professor 40h (R$ 5.864,31; taxa R$ 146,60), mesma estrutura.",
-   "nivel_prova": "superior",
    "atualizado_em": "2026-12-29",
+   "banca": "Fundação Cesgranrio",
+   "cargo": "Professor 20 horas — Educação Física (Edital nº 01/2026)",
+   "data_prova": "2027-03-21",
+   "escolaridade": "Superior — Licenciatura Plena em Educação Física + registro no CREF válido",
+   "esfera": "estadual",
    "estrutura_prova": {
-    "formato": "multipla_escolha",
     "alternativas": 5,
-    "tempo_minutos": 240,
-    "total_questoes": 50,
     "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
     "materias": [
      {
       "nome": "Língua Portuguesa",
-      "questoes": 8,
       "peso": 1,
-      "pool": "Português"
+      "pool": "Português",
+      "questoes": 8
      },
      {
-      "nome": "Matemática e Raciocínio Lógico",
-      "questoes": 3,
+      "nome": "Matemática/Raciocínio Lógico",
       "peso": 1,
-      "pool": "Matemática"
+      "pool": "Matemática",
+      "questoes": 3
      },
      {
       "nome": "Geo-história do Amazonas",
-      "questoes": 3,
       "peso": 1,
-      "pool": "Conhecimentos Gerais"
+      "pool": "Conhecimentos Gerais",
+      "questoes": 3
      },
      {
       "nome": "Noções de Informática",
-      "questoes": 2,
       "peso": 1,
-      "pool": "Informática"
+      "pool": "Informática",
+      "questoes": 2
      },
      {
       "nome": "Legislação Educacional e do Servidor Público do Amazonas",
-      "questoes": 4,
       "peso": 1,
-      "pool": "Legislação Educacional"
+      "pool": "Legislação Educacional",
+      "questoes": 4
      },
      {
       "nome": "Conhecimentos Pedagógicos",
-      "questoes": 10,
       "peso": 2,
-      "pool": "Gestão de Sala de Aula"
+      "pool": "Gestão de Sala de Aula",
+      "questoes": 10
      },
      {
       "nome": "Conhecimentos Específicos da opção (Educação Física)",
-      "questoes": 20,
       "peso": 2,
-      "pool": "Educação Física"
+      "pool": "Educação Física",
+      "questoes": 20
      }
-    ]
-   }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 50
+   },
+   "id": "seduc-am-professor-educacao-fisica-20h-2026",
+   "inscricoes_fim": "2027-01-25",
+   "inscricoes_inicio": "2026-12-29",
+   "link_edital": "https://www.seduc.am.gov.br/images/ascom_dezembro/TEXTO%20EDITAL%2001%20CAP%20E%20INTERIOR%2028.12.26.pdf",
+   "nivel_prova": "superior",
+   "observacao": "Edital nº 01/2026 (6.608 vagas no edital; 7.862 somando o edital da área indígena): prova objetiva (50 questões) + redação eliminatória (mín. 50/100) no mesmo período de 4h (21/03/2027, 8h–12h, horário de Manaus) + avaliação de títulos (até 10 pontos). O simulado cobre a parte objetiva. Geo-história do Amazonas sem pool próprio (mapeada para Conhecimentos Gerais) e Conhecimentos Pedagógicos mapeados para Gestão de Sala de Aula — aproximações. Também há opção Professor 40h (R$ 5.864,31; taxa R$ 146,60), mesma estrutura.",
+   "orgao": "Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM)",
+   "palavras_chave": "seduc am amazonas secretaria educacao professor educacao fisica pef cesgranrio",
+   "salario": "R$ 2.932,18 (20h)",
+   "sigla": "SEDUC-AM",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 73,30",
+   "uf": "AM",
+   "vagas": "5.174 (Professor 20h, todas as opções/modalidades; Educação Física distribuída por município no Anexo I)"
   },
   {
-   "id": "seduc-am-assistente-tecnico-2026",
-   "orgao": "Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM)",
-   "cargo": "Assistente Técnico — 30 horas (Edital nº 01/2026)",
-   "esfera": "estadual",
-   "uf": "AM",
    "area": "Educação",
-   "situacao": "inscricoes_abertas",
-   "banca": "Fundação Cesgranrio",
-   "vagas": "482",
-   "salario": "R$ 2.512,38 (30h; vencimento R$ 2.020,22 + gratificação educacional R$ 492,16)",
-   "escolaridade": "Médio completo ou curso técnico equivalente + conhecimento básico em Informática",
-   "taxa": "R$ 50,50",
-   "inscricoes_inicio": "2026-12-29",
-   "inscricoes_fim": "2027-01-25",
-   "data_prova": "2027-03-21",
-   "link_edital": "https://www.seduc.am.gov.br/images/ascom_dezembro/TEXTO%20EDITAL%2001%20CAP%20E%20INTERIOR%2028.12.26.pdf",
-   "sigla": "SEDUC-AM",
-   "palavras_chave": "seduc am amazonas assistente tecnico administrativo medio cesgranrio",
-   "observacao": "Edital nº 01/2026: somente prova objetiva (40 questões), 21/03/2027 à tarde (13h–16h30, horário de Manaus). Específicos do Anexo III: noções de Administração Pública, Arquivologia, atendimento e Estatuto do Servidor do AM — pool administrativo reaproveitável. Geo-história do Amazonas sem pool próprio (mapeada para Conhecimentos Gerais).",
-   "nivel_prova": "medio",
    "atualizado_em": "2026-12-29",
+   "banca": "Fundação Cesgranrio",
+   "cargo": "Assistente Técnico — 30 horas (Edital nº 01/2026)",
+   "data_prova": "2027-03-21",
+   "escolaridade": "Médio completo ou curso técnico equivalente + conhecimento básico em Informática",
+   "esfera": "estadual",
    "estrutura_prova": {
-    "formato": "multipla_escolha",
     "alternativas": 5,
-    "tempo_minutos": 210,
-    "total_questoes": 40,
     "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
     "materias": [
      {
       "nome": "Língua Portuguesa",
-      "questoes": 8,
       "peso": 1,
-      "pool": "Português"
+      "pool": "Português",
+      "questoes": 8
      },
      {
       "nome": "Raciocínio Lógico-Matemático",
-      "questoes": 4,
       "peso": 1,
-      "pool": "Matemática"
+      "pool": "Matemática",
+      "questoes": 4
      },
      {
       "nome": "Geo-história do Amazonas",
-      "questoes": 3,
       "peso": 1,
-      "pool": "Conhecimentos Gerais"
+      "pool": "Conhecimentos Gerais",
+      "questoes": 3
      },
      {
       "nome": "Noções de Informática",
-      "questoes": 3,
       "peso": 1,
-      "pool": "Informática"
+      "pool": "Informática",
+      "questoes": 3
      },
      {
       "nome": "Legislação Educacional e do Servidor Público do Amazonas",
-      "questoes": 2,
       "peso": 1,
-      "pool": "Legislação Educacional"
+      "pool": "Legislação Educacional",
+      "questoes": 2
      },
      {
       "nome": "Conhecimentos Específicos",
-      "questoes": 20,
       "peso": 2,
-      "pool": "Conhecimentos Específicos (Administrativo)"
+      "pool": "Conhecimentos Específicos (Administrativo)",
+      "questoes": 20
      }
-    ]
-   }
+    ],
+    "tempo_minutos": 210,
+    "total_questoes": 40
+   },
+   "id": "seduc-am-assistente-tecnico-2026",
+   "inscricoes_fim": "2027-01-25",
+   "inscricoes_inicio": "2026-12-29",
+   "link_edital": "https://www.seduc.am.gov.br/images/ascom_dezembro/TEXTO%20EDITAL%2001%20CAP%20E%20INTERIOR%2028.12.26.pdf",
+   "nivel_prova": "medio",
+   "observacao": "Edital nº 01/2026: somente prova objetiva (40 questões), 21/03/2027 à tarde (13h–16h30, horário de Manaus). Específicos do Anexo III: noções de Administração Pública, Arquivologia, atendimento e Estatuto do Servidor do AM — pool administrativo reaproveitável. Geo-história do Amazonas sem pool próprio (mapeada para Conhecimentos Gerais).",
+   "orgao": "Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM)",
+   "palavras_chave": "seduc am amazonas assistente tecnico administrativo medio cesgranrio",
+   "salario": "R$ 2.512,38 (30h; vencimento R$ 2.020,22 + gratificação educacional R$ 492,16)",
+   "sigla": "SEDUC-AM",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 50,50",
+   "uf": "AM",
+   "vagas": "482"
   },
   {
-   "id": "receita-federal-auditor-fiscal-2026",
-   "sigla": "RFB",
-   "orgao": "Receita Federal do Brasil",
-   "cargo": "Auditor-Fiscal da Receita Federal do Brasil",
    "area": "Fiscal",
-   "esfera": "federal",
-   "uf": "BR",
-   "banca": "FGV",
-   "situacao": "inscricoes_abertas",
-   "escolaridade": "Superior em qualquer área",
-   "vagas": "30",
-   "salario": "R$ 22.921,71",
-   "taxa": "R$ 230,00",
-   "inscricoes_inicio": "2026-12-21",
-   "inscricoes_fim": "2027-02-04",
-   "data_prova": "2027-03-21",
-   "link_edital": "https://conhecimento.fgv.br/concursos/rfb26",
-   "palavras_chave": "rfb receita federal auditor fiscal tributario aduaneiro",
-   "nivel_prova": "superior",
    "atualizado_em": "2026-12-29",
-   "observacao": "Edital nº 1/2026-RFB (DOU 18/12/2026). Objetiva em dois turnos (manhã: 60 básicos peso 1 + discursiva; tarde: 80 específicos peso 2; 220 pontos; mínimos de 50% em básicos e 50% em específicos, sem zerar disciplina) e discursiva de 2 questões (Direito Tributário e Legislação Aduaneira). Simulado PARCIAL no banco atual: reaproveita Português, Inglês, Raciocínio Lógico, Constitucional, Administrativo, Administração, Contabilidade, Tributário/Previdenciário e Legislação Tributária/Aduaneira; faltam banco próprio de Economia/Finanças Públicas, Auditoria e Comércio Internacional.",
+   "banca": "FGV",
+   "cargo": "Auditor-Fiscal da Receita Federal do Brasil",
+   "data_prova": "2027-03-21",
+   "escolaridade": "Superior em qualquer área",
+   "esfera": "federal",
    "estrutura_prova": {
-    "formato": "multipla_escolha",
     "alternativas": 5,
-    "tempo_minutos": 480,
-    "total_questoes": 140,
     "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
     "materias": [
      {
       "nome": "Português",
-      "questoes": 10,
-      "peso": 1
+      "peso": 1,
+      "questoes": 10
      },
      {
       "nome": "Língua Inglesa",
-      "questoes": 6,
-      "peso": 1
+      "peso": 1,
+      "questoes": 6
      },
      {
       "nome": "Raciocínio Lógico",
-      "questoes": 6,
-      "peso": 1
+      "peso": 1,
+      "questoes": 6
      },
      {
       "nome": "Direito Constitucional",
-      "questoes": 8,
-      "peso": 1
+      "peso": 1,
+      "questoes": 8
      },
      {
       "nome": "Direito Administrativo",
-      "questoes": 8,
-      "peso": 1
+      "peso": 1,
+      "questoes": 8
      },
      {
       "nome": "Economia e Finanças Públicas",
-      "questoes": 6,
-      "peso": 1
+      "peso": 1,
+      "questoes": 6
      },
      {
       "nome": "Administração Geral e Pública",
-      "questoes": 6,
-      "peso": 1
+      "peso": 1,
+      "questoes": 6
      },
      {
       "nome": "Fluência em Dados",
-      "questoes": 10,
-      "peso": 1
+      "peso": 1,
+      "questoes": 10
      },
      {
       "nome": "Contabilidade Geral e Avançada",
-      "questoes": 12,
       "peso": 2,
-      "pool": "Contabilidade Geral"
+      "pool": "Contabilidade Geral",
+      "questoes": 12
      },
      {
       "nome": "Auditoria",
-      "questoes": 10,
-      "peso": 2
+      "peso": 2,
+      "questoes": 10
      },
      {
       "nome": "Direito Tributário",
-      "questoes": 12,
       "peso": 2,
-      "pool": "Direito Tributário e Previdenciário"
+      "pool": "Direito Tributário e Previdenciário",
+      "questoes": 12
      },
      {
       "nome": "Direito Previdenciário",
-      "questoes": 10,
       "peso": 2,
-      "pool": "Direito Tributário e Previdenciário"
+      "pool": "Direito Tributário e Previdenciário",
+      "questoes": 10
      },
      {
       "nome": "Legislação Tributária",
-      "questoes": 12,
-      "peso": 2
+      "peso": 2,
+      "questoes": 12
      },
      {
       "nome": "Comércio Internacional",
-      "questoes": 12,
-      "peso": 2
+      "peso": 2,
+      "questoes": 12
      },
      {
       "nome": "Legislação Aduaneira",
-      "questoes": 12,
-      "peso": 2
+      "peso": 2,
+      "questoes": 12
      }
-    ]
-   }
+    ],
+    "tempo_minutos": 480,
+    "total_questoes": 140
+   },
+   "id": "receita-federal-auditor-fiscal-2026",
+   "inscricoes_fim": "2027-02-04",
+   "inscricoes_inicio": "2026-12-21",
+   "link_edital": "https://conhecimento.fgv.br/concursos/rfb26",
+   "nivel_prova": "superior",
+   "observacao": "Edital nº 1/2026-RFB (DOU 18/12/2026). Objetiva em dois turnos (manhã: 60 básicos peso 1 + discursiva; tarde: 80 específicos peso 2; 220 pontos; mínimos de 50% em básicos e 50% em específicos, sem zerar disciplina) e discursiva de 2 questões (Direito Tributário e Legislação Aduaneira). Simulado PARCIAL no banco atual: reaproveita Português, Inglês, Raciocínio Lógico, Constitucional, Administrativo, Administração, Contabilidade, Tributário/Previdenciário e Legislação Tributária/Aduaneira; faltam banco próprio de Economia/Finanças Públicas, Auditoria e Comércio Internacional.",
+   "orgao": "Receita Federal do Brasil",
+   "palavras_chave": "rfb receita federal auditor fiscal tributario aduaneiro",
+   "salario": "R$ 22.921,71",
+   "sigla": "RFB",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 230,00",
+   "uf": "BR",
+   "vagas": "30"
   },
   {
-   "id": "pc-to-delegado-2026",
-   "sigla": "PC TO",
-   "orgao": "Polícia Civil do Estado do Tocantins (PC-TO)",
-   "cargo": "Delegado de Polícia Civil",
    "area": "Segurança pública",
-   "esfera": "estadual",
-   "uf": "TO",
-   "banca": "Cebraspe",
-   "situacao": "edital_publicado",
-   "escolaridade": "Superior em Direito + 3 anos de atividade jurídica ou policial + CNH categoria B",
-   "vagas": "69",
-   "salario": "R$ 21.901,70",
-   "taxa": "R$ 320,00",
-   "inscricoes_inicio": "2027-01-11",
-   "inscricoes_fim": "2027-02-01",
-   "data_prova": "2027-04-18",
-   "link_edital": "https://www.cebraspe.org.br/concursos/pc_to_26_delegado",
-   "palavras_chave": "pc to policia civil tocantins delegado cebraspe",
-   "nivel_prova": "superior",
    "atualizado_em": "2026-12-29",
-   "observacao": "Edital nº 1 – PCTO – Delegado de Polícia Civil, de 17/12/2026 (um dos três editais PC-TO, 452 vagas no total). Objetiva de 100 questões (5 alternativas, sem desconto por erro; mínimo de 50 pontos) pela manhã em 5h + discursiva à tarde (2 questões e 1 peça, 3h30), em Araguaína, Gurupi e Palmas; depois prova oral e títulos. Simulado PARCIAL: reaproveita Português, Informática, Constitucional, Administrativo, Penal e Processual Penal; faltam banco próprio de Criminologia, Direito Civil, Empresarial, Tributário, Ambiental, Medicina Legal, Legislação Estadual e História/Geografia do Tocantins.",
+   "banca": "Cebraspe",
+   "cargo": "Delegado de Polícia Civil",
+   "data_prova": "2027-04-18",
+   "escolaridade": "Superior em Direito + 3 anos de atividade jurídica ou policial + CNH categoria B",
+   "esfera": "estadual",
    "estrutura_prova": {
-    "formato": "multipla_escolha",
     "alternativas": 5,
-    "tempo_minutos": 300,
-    "total_questoes": 100,
     "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
     "materias": [
      {
       "nome": "Direito Penal",
-      "questoes": 25,
-      "peso": 1
+      "peso": 1,
+      "questoes": 25
      },
      {
       "nome": "Direito Processual Penal",
-      "questoes": 15,
-      "peso": 1
+      "peso": 1,
+      "questoes": 15
      },
      {
       "nome": "Português",
-      "questoes": 8,
-      "peso": 1
+      "peso": 1,
+      "questoes": 8
      },
      {
       "nome": "Direito Administrativo",
-      "questoes": 8,
-      "peso": 1
+      "peso": 1,
+      "questoes": 8
      },
      {
       "nome": "Direito Constitucional",
-      "questoes": 8,
-      "peso": 1
+      "peso": 1,
+      "questoes": 8
      },
      {
       "nome": "Criminologia",
-      "questoes": 5,
-      "peso": 1
+      "peso": 1,
+      "questoes": 5
      },
      {
       "nome": "Informática",
-      "questoes": 5,
-      "peso": 1
+      "peso": 1,
+      "questoes": 5
      },
      {
       "nome": "Direito Civil",
-      "questoes": 5,
-      "peso": 1
+      "peso": 1,
+      "questoes": 5
      },
      {
       "nome": "História e Geografia do Tocantins",
-      "questoes": 4,
-      "peso": 1
+      "peso": 1,
+      "questoes": 4
      },
      {
       "nome": "Direito Empresarial",
-      "questoes": 4,
-      "peso": 1
+      "peso": 1,
+      "questoes": 4
      },
      {
       "nome": "Direito Tributário",
-      "questoes": 4,
-      "peso": 1
+      "peso": 1,
+      "questoes": 4
      },
      {
       "nome": "Legislação Estadual",
-      "questoes": 3,
-      "peso": 1
+      "peso": 1,
+      "questoes": 3
      },
      {
       "nome": "Medicina Legal",
-      "questoes": 3,
-      "peso": 1
+      "peso": 1,
+      "questoes": 3
      },
      {
       "nome": "Direito Ambiental",
-      "questoes": 3,
-      "peso": 1
+      "peso": 1,
+      "questoes": 3
      }
-    ]
-   }
+    ],
+    "tempo_minutos": 300,
+    "total_questoes": 100
+   },
+   "id": "pc-to-delegado-2026",
+   "inscricoes_fim": "2027-02-01",
+   "inscricoes_inicio": "2027-01-11",
+   "link_edital": "https://www.cebraspe.org.br/concursos/pc_to_26_delegado",
+   "nivel_prova": "superior",
+   "observacao": "Edital nº 1 – PCTO – Delegado de Polícia Civil, de 17/12/2026 (um dos três editais PC-TO, 452 vagas no total). Objetiva de 100 questões (5 alternativas, sem desconto por erro; mínimo de 50 pontos) pela manhã em 5h + discursiva à tarde (2 questões e 1 peça, 3h30), em Araguaína, Gurupi e Palmas; depois prova oral e títulos. Simulado PARCIAL: reaproveita Português, Informática, Constitucional, Administrativo, Penal e Processual Penal; faltam banco próprio de Criminologia, Direito Civil, Empresarial, Tributário, Ambiental, Medicina Legal, Legislação Estadual e História/Geografia do Tocantins.",
+   "orgao": "Polícia Civil do Estado do Tocantins (PC-TO)",
+   "palavras_chave": "pc to policia civil tocantins delegado cebraspe",
+   "salario": "R$ 21.901,70",
+   "sigla": "PC TO",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 320,00",
+   "uf": "TO",
+   "vagas": "69"
   },
   {
-   "id": "dpe-rn-defensor-2026",
-   "sigla": "DPE RN",
-   "orgao": "Defensoria Pública do Estado do Rio Grande do Norte (DPE-RN)",
-   "cargo": "Defensor Público Substituto",
    "area": "Jurídica",
-   "esfera": "estadual",
-   "uf": "RN",
-   "banca": "Cebraspe",
-   "situacao": "inscricoes_abertas",
-   "escolaridade": "Superior em Direito + 3 anos de atividade jurídica até a posse",
-   "vagas": "10 + cadastro de reserva",
-   "salario": "R$ 32.379,22 (40h)",
-   "taxa": "R$ 330,00",
-   "inscricoes_inicio": "2026-12-15",
-   "inscricoes_fim": "2027-01-13",
-   "data_prova": "2027-04-04",
-   "link_edital": "https://defensoria.rn.def.br/noticias/12112/",
-   "palavras_chave": "dpe rn defensoria rio grande do norte defensor cebraspe",
-   "nivel_prova": "superior",
    "atualizado_em": "2026-12-29",
-   "observacao": "III Concurso, Edital nº 1 – DPERN – Defensor, de 01/12/2026. Objetiva de 100 questões em 4 grupos de 25 (cada questão 0,10 ponto, total 10; mínimo 6,00; sem desconto por erro) em 5h, em Natal; discursivas em 16/05/2027, depois inscrição definitiva, prova oral e títulos. O edital não divide as 25 questões dentro de cada grupo. Simulado PARCIAL: grupos mapeados para pools existentes (Constitucional, Penal, Direitos Humanos) como aproximação; o Grupo III (Civil/Processual Civil/Consumidor) ainda sem banco próprio.",
+   "banca": "Cebraspe",
+   "cargo": "Defensor Público Substituto",
+   "data_prova": "2027-04-04",
+   "escolaridade": "Superior em Direito + 3 anos de atividade jurídica até a posse",
+   "esfera": "estadual",
    "estrutura_prova": {
-    "formato": "multipla_escolha",
     "alternativas": 5,
-    "tempo_minutos": 300,
-    "total_questoes": 100,
     "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
     "materias": [
      {
       "nome": "Grupo I — Direito Constitucional, Direito Administrativo e Princípios Institucionais da Defensoria Pública",
-      "questoes": 25,
       "peso": 1,
-      "pool": "Direito Constitucional"
+      "pool": "Direito Constitucional",
+      "questoes": 25
      },
      {
       "nome": "Grupo II — Direito Penal, Direito Processual Penal e Execução Penal",
-      "questoes": 25,
       "peso": 1,
-      "pool": "Direito Penal"
+      "pool": "Direito Penal",
+      "questoes": 25
      },
      {
       "nome": "Grupo III — Direito Civil, Direito Processual Civil e Direito do Consumidor",
-      "questoes": 25,
-      "peso": 1
+      "peso": 1,
+      "questoes": 25
      },
      {
       "nome": "Grupo IV — Direitos Humanos, Direitos Difusos e Coletivos e Direito da Criança e do Adolescente",
-      "questoes": 25,
       "peso": 1,
-      "pool": "Direitos Humanos"
+      "pool": "Direitos Humanos",
+      "questoes": 25
      }
-    ]
-   }
+    ],
+    "tempo_minutos": 300,
+    "total_questoes": 100
+   },
+   "id": "dpe-rn-defensor-2026",
+   "inscricoes_fim": "2027-01-13",
+   "inscricoes_inicio": "2026-12-15",
+   "link_edital": "https://defensoria.rn.def.br/noticias/12112/",
+   "nivel_prova": "superior",
+   "observacao": "III Concurso, Edital nº 1 – DPERN – Defensor, de 01/12/2026. Objetiva de 100 questões em 4 grupos de 25 (cada questão 0,10 ponto, total 10; mínimo 6,00; sem desconto por erro) em 5h, em Natal; discursivas em 16/05/2027, depois inscrição definitiva, prova oral e títulos. O edital não divide as 25 questões dentro de cada grupo. Simulado PARCIAL: grupos mapeados para pools existentes (Constitucional, Penal, Direitos Humanos) como aproximação; o Grupo III (Civil/Processual Civil/Consumidor) ainda sem banco próprio.",
+   "orgao": "Defensoria Pública do Estado do Rio Grande do Norte (DPE-RN)",
+   "palavras_chave": "dpe rn defensoria rio grande do norte defensor cebraspe",
+   "salario": "R$ 32.379,22 (40h)",
+   "sigla": "DPE RN",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 330,00",
+   "uf": "RN",
+   "vagas": "10 + cadastro de reserva"
   },
   {
-   "id": "unificado-ma-sead-assistente-administracao-2026",
-   "sigla": "SEAD MA",
-   "orgao": "Governo do Maranhão — SEAD (Concurso Unificado)",
-   "cargo": "Assistente Técnico — Assistente de Administração",
    "area": "Administrativa",
-   "esfera": "estadual",
-   "uf": "MA",
-   "banca": "Fundação Carlos Chagas (FCC)",
-   "situacao": "edital_publicado",
-   "escolaridade": "Nível médio/técnico (conforme edital e retificação)",
-   "vagas": "30 + cadastro de reserva (de 2.317 vagas do Edital nº 01/2026)",
-   "salario": "R$ 1.631,76",
-   "taxa": "R$ 60,00",
-   "inscricoes_inicio": "2026-12-14",
-   "inscricoes_fim": "2027-01-29",
-   "data_prova": "2027-04-04",
-   "link_edital": "https://www.concursosfcc.com.br/concursos/seadm226/index.html",
-   "palavras_chave": "sead ma maranhao unificado assistente tecnico administracao fcc",
-   "nivel_prova": "medio",
    "atualizado_em": "2026-12-29",
-   "observacao": "ATENÇÃO: concurso SUSPENSO por decisão do TCE-MA em 11/12/2026 (comunicado SEAD/FCC em 14/12); inscrições e prova do edital estão sem confirmação até nova deliberação. 1º pacote do Concurso Unificado MA. Estrutura do Edital nº 01/2026: objetiva de 50 questões em 3h — 20 de Conhecimentos Gerais peso 1 (Português, Matemática/Raciocínio Lógico, Geografia e História do Maranhão e Informática; o edital não divide as 20) e 30 de Conhecimentos Específicos de Administração peso 2; média ponderada mínima de 6,00, sem discursiva nem títulos para o nível médio.",
+   "banca": "Fundação Carlos Chagas (FCC)",
+   "cargo": "Assistente Técnico — Assistente de Administração",
+   "data_prova": "2027-04-04",
+   "escolaridade": "Nível médio/técnico (conforme edital e retificação)",
+   "esfera": "estadual",
    "estrutura_prova": {
-    "formato": "multipla_escolha",
     "alternativas": 5,
-    "tempo_minutos": 180,
-    "total_questoes": 50,
     "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
     "materias": [
      {
       "nome": "Conhecimentos Gerais (MA)",
-      "questoes": 20,
-      "peso": 1
+      "peso": 1,
+      "questoes": 20
      },
      {
       "nome": "Conhecimentos Específicos (Administrativo)",
-      "questoes": 30,
-      "peso": 2
+      "peso": 2,
+      "questoes": 30
      }
-    ]
-   }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 50
+   },
+   "id": "unificado-ma-sead-assistente-administracao-2026",
+   "inscricoes_fim": "2027-01-29",
+   "inscricoes_inicio": "2026-12-14",
+   "link_edital": "https://www.concursosfcc.com.br/concursos/seadm226/index.html",
+   "nivel_prova": "medio",
+   "observacao": "ATENÇÃO: concurso SUSPENSO por decisão do TCE-MA em 11/12/2026 (comunicado SEAD/FCC em 14/12); inscrições e prova do edital estão sem confirmação até nova deliberação. 1º pacote do Concurso Unificado MA. Estrutura do Edital nº 01/2026: objetiva de 50 questões em 3h — 20 de Conhecimentos Gerais peso 1 (Português, Matemática/Raciocínio Lógico, Geografia e História do Maranhão e Informática; o edital não divide as 20) e 30 de Conhecimentos Específicos de Administração peso 2; média ponderada mínima de 6,00, sem discursiva nem títulos para o nível médio.",
+   "orgao": "Governo do Maranhão — SEAD (Concurso Unificado)",
+   "palavras_chave": "sead ma maranhao unificado assistente tecnico administracao fcc",
+   "salario": "R$ 1.631,76",
+   "sigla": "SEAD MA",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 60,00",
+   "uf": "MA",
+   "vagas": "30 + cadastro de reserva (de 2.317 vagas do Edital nº 01/2026)"
   },
   {
-   "id": "unificado-ma-detran-assistente-transito-2026",
-   "sigla": "DETRAN MA",
-   "orgao": "Governo do Maranhão — DETRAN (Concurso Unificado)",
-   "cargo": "Assistente de Trânsito",
    "area": "Administrativa",
-   "esfera": "estadual",
-   "uf": "MA",
-   "banca": "Fundação Carlos Chagas (FCC)",
-   "situacao": "edital_publicado",
-   "escolaridade": "Ensino médio completo",
-   "vagas": "55 + cadastro de reserva (de 446 vagas do 2º edital)",
-   "salario": "R$ 2.080,24 (30h)",
-   "taxa": "R$ 60,00",
-   "inscricoes_inicio": "2027-01-05",
-   "inscricoes_fim": "2027-02-04",
-   "data_prova": "2027-04-11",
-   "link_edital": "https://www.concursosfcc.com.br/concursos/seadm126/index.html",
-   "palavras_chave": "detran ma maranhao unificado assistente transito fcc",
-   "nivel_prova": "medio",
    "atualizado_em": "2026-12-29",
-   "observacao": "ATENÇÃO: concurso SUSPENSO por decisão do TCE-MA em 11/12/2026 (comunicado SEAD/FCC em 14/12); inscrições e prova do edital estão sem confirmação até nova deliberação. 2º pacote do Concurso Unificado MA. Estrutura do Edital nº 01/2026 (2º pacote): objetiva de 50 questões em 3h pela manhã — 20 de Conhecimentos Gerais peso 1 (Português, Matemática/Raciocínio Lógico, Geografia e História do Maranhão e Informática; o edital não divide as 20) e 30 de Conhecimentos Específicos peso 2 (legislação de trânsito/CTB, noções de Direito Constitucional e Administrativo, atendimento ao público e gestão de documentos); média ponderada mínima de 6,00, sem redação nem títulos. Simulado PARCIAL: reaproveita gerais e noções de direito; legislação de trânsito ainda sem banco próprio.",
+   "banca": "Fundação Carlos Chagas (FCC)",
+   "cargo": "Assistente de Trânsito",
+   "data_prova": "2027-04-11",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "estadual",
    "estrutura_prova": {
-    "formato": "multipla_escolha",
     "alternativas": 5,
-    "tempo_minutos": 180,
-    "total_questoes": 50,
     "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
     "materias": [
      {
       "nome": "Conhecimentos Gerais (MA)",
-      "questoes": 20,
-      "peso": 1
+      "peso": 1,
+      "questoes": 20
      },
      {
       "nome": "Conhecimentos Específicos (Trânsito)",
-      "questoes": 30,
-      "peso": 2
+      "peso": 2,
+      "questoes": 30
      }
-    ]
-   }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 50
+   },
+   "id": "unificado-ma-detran-assistente-transito-2026",
+   "inscricoes_fim": "2027-02-04",
+   "inscricoes_inicio": "2027-01-05",
+   "link_edital": "https://www.concursosfcc.com.br/concursos/seadm126/index.html",
+   "nivel_prova": "medio",
+   "observacao": "ATENÇÃO: concurso SUSPENSO por decisão do TCE-MA em 11/12/2026 (comunicado SEAD/FCC em 14/12); inscrições e prova do edital estão sem confirmação até nova deliberação. 2º pacote do Concurso Unificado MA. Estrutura do Edital nº 01/2026 (2º pacote): objetiva de 50 questões em 3h pela manhã — 20 de Conhecimentos Gerais peso 1 (Português, Matemática/Raciocínio Lógico, Geografia e História do Maranhão e Informática; o edital não divide as 20) e 30 de Conhecimentos Específicos peso 2 (legislação de trânsito/CTB, noções de Direito Constitucional e Administrativo, atendimento ao público e gestão de documentos); média ponderada mínima de 6,00, sem redação nem títulos. Simulado PARCIAL: reaproveita gerais e noções de direito; legislação de trânsito ainda sem banco próprio.",
+   "orgao": "Governo do Maranhão — DETRAN (Concurso Unificado)",
+   "palavras_chave": "detran ma maranhao unificado assistente transito fcc",
+   "salario": "R$ 2.080,24 (30h)",
+   "sigla": "DETRAN MA",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 60,00",
+   "uf": "MA",
+   "vagas": "55 + cadastro de reserva (de 446 vagas do 2º edital)"
   },
   {
-   "id": "prefeitura-jandira-sp-auxiliar-administrativo-2026",
-   "sigla": "Jandira",
-   "orgao": "Prefeitura de Jandira",
-   "cargo": "Auxiliar Administrativo",
    "area": "Administrativa",
-   "esfera": "municipal",
-   "uf": "SP",
-   "banca": "Fundação VUNESP",
-   "escolaridade": "Ensino médio completo e conhecimentos em informática",
-   "vagas": "125 (de 308 no Edital nº 1/2026; 1.380 somando os Editais nº 1 a 4/2026) + cadastro de reserva",
-   "salario": "R$ 1.793,60 (40h semanais)",
-   "taxa": "R$ 80,00",
-   "inscricoes_inicio": "2026-11-16",
-   "inscricoes_fim": "2027-01-04",
-   "data_prova": "2027-02-28",
-   "situacao": "inscricoes_abertas",
-   "link_edital": "https://www.vunesp.com.br/PJAN2601",
-   "palavras_chave": "jandira auxiliar administrativo prefeitura vunesp",
-   "nivel_prova": "medio",
    "atualizado_em": "2026-12-29",
-   "observacao": "Concurso público efetivo municipal (Edital nº 1/2026, quadro geral). Prova objetiva de 40 questões, 5 alternativas, 3 horas, nota de 0 a 100 com mínimo de 50 para habilitação. Simulado completo com pool de específicos administrativos (administração pública, rotinas, arquivo/protocolo, redação oficial).",
+   "banca": "Fundação VUNESP",
+   "cargo": "Auxiliar Administrativo",
+   "data_prova": "2027-02-28",
+   "escolaridade": "Ensino médio completo e conhecimentos em informática",
+   "esfera": "municipal",
    "estrutura_prova": {
-    "formato": "multipla_escolha",
     "alternativas": 5,
-    "tempo_minutos": 180,
-    "total_questoes": 40,
     "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
     "materias": [
      {
       "nome": "Português",
-      "questoes": 10,
-      "peso": 1
+      "peso": 1,
+      "questoes": 10
      },
      {
       "nome": "Matemática",
-      "questoes": 10,
-      "peso": 1
+      "peso": 1,
+      "questoes": 10
      },
      {
       "nome": "Conhecimentos Específicos (Administrativo)",
-      "questoes": 20,
-      "peso": 1
+      "peso": 1,
+      "questoes": 20
      }
-    ]
-   }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 40
+   },
+   "id": "prefeitura-jandira-sp-auxiliar-administrativo-2026",
+   "inscricoes_fim": "2027-01-04",
+   "inscricoes_inicio": "2026-11-16",
+   "link_edital": "https://www.vunesp.com.br/PJAN2601",
+   "nivel_prova": "medio",
+   "observacao": "Concurso público efetivo municipal (Edital nº 1/2026, quadro geral). Prova objetiva de 40 questões, 5 alternativas, 3 horas, nota de 0 a 100 com mínimo de 50 para habilitação. Simulado completo com pool de específicos administrativos (administração pública, rotinas, arquivo/protocolo, redação oficial).",
+   "orgao": "Prefeitura de Jandira",
+   "palavras_chave": "jandira auxiliar administrativo prefeitura vunesp",
+   "salario": "R$ 1.793,60 (40h semanais)",
+   "sigla": "Jandira",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 80,00",
+   "uf": "SP",
+   "vagas": "125 (de 308 no Edital nº 1/2026; 1.380 somando os Editais nº 1 a 4/2026) + cadastro de reserva"
   },
   {
-   "id": "prefeitura-chapeco-sc-tecnico-administracao-2026",
-   "sigla": "Chapecó",
-   "orgao": "Prefeitura de Chapecó",
-   "cargo": "Técnico em Administração",
    "area": "Administrativa",
-   "esfera": "municipal",
-   "uf": "SC",
-   "banca": "Instituto Objetiva",
-   "escolaridade": "Ensino médio completo",
-   "vagas": "6 (de 91 no Concurso Público nº 003/2026) + cadastro de reserva",
-   "salario": "R$ 5.170,07 (40h semanais)",
-   "taxa": "R$ 120,00",
-   "inscricoes_inicio": "2026-12-07",
-   "inscricoes_fim": "2027-01-07",
-   "data_prova": "2027-02-14",
-   "situacao": "inscricoes_abertas",
-   "link_edital": "https://objetivas.selecao.net.br/informacoes/2650/",
-   "palavras_chave": "chapeco tecnico administracao prefeitura objetiva",
-   "nivel_prova": "medio",
    "atualizado_em": "2026-12-29",
-   "observacao": "Concurso público efetivo municipal, regime estatutário (Concurso Público nº 003/2026, Edital nº 001/2026). Prova objetiva de 50 questões, até 4 alternativas, até 4 horas, 100 pontos, mínimo de 50%. Legislação (18 questões, peso 2) entra pelo pool Legislação; específicos administrativos pelo pool próprio. Prova deste cargo no turno da manhã.",
+   "banca": "Instituto Objetiva",
+   "cargo": "Técnico em Administração",
+   "data_prova": "2027-02-14",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "municipal",
    "estrutura_prova": {
-    "formato": "multipla_escolha",
     "alternativas": 4,
-    "tempo_minutos": 240,
-    "total_questoes": 50,
     "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
     "materias": [
      {
       "nome": "Português",
-      "questoes": 6,
-      "peso": 1
+      "peso": 1,
+      "questoes": 6
      },
      {
       "nome": "Raciocínio Lógico",
-      "questoes": 6,
-      "peso": 1
+      "peso": 1,
+      "questoes": 6
      },
      {
       "nome": "Legislação",
-      "questoes": 18,
-      "peso": 2
+      "peso": 2,
+      "questoes": 18
      },
      {
       "nome": "Conhecimentos Específicos (Administrativo)",
-      "questoes": 20,
-      "peso": 2.6
+      "peso": 2.6,
+      "questoes": 20
      }
-    ]
-   }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 50
+   },
+   "id": "prefeitura-chapeco-sc-tecnico-administracao-2026",
+   "inscricoes_fim": "2027-01-07",
+   "inscricoes_inicio": "2026-12-07",
+   "link_edital": "https://objetivas.selecao.net.br/informacoes/2650/",
+   "nivel_prova": "medio",
+   "observacao": "Concurso público efetivo municipal, regime estatutário (Concurso Público nº 003/2026, Edital nº 001/2026). Prova objetiva de 50 questões, até 4 alternativas, até 4 horas, 100 pontos, mínimo de 50%. Legislação (18 questões, peso 2) entra pelo pool Legislação; específicos administrativos pelo pool próprio. Prova deste cargo no turno da manhã.",
+   "orgao": "Prefeitura de Chapecó",
+   "palavras_chave": "chapeco tecnico administracao prefeitura objetiva",
+   "salario": "R$ 5.170,07 (40h semanais)",
+   "sigla": "Chapecó",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 120,00",
+   "uf": "SC",
+   "vagas": "6 (de 91 no Concurso Público nº 003/2026) + cadastro de reserva"
   },
   {
-   "id": "prefeitura-paicandu-pr-professor-educacao-fisica-2026",
-   "sigla": "Paiçandu",
-   "orgao": "Prefeitura de Paiçandu",
-   "cargo": "Professor de Educação Física",
    "area": "Educação",
-   "esfera": "municipal",
-   "uf": "PR",
-   "banca": "Instituto Unicampo",
-   "escolaridade": "Superior — licenciatura em Educação Física e registro no conselho de classe",
-   "vagas": "1 (de 37 no total) + cadastro de reserva",
-   "salario": "R$ 2.593,73 (20h semanais)",
-   "taxa": "R$ 120,00",
-   "inscricoes_inicio": "2026-12-23",
-   "inscricoes_fim": "2027-01-08",
-   "data_prova": "2027-01-24",
-   "situacao": "inscricoes_abertas",
-   "link_edital": "https://institutounicampo.com.br/concurso/processo-de-selecao-de-pessoal-psp-concurso-publico-do-municipio-de-paicandu-pr/edital-n-001-2026-psp-edital-de-abertura-paicandu-completo-com-anexos",
-   "palavras_chave": "paicandu professor educacao fisica prefeitura unicampo",
-   "nivel_prova": "superior",
    "atualizado_em": "2026-12-29",
-   "observacao": "Concurso público efetivo municipal, regime estatutário (Edital de Abertura nº 001/2026). Prova objetiva de 35 questões, 5 alternativas, 3 horas, valendo 90 pontos (específicos 60), mínimo de 50% da pontuação máxima; há ainda prova de títulos de até 10 pontos para nível superior/professores. Conhecimentos Gerais e Legislação entra pelo pool Conhecimentos Gerais.",
+   "banca": "Instituto Unicampo",
+   "cargo": "Professor de Educação Física",
+   "data_prova": "2027-01-24",
+   "escolaridade": "Superior — licenciatura em Educação Física e registro no conselho de classe",
+   "esfera": "municipal",
    "estrutura_prova": {
-    "formato": "multipla_escolha",
     "alternativas": 5,
-    "tempo_minutos": 180,
-    "total_questoes": 35,
     "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
     "materias": [
      {
       "nome": "Português",
-      "questoes": 5,
-      "peso": 1.5
+      "peso": 1.5,
+      "questoes": 5
      },
      {
       "nome": "Matemática",
-      "questoes": 5,
-      "peso": 1.5
+      "peso": 1.5,
+      "questoes": 5
      },
      {
       "nome": "Conhecimentos Gerais",
-      "questoes": 5,
-      "peso": 1.5
+      "peso": 1.5,
+      "questoes": 5
      },
      {
       "nome": "Informática",
-      "questoes": 5,
-      "peso": 1.5
+      "peso": 1.5,
+      "questoes": 5
      },
      {
       "nome": "Educação Física",
-      "questoes": 15,
-      "peso": 4
+      "peso": 4,
+      "questoes": 15
      }
-    ]
-   }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 35
+   },
+   "id": "prefeitura-paicandu-pr-professor-educacao-fisica-2026",
+   "inscricoes_fim": "2027-01-08",
+   "inscricoes_inicio": "2026-12-23",
+   "link_edital": "https://institutounicampo.com.br/concurso/processo-de-selecao-de-pessoal-psp-concurso-publico-do-municipio-de-paicandu-pr/edital-n-001-2026-psp-edital-de-abertura-paicandu-completo-com-anexos",
+   "nivel_prova": "superior",
+   "observacao": "Concurso público efetivo municipal, regime estatutário (Edital de Abertura nº 001/2026). Prova objetiva de 35 questões, 5 alternativas, 3 horas, valendo 90 pontos (específicos 60), mínimo de 50% da pontuação máxima; há ainda prova de títulos de até 10 pontos para nível superior/professores. Conhecimentos Gerais e Legislação entra pelo pool Conhecimentos Gerais.",
+   "orgao": "Prefeitura de Paiçandu",
+   "palavras_chave": "paicandu professor educacao fisica prefeitura unicampo",
+   "salario": "R$ 2.593,73 (20h semanais)",
+   "sigla": "Paiçandu",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 120,00",
+   "uf": "PR",
+   "vagas": "1 (de 37 no total) + cadastro de reserva"
   },
   {
-   "id": "camara-caxambu-mg-agente-legislativo-2026",
-   "sigla": "Câmara Caxambu",
-   "orgao": "Câmara Municipal de Caxambu",
-   "cargo": "Agente Legislativo",
    "area": "Administrativa",
-   "esfera": "municipal",
-   "uf": "MG",
-   "banca": "Instituto Consulplan",
-   "escolaridade": "Ensino médio completo",
-   "vagas": "3 (de 5 no total) + cadastro de reserva",
-   "salario": "R$ 2.229,02 + auxílio-alimentação de R$ 561,02 e auxílio-saúde de R$ 361,82 (30h semanais)",
-   "taxa": "R$ 90,00",
-   "inscricoes_inicio": "2026-12-28",
-   "inscricoes_fim": "2027-01-28",
-   "data_prova": "2027-03-07",
-   "situacao": "inscricoes_abertas",
-   "link_edital": "https://camaracaxambu.mg.gov.br/v2/concurso-publico-de-provas-e-titulos/",
-   "palavras_chave": "camara caxambu agente legislativo consulplan",
-   "nivel_prova": "medio",
    "atualizado_em": "2026-12-29",
-   "observacao": "Concurso público efetivo municipal (Edital nº 1/2026, de 21/10/2026). Prova objetiva de 50 questões, 4 alternativas, 3 horas para este cargo, 100 pontos, mínimo de 50 pontos. Direito Administrativo e Constitucional entra pelos pools de Direito; Legislação Específica é legislação local (Lei Orgânica, Regimento Interno, Estatuto dos Servidores) — sem banco próprio, simulado parcial nessa parte; Conhecimentos do Cargo pelo pool de específicos administrativos.",
+   "banca": "Instituto Consulplan",
+   "cargo": "Agente Legislativo",
+   "data_prova": "2027-03-07",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "municipal",
    "estrutura_prova": {
-    "formato": "multipla_escolha",
     "alternativas": 4,
-    "tempo_minutos": 180,
-    "total_questoes": 50,
     "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
     "materias": [
      {
       "nome": "Português",
-      "questoes": 10,
-      "peso": 1.5
+      "peso": 1.5,
+      "questoes": 10
      },
      {
       "nome": "Raciocínio Lógico",
-      "questoes": 5,
-      "peso": 1.5
+      "peso": 1.5,
+      "questoes": 5
      },
      {
       "nome": "Informática",
-      "questoes": 5,
-      "peso": 1.5
+      "peso": 1.5,
+      "questoes": 5
      },
      {
       "nome": "Direito Administrativo",
-      "questoes": 10,
-      "peso": 2.5
+      "peso": 2.5,
+      "questoes": 10
      },
      {
       "nome": "Legislação Municipal",
-      "questoes": 10,
-      "peso": 2
+      "peso": 2,
+      "questoes": 10
      },
      {
       "nome": "Conhecimentos Específicos (Administrativo)",
-      "questoes": 10,
-      "peso": 2.5
+      "peso": 2.5,
+      "questoes": 10
      }
-    ]
-   }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 50
+   },
+   "id": "camara-caxambu-mg-agente-legislativo-2026",
+   "inscricoes_fim": "2027-01-28",
+   "inscricoes_inicio": "2026-12-28",
+   "link_edital": "https://camaracaxambu.mg.gov.br/v2/concurso-publico-de-provas-e-titulos/",
+   "nivel_prova": "medio",
+   "observacao": "Concurso público efetivo municipal (Edital nº 1/2026, de 21/10/2026). Prova objetiva de 50 questões, 4 alternativas, 3 horas para este cargo, 100 pontos, mínimo de 50 pontos. Direito Administrativo e Constitucional entra pelos pools de Direito; Legislação Específica é legislação local (Lei Orgânica, Regimento Interno, Estatuto dos Servidores) — sem banco próprio, simulado parcial nessa parte; Conhecimentos do Cargo pelo pool de específicos administrativos.",
+   "orgao": "Câmara Municipal de Caxambu",
+   "palavras_chave": "camara caxambu agente legislativo consulplan",
+   "salario": "R$ 2.229,02 + auxílio-alimentação de R$ 561,02 e auxílio-saúde de R$ 361,82 (30h semanais)",
+   "sigla": "Câmara Caxambu",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 90,00",
+   "uf": "MG",
+   "vagas": "3 (de 5 no total) + cadastro de reserva"
   },
   {
-   "id": "camara-jacutinga-mg-auxiliar-secretaria-2026",
-   "sigla": "Câmara Jacutinga",
-   "orgao": "Câmara Municipal de Jacutinga",
-   "cargo": "Auxiliar de Secretaria",
    "area": "Administrativa",
-   "esfera": "municipal",
-   "uf": "MG",
-   "banca": "Instituto INDEC",
-   "escolaridade": "Ensino médio completo",
-   "vagas": "3 (de 4 no total) + cadastro de reserva",
-   "salario": "R$ 3.878,29 + auxílio-alimentação de R$ 519,65 (40h semanais)",
-   "taxa": "R$ 85,00",
-   "inscricoes_inicio": "2026-12-28",
-   "inscricoes_fim": "2027-02-04",
-   "data_prova": "2027-03-07",
-   "situacao": "inscricoes_abertas",
-   "link_edital": "https://www.camarajacutinga.mg.gov.br/documentos/20261027153722.pdf",
-   "palavras_chave": "camara jacutinga auxiliar secretaria indec",
-   "nivel_prova": "medio",
    "atualizado_em": "2026-12-29",
-   "observacao": "Concurso público efetivo municipal, regime estatutário (Edital nº 001/2026). Etapa única: prova objetiva de 40 questões, 4 alternativas, 2 horas, nota de 0 a 100 com mínimo de 50% dos pontos. Específicos incluem administração pública, rotinas, redação oficial e legislação municipal (Lei Orgânica/Regimento) — parte local sem banco próprio.",
+   "banca": "Instituto INDEC",
+   "cargo": "Auxiliar de Secretaria",
+   "data_prova": "2027-03-07",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "municipal",
    "estrutura_prova": {
-    "formato": "multipla_escolha",
     "alternativas": 4,
-    "tempo_minutos": 120,
-    "total_questoes": 40,
     "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
     "materias": [
      {
       "nome": "Português",
-      "questoes": 10,
-      "peso": 1
+      "peso": 1,
+      "questoes": 10
      },
      {
       "nome": "Matemática",
-      "questoes": 10,
-      "peso": 1
+      "peso": 1,
+      "questoes": 10
      },
      {
       "nome": "Conhecimentos Específicos (Administrativo)",
-      "questoes": 20,
-      "peso": 1
+      "peso": 1,
+      "questoes": 20
      }
-    ]
-   }
+    ],
+    "tempo_minutos": 120,
+    "total_questoes": 40
+   },
+   "id": "camara-jacutinga-mg-auxiliar-secretaria-2026",
+   "inscricoes_fim": "2027-02-04",
+   "inscricoes_inicio": "2026-12-28",
+   "link_edital": "https://www.camarajacutinga.mg.gov.br/documentos/20261027153722.pdf",
+   "nivel_prova": "medio",
+   "observacao": "Concurso público efetivo municipal, regime estatutário (Edital nº 001/2026). Etapa única: prova objetiva de 40 questões, 4 alternativas, 2 horas, nota de 0 a 100 com mínimo de 50% dos pontos. Específicos incluem administração pública, rotinas, redação oficial e legislação municipal (Lei Orgânica/Regimento) — parte local sem banco próprio.",
+   "orgao": "Câmara Municipal de Jacutinga",
+   "palavras_chave": "camara jacutinga auxiliar secretaria indec",
+   "salario": "R$ 3.878,29 + auxílio-alimentação de R$ 519,65 (40h semanais)",
+   "sigla": "Câmara Jacutinga",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 85,00",
+   "uf": "MG",
+   "vagas": "3 (de 4 no total) + cadastro de reserva"
   },
   {
-   "id": "camara-pendencias-rn-agente-legislativo-2026",
-   "sigla": "Câmara Pendências",
-   "orgao": "Câmara Municipal de Pendências",
-   "cargo": "Agente Legislativo",
    "area": "Administrativa",
-   "esfera": "municipal",
-   "uf": "RN",
-   "banca": "FUNVAPI (Fundação Vale do Piauí)",
-   "escolaridade": "Ensino médio completo",
-   "vagas": "2 (de 11 no total) + cadastro de reserva",
-   "salario": "R$ 1.850,00 (40h semanais)",
-   "taxa": "R$ 97,80",
-   "inscricoes_inicio": "2026-12-28",
-   "inscricoes_fim": "2027-01-31",
-   "data_prova": "2027-02-14",
-   "situacao": "inscricoes_abertas",
-   "link_edital": "https://www.funvapi.com.br",
-   "palavras_chave": "camara pendencias agente legislativo funvapi",
-   "nivel_prova": "medio",
    "atualizado_em": "2026-12-29",
-   "observacao": "Concurso público efetivo municipal (Edital nº 001/2026, de 23/12/2026). Etapa única: prova objetiva de 40 questões, 4 alternativas, 4 horas (8h às 12h), 100 pontos, mínimo de 60 pontos. Específicos de nível médio: redação oficial, processo legislativo, arquivologia, Direito Administrativo e Lei nº 14.133/2021 — pool de específicos administrativos. Inscrições e edital no site da banca (FUNVAPI).",
+   "banca": "FUNVAPI (Fundação Vale do Piauí)",
+   "cargo": "Agente Legislativo",
+   "data_prova": "2027-02-14",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "municipal",
    "estrutura_prova": {
-    "formato": "multipla_escolha",
     "alternativas": 4,
-    "tempo_minutos": 240,
-    "total_questoes": 40,
     "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
     "materias": [
      {
       "nome": "Português",
-      "questoes": 10,
-      "peso": 2
+      "peso": 2,
+      "questoes": 10
      },
      {
       "nome": "Informática",
-      "questoes": 10,
-      "peso": 2
+      "peso": 2,
+      "questoes": 10
      },
      {
       "nome": "Conhecimentos Específicos (Administrativo)",
-      "questoes": 20,
-      "peso": 3
+      "peso": 3,
+      "questoes": 20
      }
-    ]
-   }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 40
+   },
+   "id": "camara-pendencias-rn-agente-legislativo-2026",
+   "inscricoes_fim": "2027-01-31",
+   "inscricoes_inicio": "2026-12-28",
+   "link_edital": "https://www.funvapi.com.br",
+   "nivel_prova": "medio",
+   "observacao": "Concurso público efetivo municipal (Edital nº 001/2026, de 23/12/2026). Etapa única: prova objetiva de 40 questões, 4 alternativas, 4 horas (8h às 12h), 100 pontos, mínimo de 60 pontos. Específicos de nível médio: redação oficial, processo legislativo, arquivologia, Direito Administrativo e Lei nº 14.133/2021 — pool de específicos administrativos. Inscrições e edital no site da banca (FUNVAPI).",
+   "orgao": "Câmara Municipal de Pendências",
+   "palavras_chave": "camara pendencias agente legislativo funvapi",
+   "salario": "R$ 1.850,00 (40h semanais)",
+   "sigla": "Câmara Pendências",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 97,80",
+   "uf": "RN",
+   "vagas": "2 (de 11 no total) + cadastro de reserva"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2026-12-30",
+   "banca": "Fundação FAFIPA",
+   "cargo": "Agente Administrativo",
+   "data_prova": "2027-02-21",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 2,
+      "questoes": 10
+     },
+     {
+      "nome": "Matemática/Raciocínio Lógico",
+      "peso": 2,
+      "pool": "Matemática",
+      "questoes": 10
+     },
+     {
+      "nome": "Informática",
+      "peso": 2,
+      "questoes": 5
+     },
+     {
+      "nome": "Legislação",
+      "peso": 2,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Específicos (Administrativo)",
+      "peso": 2,
+      "questoes": 20
+     }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 50
+   },
+   "id": "prefeitura-mandaguacu-pr-agente-administrativo-2026",
+   "inscricoes_fim": "2027-01-27",
+   "inscricoes_inicio": "2026-12-29",
+   "link_edital": "https://anexos-r2.selecao.net.br/uploads/281/concursos/4249/anexos/dfe4156b-02b8-4dc4-ad30-77e29ca2a338.pdf",
+   "nivel_prova": "medio",
+   "observacao": "Concurso municipal efetivo estatutário (Edital nº 01/2026 — Quadro Geral; 3 editais simultâneos somam 180 vagas). Objetiva de 50 questões (5 alternativas) + discursiva, 4h no total, 100 pontos, mínimo de 50 na objetiva: Português 10, Matemática/Raciocínio Lógico 10, Informática 5, Legislação 5 e Específicos administrativos 20. Inscrições e edital no site da banca (FAFIPA).",
+   "orgao": "Prefeitura Municipal de Mandaguaçu",
+   "palavras_chave": "mandaguacu agente administrativo fafipa prefeitura",
+   "salario": "R$ 3.390,37 + auxílio-alimentação de R$ 600,00 (40h semanais)",
+   "sigla": "Pref. Mandaguaçu",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 80,00",
+   "uf": "PR",
+   "vagas": "1 (de 49 no Edital 01; 180 nos 3 editais) + cadastro de reserva"
+  },
+  {
+   "area": "Segurança pública",
+   "atualizado_em": "2026-12-30",
+   "banca": "Fundação FAFIPA",
+   "cargo": "Guarda Civil Municipal",
+   "data_prova": "2027-02-21",
+   "escolaridade": "Ensino médio completo + CNH AB ou superior",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 2,
+      "questoes": 10
+     },
+     {
+      "nome": "Matemática/Raciocínio Lógico",
+      "peso": 2,
+      "pool": "Matemática",
+      "questoes": 10
+     },
+     {
+      "nome": "Informática",
+      "peso": 2,
+      "questoes": 5
+     },
+     {
+      "nome": "Legislação",
+      "peso": 2,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 2,
+      "pool": "Conhecimentos Específicos (Guarda Municipal)",
+      "questoes": 20
+     }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 50
+   },
+   "id": "prefeitura-mandaguacu-pr-guarda-civil-municipal-2026",
+   "inscricoes_fim": "2027-01-26",
+   "inscricoes_inicio": "2026-12-29",
+   "link_edital": "https://anexos-r2.selecao.net.br/uploads/281/concursos/4250/anexos/6691aca1-d197-4380-a93e-f91500fdc49a.pdf",
+   "nivel_prova": "medio",
+   "observacao": "Concurso municipal efetivo estatutário (Edital nº 02/2026). Objetiva de 50 questões (5 alternativas) + discursiva, 4h no total, 100 pontos, mínimo de 50 na objetiva; depois TAF, avaliação psicológica, sanidade, investigação social e curso de formação (etapas eliminatórias). Específicos do pool de Guarda Municipal.",
+   "orgao": "Prefeitura Municipal de Mandaguaçu",
+   "palavras_chave": "mandaguacu guarda civil municipal gcm fafipa",
+   "salario": "R$ 2.500,00 + auxílio-alimentação de R$ 600,00 (40h em escala)",
+   "sigla": "GCM Mandaguaçu",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 80,00",
+   "uf": "PR",
+   "vagas": "20 + cadastro de reserva"
+  },
+  {
+   "area": "Fiscal",
+   "atualizado_em": "2026-12-30",
+   "banca": "Instituto Unicampo",
+   "cargo": "Fiscal de Tributos, Obras e Posturas Públicas",
+   "data_prova": "2027-03-07",
+   "escolaridade": "Superior completo em Administração, Contábeis, Economia, Direito ou Gestão Pública + CNH B",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1.5,
+      "questoes": 5
+     },
+     {
+      "nome": "Matemática",
+      "peso": 1.5,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Gerais",
+      "peso": 1.5,
+      "questoes": 5
+     },
+     {
+      "nome": "Informática",
+      "peso": 1.5,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Específicos (Administrativo)",
+      "peso": 4,
+      "questoes": 15
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 35
+   },
+   "id": "prefeitura-formosa-do-oeste-pr-fiscal-tributos-2026",
+   "inscricoes_fim": "2027-01-31",
+   "inscricoes_inicio": "2026-12-30",
+   "link_edital": "https://institutounicampo.com.br/concurso/processo-de-selecao-de-pessoal-psp-concurso-publico-do-municipio-de-formosa-do-oeste-pr/edital-001-2026-psp-formosa-do-oeste-edital-de-abertura",
+   "nivel_prova": "superior",
+   "observacao": "Concurso municipal efetivo estatutário (Edital nº 001/2026; capa diz inscrições de 30/12, cronograma de 29/12 — confira na banca). Objetiva de 35 questões (5 alternativas) em 3h, 90 pontos, mínimo de 45: Português 5, Matemática 5, Conhecimentos Gerais/Legislação 5, Informática 5 e Específicos 15 (peso 4). Específicos de tributos/obras ainda sem pool próprio: simulado usa específicos administrativos como aproximação — parcial no conteúdo.",
+   "orgao": "Prefeitura Municipal de Formosa do Oeste",
+   "palavras_chave": "formosa do oeste fiscal tributos obras posturas unicampo",
+   "salario": "R$ 4.582,45 (40h semanais)",
+   "sigla": "Pref. Formosa do Oeste",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 120,00",
+   "uf": "PR",
+   "vagas": "1 (de 23 no total) + cadastro de reserva"
+  },
+  {
+   "area": "Saúde",
+   "atualizado_em": "2026-12-30",
+   "banca": "Instituto Unicampo",
+   "cargo": "Agente Comunitário de Saúde",
+   "data_prova": "2027-03-07",
+   "escolaridade": "Ensino médio completo + curso introdutório de 40h",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 2,
+      "questoes": 5
+     },
+     {
+      "nome": "Matemática",
+      "peso": 2,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Gerais",
+      "peso": 2,
+      "questoes": 5
+     },
+     {
+      "nome": "Informática",
+      "peso": 2,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Específicos",
+      "peso": 4,
+      "pool": "Conhecimentos Específicos (ACS — sem banco)",
+      "questoes": 15
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 35
+   },
+   "id": "prefeitura-formosa-do-oeste-pr-agente-comunitario-saude-2026",
+   "inscricoes_fim": "2027-01-31",
+   "inscricoes_inicio": "2026-12-30",
+   "link_edital": "https://institutounicampo.com.br/concurso/processo-de-selecao-de-pessoal-psp-concurso-publico-do-municipio-de-formosa-do-oeste-pr/edital-001-2026-psp-formosa-do-oeste-edital-de-abertura",
+   "nivel_prova": "medio",
+   "observacao": "Concurso municipal efetivo estatutário (Edital nº 001/2026). Objetiva de 35 questões (5 alternativas) em 3h, 100 pontos, mínimo de 50: Português 5, Matemática 5, Conhecimentos Gerais/Legislação 5, Informática 5 e Específicos de saúde 15 (peso 4). Específicos de ACS ainda sem banco próprio: simulado parcial (20 de 35).",
+   "orgao": "Prefeitura Municipal de Formosa do Oeste",
+   "palavras_chave": "formosa do oeste agente comunitario saude acs unicampo",
+   "salario": "R$ 2.200,04 + complemento do piso ACS de R$ 1.041,96 + 20% de insalubridade (40h)",
+   "sigla": "ACS Formosa do Oeste",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 80,00",
+   "uf": "PR",
+   "vagas": "1 (de 23 no total) + cadastro de reserva"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2026-12-30",
+   "banca": "Instituto Selecon",
+   "cargo": "Motorista",
+   "data_prova": "2027-02-28",
+   "escolaridade": "Ensino fundamental incompleto (até o 5º ano) + CNH D ou E, 21 anos",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 2,
+      "questoes": 10
+     },
+     {
+      "nome": "Matemática/Raciocínio Lógico",
+      "peso": 2,
+      "pool": "Matemática",
+      "questoes": 10
+     },
+     {
+      "nome": "Conhecimentos Gerais do Município",
+      "peso": 2,
+      "pool": "Conhecimentos Gerais do Município de Niterói — sem banco",
+      "questoes": 5
+     }
+    ],
+    "tempo_minutos": 120,
+    "total_questoes": 25
+   },
+   "id": "clin-niteroi-rj-motorista-2026",
+   "inscricoes_fim": "2027-02-11",
+   "inscricoes_inicio": "2027-01-05",
+   "link_edital": "https://anexos-r2.selecao.net.br/uploads/746/concursos/79/anexos/fe90d84b-4460-427c-b873-477bbc1f639f.pdf",
+   "nivel_prova": "fundamental",
+   "observacao": "Emprego público efetivo CLT em sociedade de economia mista municipal (Edital CLIN nº 01/2026, Diário Oficial de Niterói de 29/12/2026). Objetiva de 25 questões (4 alternativas no edital; banco do app tem 5) em 2h, 50 pontos, mínimo de 25 sem zerar disciplina: Português 10, Raciocínio Lógico/Matemática 10 e Conhecimentos do Município de Niterói 5. Depois prova prática eliminatória. Conhecimentos do Município ainda sem banco: simulado parcial (20 de 25), só questões de nível fundamental.",
+   "orgao": "Companhia Municipal de Limpeza Urbana de Niterói (CLIN)",
+   "palavras_chave": "clin niteroi motorista limpeza urbana selecon",
+   "salario": "R$ 3.233,73 + insalubridade de 40% e benefícios (44h semanais)",
+   "sigla": "CLIN Niterói",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 59,00",
+   "uf": "RJ",
+   "vagas": "24 + cadastro de reserva"
+  },
+  {
+   "area": "Educação Física",
+   "atualizado_em": "2026-12-30",
+   "banca": "Instituto Social Univida",
+   "cargo": "Educador Físico",
+   "data_prova": "2027-02-28",
+   "escolaridade": "Superior — bacharelado em Educação Física + registro no conselho",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 2,
+      "questoes": 5
+     },
+     {
+      "nome": "Matemática",
+      "peso": 1.5,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Gerais",
+      "peso": 1.5,
+      "questoes": 5
+     },
+     {
+      "nome": "Educação Física",
+      "peso": 3,
+      "questoes": 15
+     }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 30
+   },
+   "id": "prefeitura-kalore-pr-educador-fisico-2026",
+   "inscricoes_fim": "2027-02-01",
+   "inscricoes_inicio": "2026-12-30",
+   "link_edital": "https://www.institutounivida.org.br/sistemauploads/Edital_n_01.001-2026_-_Abertura_-_Kalore_-_Minuta_21-12.pdf",
+   "nivel_prova": "superior",
+   "observacao": "Concurso municipal efetivo estatutário (Edital nº 01.001/2026, mesmo edital do Auxiliar Administrativo já no catálogo). Objetiva de 30 questões (4 alternativas no edital; banco do app tem 5), 70 pontos: Português 5, Matemática 5, Conhecimentos Gerais 5 e Específicos de Educação Física 15; mais discursiva e títulos. Tempo total com discursiva: 4h.",
+   "orgao": "Prefeitura Municipal de Kaloré",
+   "palavras_chave": "kalore educador fisico educacao fisica univida",
+   "salario": "R$ 3.022,00 (40h semanais)",
+   "sigla": "Pref. Kaloré",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 130,00",
+   "uf": "PR",
+   "vagas": "2 (de 69 no total) + cadastro de reserva"
+  },
+  {
+   "area": "Legislativo",
+   "atualizado_em": "2026-12-30",
+   "banca": "SERCTAM",
+   "cargo": "Assistente Legislativo",
+   "data_prova": "2027-03-07",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 0.25,
+      "questoes": 10
+     },
+     {
+      "nome": "Conhecimentos Específicos (Administrativo)",
+      "peso": 0.25,
+      "questoes": 20
+     },
+     {
+      "nome": "História do Município e Atualidades",
+      "peso": 0.25,
+      "pool": "História de Morrinhos — sem banco",
+      "questoes": 10
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 40
+   },
+   "id": "camara-morrinhos-ce-assistente-legislativo-2026",
+   "inscricoes_fim": "2027-01-26",
+   "inscricoes_inicio": "2026-12-28",
+   "link_edital": "https://serctam.viaparticipa.com.br/api/documento?id=a071ed2b-18f8-4616-8667-25034fab49c8",
+   "nivel_prova": "medio",
+   "observacao": "Concurso municipal efetivo (Edital nº 001/2026; Primeiro Aditivo de 23/12/2026 prorrogou inscrições até 26/01/2027 e a prova para 07/03/2027 — conferido no aditivo oficial). Etapa única: objetiva de 40 questões (4 alternativas no edital; banco do app tem 5) em 3h, 10 pontos: Português 10, Específicos da área 20 e História de Morrinhos/Atualidades 10. História do Município ainda sem banco: simulado parcial (30 de 40), específicos administrativos.",
+   "orgao": "Câmara Municipal de Morrinhos",
+   "palavras_chave": "camara morrinhos assistente legislativo serctam",
+   "salario": "R$ 3.200,00 (40h semanais)",
+   "sigla": "Câmara Morrinhos",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 32,90",
+   "uf": "CE",
+   "vagas": "2 (de 16 no total)"
   }
  ],
- "versao_catalogo": 20
+ "versao_catalogo": 21
 }
