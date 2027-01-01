@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-31",
+ "atualizado_em": "2027-01-01",
  "concursos": [
   {
    "area": "Segurança pública",
@@ -1952,7 +1952,7 @@
   },
   {
    "area": "Educação Física",
-   "atualizado_em": "2026-12-24",
+   "atualizado_em": "2027-01-01",
    "banca": "Fundação FAFIPA",
    "cargo": "Orientador Técnico Esportivo",
    "data_prova": "2027-02-28",
@@ -1992,7 +1992,7 @@
    "palavras_chave": "cascavel parana orientador tecnico esportivo educacao fisica prefeitura fafipa",
    "salario": "R$ 3.132,74 (20h) + auxílio-alimentação",
    "sigla": "Cascavel PR",
-   "situacao": "edital_publicado",
+   "situacao": "inscricoes_abertas",
    "taxa": "R$ 120,00",
    "uf": "PR",
    "vagas": "Cadastro de reserva (10 vagas imediatas em outros cargos do Edital nº 440/2026)"
@@ -5538,7 +5538,418 @@
    "taxa": "Gratuita",
    "uf": "MG",
    "vagas": "1 + cadastro de reserva (de 3 + CR no total)"
+  },
+  {
+   "area": "Legislativo",
+   "atualizado_em": "2027-01-01",
+   "banca": "Instituto CONSULPAM",
+   "cargo": "Auxiliar Administrativo",
+   "data_prova": "2027-03-07",
+   "escolaridade": "Ensino fundamental completo",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 2.5,
+      "questoes": 10
+     },
+     {
+      "nome": "Matemática e Raciocínio Lógico",
+      "peso": 2.5,
+      "pool": "Matemática",
+      "questoes": 10
+     },
+     {
+      "nome": "Conhecimentos Específicos (Administrativo)",
+      "peso": 2.5,
+      "questoes": 20
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 40
+   },
+   "id": "camara-banabuiu-ce-auxiliar-administrativo-2026",
+   "inscricoes_fim": "2027-01-05",
+   "inscricoes_inicio": "2026-12-17",
+   "link_edital": "https://consulpam.com.br/arquivos/20261126_172008_EDITAL%20001.2026%20-%20BANABUI%C3%9A%20-%20C%C3%82MARA%20-%2026.11.2026.pdf",
+   "nivel_prova": "fundamental",
+   "observacao": "Concurso municipal efetivo estatutário (Edital nº 001/2026; 7 vagas + 21 CR). Inscrições reabertas de 17/12/2026 a 05/01/2027. Etapa única: objetiva de 40 questões (4 alternativas no edital; banco do app tem 5) em 3h, 100 pontos, mínimo de 50 sem zerar Conhecimentos Gerais nem Específicos: Português 10, Matemática/Raciocínio Lógico 10 e Específicos administrativos 20. Simulado PARCIAL (20 de 40): específicos administrativos do banco ainda são de nível médio, acima do nível fundamental desta prova.",
+   "orgao": "Câmara Municipal de Banabuiú",
+   "palavras_chave": "camara banabuiu ceara auxiliar administrativo consulpam legislativo",
+   "salario": "R$ 1.621,07 (40h semanais)",
+   "sigla": "Câmara Banabuiú",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 65,00",
+   "uf": "CE",
+   "vagas": "1 + 3 cadastro de reserva (de 7 + 21 no total)"
+  },
+  {
+   "area": "Legislativo",
+   "atualizado_em": "2027-01-01",
+   "banca": "FUNATEC — Fundação de Apoio Tecnológico",
+   "cargo": "Auxiliar Administrativo",
+   "data_prova": "2027-01-17",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 15
+     },
+     {
+      "nome": "Informática",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Específicos (Administrativo)",
+      "peso": 2,
+      "questoes": 20
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 40
+   },
+   "id": "camara-itaipava-do-grajau-ma-auxiliar-administrativo-2026",
+   "inscricoes_fim": "2027-01-04",
+   "inscricoes_inicio": "2026-12-11",
+   "link_edital": "https://www.funatec.org.br/concursos/162/concurso-publico-camara-municipal-de-itaipava-do-grajau-ma-",
+   "nivel_prova": "medio",
+   "observacao": "Concurso municipal efetivo estatutário (Edital nº 001/2026; 7 vagas + CR). Etapa única: objetiva de 40 questões (4 alternativas no edital; banco do app tem 5) em 3h, 60 pontos, mínimo de 24 em Específicos e 10 no bloco básico sem zerar disciplina: Português 15, Informática 5 e Específicos administrativos 20 (peso 2). Simulado completo no app.",
+   "orgao": "Câmara Municipal de Itaipava do Grajaú",
+   "palavras_chave": "camara itaipava do grajau maranhao auxiliar administrativo funatec legislativo",
+   "salario": "R$ 2.202,50 (40h semanais)",
+   "sigla": "Câmara Itaipava do Grajaú",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 90,00",
+   "uf": "MA",
+   "vagas": "1 + cadastro de reserva (de 7 + CR no total)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2027-01-01",
+   "banca": "CEPASF — Centro Educacional de Pesquisa e Assessoria São Francisco",
+   "cargo": "Auxiliar Administrativo",
+   "data_prova": "2027-01-31",
+   "escolaridade": "Ensino fundamental completo",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 2,
+      "questoes": 10
+     },
+     {
+      "nome": "Matemática e Raciocínio Lógico",
+      "peso": 2,
+      "pool": "Matemática",
+      "questoes": 10
+     },
+     {
+      "nome": "Conhecimentos Específicos (Administrativo)",
+      "peso": 3,
+      "questoes": 20
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 40
+   },
+   "id": "prefeitura-vitoria-brasil-sp-auxiliar-administrativo-2026",
+   "inscricoes_fim": "2027-01-14",
+   "inscricoes_inicio": "2026-12-24",
+   "link_edital": "https://portal.cepasf.com.br/",
+   "nivel_prova": "fundamental",
+   "observacao": "Concurso municipal efetivo estatutário (Edital nº 01/2026; 18 vagas + CR). Objetiva de 40 questões (4 alternativas no edital; banco do app tem 5) em 3h, 100 pontos, mínimo de 50: Português 10 (peso 2), Matemática/Raciocínio Lógico 10 (peso 2) e Específicos administrativos 20 (peso 3), sem prova prática nem discursiva para este cargo. Simulado PARCIAL (20 de 40): específicos administrativos do banco ainda são de nível médio, acima do nível fundamental desta prova.",
+   "orgao": "Prefeitura Municipal de Vitória Brasil",
+   "palavras_chave": "vitoria brasil sao paulo auxiliar administrativo cepasf prefeitura",
+   "salario": "R$ 2.592,61 (40h semanais)",
+   "sigla": "Pref. Vitória Brasil",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 80,00",
+   "uf": "SP",
+   "vagas": "1 + cadastro de reserva (de 18 + CR no total)"
+  },
+  {
+   "area": "Segurança pública",
+   "atualizado_em": "2027-01-01",
+   "banca": "Instituto UniFil",
+   "cargo": "Guarda Civil Municipal",
+   "data_prova": "2027-01-31",
+   "escolaridade": "Ensino médio completo + CNH categorias A/B (18 a 50 anos)",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1.65,
+      "questoes": 10
+     },
+     {
+      "nome": "Matemática",
+      "peso": 1.63,
+      "questoes": 10
+     },
+     {
+      "nome": "Conhecimentos Gerais",
+      "peso": 1.62,
+      "questoes": 10
+     },
+     {
+      "nome": "Conhecimentos Específicos (Guarda Municipal)",
+      "peso": 1.7,
+      "questoes": 30
+     }
+    ],
+    "tempo_minutos": 210,
+    "total_questoes": 60
+   },
+   "id": "prefeitura-senges-pr-guarda-civil-municipal-2026",
+   "inscricoes_fim": "2027-01-08",
+   "inscricoes_inicio": "2026-12-23",
+   "link_edital": "https://www.diariomunicipal.com.br/amp/materia/F3AC7E24",
+   "nivel_prova": "medio",
+   "observacao": "Concurso municipal efetivo estatutário (Edital nº 001/2026, inscrições reabertas em 23/12/2026 até 08/01/2027 às 15h). Objetiva de 60 questões (4 alternativas no edital; banco do app tem 5) em 3h30, 100 pontos, mínimo geral de 50 e mínimo em cada disciplina: Português 10, Matemática 10, Conhecimentos Gerais 10 e Específicos de guarda 30; depois TAF e demais fases eliminatórias e curso de formação. Simulado completo no app.",
+   "orgao": "Prefeitura Municipal de Sengés",
+   "palavras_chave": "senges parana guarda civil municipal gcm unifil prefeitura",
+   "salario": "R$ 5.097,76 de remuneração total (40h semanais)",
+   "sigla": "Pref. Sengés",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 100,00",
+   "uf": "PR",
+   "vagas": "13 + cadastro de reserva"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2027-01-01",
+   "banca": "Instituto Fucap",
+   "cargo": "Assistente Administrativo",
+   "data_prova": "2027-01-17",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 0.2,
+      "questoes": 10
+     },
+     {
+      "nome": "Legislação, Ética e Postura no Serviço Público",
+      "peso": 0.2,
+      "pool": "Legislação",
+      "questoes": 5
+     },
+     {
+      "nome": "Informática",
+      "peso": 0.2,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Específicos (Administrativo)",
+      "peso": 0.3,
+      "questoes": 20
+     }
+    ],
+    "tempo_minutos": 210,
+    "total_questoes": 40
+   },
+   "id": "prefeitura-uniao-do-oeste-sc-assistente-administrativo-2026",
+   "inscricoes_fim": "2027-01-07",
+   "inscricoes_inicio": "2026-12-08",
+   "link_edital": "https://anexos-r2.selecao.net.br/uploads/728/concursos/212/anexos/c1b12203-6dd0-43f2-8f99-466bb1faa865.pdf",
+   "nivel_prova": "medio",
+   "observacao": "Concurso municipal para cargo efetivo (Edital nº 001/2026; 10 vagas + CR; este cargo só em cadastro de reserva). Objetiva de 40 questões (5 alternativas) em 3h30, 10 pontos, mínimo de 5: Português 10, Legislação/Ética 5 e Informática 5 (peso 0,20) e Específicos administrativos 20 (peso 0,30). Simulado completo no app.",
+   "orgao": "Prefeitura Municipal de União do Oeste",
+   "palavras_chave": "uniao do oeste santa catarina assistente administrativo fucap prefeitura",
+   "salario": "R$ 3.775,68 (40h semanais)",
+   "sigla": "Pref. União do Oeste",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 100,00",
+   "uf": "SC",
+   "vagas": "Cadastro de reserva (de 10 + CR no total)"
+  },
+  {
+   "area": "Educação",
+   "atualizado_em": "2027-01-01",
+   "banca": "Fundação CEFETBAHIA",
+   "cargo": "Professor — Séries Iniciais — Docência",
+   "data_prova": "2027-02-28",
+   "escolaridade": "Superior — graduação em Pedagogia reconhecida pelo MEC",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Conhecimentos Gerais (Português e Legislação Educacional)",
+      "peso": 2,
+      "pool": "Português",
+      "questoes": 20
+     },
+     {
+      "nome": "Conhecimentos Específicos (Pedagogia e Docência)",
+      "peso": 3,
+      "pool": "Gestão de Sala de Aula",
+      "questoes": 10
+     }
+    ],
+    "tempo_minutos": 150,
+    "total_questoes": 30
+   },
+   "id": "prefeitura-amargosa-ba-professor-series-iniciais-2026",
+   "inscricoes_fim": "2027-02-10",
+   "inscricoes_inicio": "2027-01-11",
+   "link_edital": "https://dom.amargosa.ba.gov.br/edicoes/4932/download/",
+   "nivel_prova": "superior",
+   "observacao": "Concurso municipal efetivo, regime jurídico único (Edital nº 001/2026, Diário Oficial de 31/12/2026; 60 vagas + CR, sem cargo de Educação Física). Objetiva de 30 questões (5 alternativas) em 2h30, 70 pontos, mínimo de 35 e habilitação até 2x as vagas do cargo: Conhecimentos Gerais 20 (Português + Legislação Educacional, sem divisão de questões no edital; simulado usa o banco de Português) e Específicos de pedagogia/docência 10 (peso 3); depois prova de títulos. Simulado completo no app com essa ressalva.",
+   "orgao": "Prefeitura Municipal de Amargosa",
+   "palavras_chave": "amargosa bahia professor series iniciais docencia pedagogia cefetbahia prefeitura educacao",
+   "salario": "R$ 4.021,65 (30h semanais)",
+   "sigla": "Pref. Amargosa",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 145,00",
+   "uf": "BA",
+   "vagas": "39 + cadastro de reserva (de 60 + CR no total)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2027-01-01",
+   "banca": "Instituto ACCESS",
+   "cargo": "Profissional de Fiscalização",
+   "data_prova": "2027-04-04",
+   "escolaridade": "Ensino médio completo + CNH categoria B",
+   "esfera": "estadual",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 8
+     },
+     {
+      "nome": "Raciocínio Lógico e Matemático",
+      "peso": 1,
+      "pool": "Matemática",
+      "questoes": 5
+     },
+     {
+      "nome": "Informática",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Ética no Serviço Público",
+      "peso": 1,
+      "pool": "Legislação",
+      "questoes": 5
+     },
+     {
+      "nome": "Legislação Aplicada ao CREA-AM",
+      "peso": 1,
+      "pool": "Legislação Aplicada ao CREA-AM — sem banco",
+      "questoes": 7
+     },
+     {
+      "nome": "Conhecimentos Específicos (Fiscalização)",
+      "peso": 2,
+      "pool": "Conhecimentos Específicos (CREF)",
+      "questoes": 25
+     }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 55
+   },
+   "id": "crea-am-profissional-fiscalizacao-2026",
+   "inscricoes_fim": "2027-02-18",
+   "inscricoes_inicio": "2027-01-12",
+   "link_edital": "https://www.in.gov.br/en/web/dou/-/edital-n-1/2026-de-29-de-dezembro-de-2026-753194428",
+   "nivel_prova": "medio",
+   "observacao": "Concurso de conselho de fiscalização, emprego público efetivo CLT (Edital nº 1/2026; 19 vagas + 499 CR). Objetiva de 55 questões (5 alternativas) + redação no turno de 4h, 80 pontos, mínimo de 40 sem zerar disciplina: Português 8, Raciocínio Lógico/Matemático 5, Informática 5, Ética 5, Legislação do CREA-AM 7 e Específicos de fiscalização 25 (peso 2). Simulado PARCIAL (23 de 55): legislação do CREA-AM sem banco e específicos de fiscalização do banco ainda acima do nível médio.",
+   "orgao": "Conselho Regional de Engenharia e Agronomia do Amazonas (CREA-AM)",
+   "palavras_chave": "crea am amazonas profissional fiscalizacao access conselho engenharia",
+   "salario": "R$ 4.503,80 (30h semanais) + vale-alimentação de R$ 965,61",
+   "sigla": "CREA AM",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 90,00",
+   "uf": "AM",
+   "vagas": "15 + 200 cadastro de reserva (de 19 + 499 no total)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2027-01-01",
+   "banca": "IBGP — Instituto Brasileiro de Gestão e Pesquisa",
+   "cargo": "Fiscal Assistente de Transportes e Obras Rodoviários (FATOR)",
+   "data_prova": "2027-05-02",
+   "escolaridade": "Ensino médio completo + CNH categoria B",
+   "esfera": "estadual",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 2,
+      "questoes": 20
+     },
+     {
+      "nome": "Raciocínio Lógico",
+      "peso": 2,
+      "questoes": 15
+     },
+     {
+      "nome": "Informática",
+      "peso": 1,
+      "questoes": 15
+     },
+     {
+      "nome": "Gestão Pública e Noções de Direito",
+      "peso": 1.5,
+      "pool": "Noções de Administração Pública",
+      "questoes": 10
+     }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 60
+   },
+   "id": "der-mg-fiscal-assistente-fator-2026",
+   "inscricoes_fim": "2027-03-30",
+   "inscricoes_inicio": "2027-03-01",
+   "link_edital": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=823",
+   "nivel_prova": "medio",
+   "observacao": "Concurso estadual efetivo estatutário (Edital nº 01/2026; 155 vagas, sem cadastro de reserva). Objetiva de 60 questões (5 alternativas) + redação no turno de 4h, 100 pontos, mínimo de 50 sem zerar conteúdo: Português 20 (peso 2), Raciocínio Lógico 15 (peso 2), Informática 15 e Gestão Pública/Noções de Direito 10 (peso 1,5), sem específicos no nível médio. Simulado completo no app.",
+   "orgao": "Departamento de Estradas de Rodagem do Estado de Minas Gerais (DER-MG)",
+   "palavras_chave": "der mg minas gerais fiscal assistente fator transportes obras rodoviarias ibgp",
+   "salario": "Vencimento básico de R$ 1.337,10 + complemento e ajuda de custo de até R$ 146,70/dia (40h semanais)",
+   "sigla": "DER MG",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 60,00",
+   "uf": "MG",
+   "vagas": "40 (de 155 no total, sem cadastro de reserva)"
   }
  ],
- "versao_catalogo": 22
+ "versao_catalogo": 23
 }
