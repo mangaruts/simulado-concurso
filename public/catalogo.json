@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01",
+ "atualizado_em": "2027-01-02",
  "concursos": [
   {
    "area": "Segurança pública",
@@ -5949,7 +5949,529 @@
    "taxa": "R$ 60,00",
    "uf": "MG",
    "vagas": "40 (de 155 no total, sem cadastro de reserva)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2027-01-02",
+   "banca": "Instituto AOCP",
+   "cargo": "Técnico em Educação — Administração e Informação, Especialidade Administrativa (cód. 305)",
+   "data_prova": "2027-04-04",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "federal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 2,
+      "questoes": 15
+     },
+     {
+      "nome": "Legislação",
+      "peso": 2,
+      "questoes": 15
+     },
+     {
+      "nome": "Conhecimentos Específicos (Administrativo)",
+      "peso": 2,
+      "questoes": 30
+     }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 60
+   },
+   "id": "iff-fluminense-tecnico-administrativo-2026",
+   "inscricoes_fim": "2027-01-18",
+   "inscricoes_inicio": "2026-12-15",
+   "link_edital": "https://arquivos-site.institutoaocp.org.br/publicacoes/829460fe-d200-4218-8c64-ccad77a11f2f.pdf",
+   "nivel_prova": "medio",
+   "observacao": "Concurso federal efetivo estatutário (Edital nº 53/2026 TAE; 91 vagas TAE + 40 de Professor EBTT no Edital 52/2026). Etapa única: objetiva de 60 questões (5 alternativas) em 4h, 120 pontos, mínimo de 60: Português 15, Legislação 15 e Específicos administrativos 30, cada questão valendo 2 pontos. Simulado completo no app.",
+   "orgao": "Instituto Federal de Educação, Ciência e Tecnologia Fluminense (IFFluminense)",
+   "palavras_chave": "iff iffluminense instituto federal fluminense tecnico administrativo aocp educacao rio de janeiro",
+   "salario": "R$ 3.181,39 (40h semanais) + incentivo à qualificação e auxílios",
+   "sigla": "IFFluminense",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 95,00",
+   "uf": "RJ",
+   "vagas": "26 (de 91 no Edital 53/2026 TAE; 131 no total com Professor EBTT)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2027-01-02",
+   "banca": "Fundação Vunesp",
+   "cargo": "Técnico em Tecnologia da Informação",
+   "data_prova": "2027-04-11",
+   "escolaridade": "Ensino médio completo + curso técnico em Informática",
+   "esfera": "estadual",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 15
+     },
+     {
+      "nome": "Matemática",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Noções de Administração Pública",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Conhecimentos Específicos (Tecnologia da Informação)",
+      "peso": 1,
+      "pool": "Informática",
+      "questoes": 25
+     }
+    ],
+    "tempo_minutos": 210,
+    "total_questoes": 60
+   },
+   "id": "cdhu-sp-tecnico-tecnologia-informacao-2026",
+   "inscricoes_fim": "2027-02-18",
+   "inscricoes_inicio": "2027-01-11",
+   "link_edital": "https://www.vunesp.com.br/CDHU2601",
+   "nivel_prova": "medio",
+   "observacao": "Empresa pública estadual, emprego público CLT (Edital nº 01/2026; 100 vagas). Etapa única: objetiva de 60 questões (5 alternativas) em 3h30, nota de 0 a 100, mínimo de 50 sem zerar disciplina: Português 15, Matemática 10, Noções de Administração Pública 10 e Específicos de TI 25. Simulado completo no app, com ressalva: os específicos usam o banco geral de Informática.",
+   "orgao": "Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo (CDHU)",
+   "palavras_chave": "cdhu sao paulo habitacao tecnico tecnologia informacao ti vunesp empresa publica",
+   "salario": "R$ 6.580,98 (40h semanais)",
+   "sigla": "CDHU SP",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 69,50",
+   "uf": "SP",
+   "vagas": "2 (de 100 no total, sem cadastro de reserva)"
+  },
+  {
+   "area": "Segurança pública",
+   "atualizado_em": "2027-01-02",
+   "banca": "Fundação Vunesp",
+   "cargo": "Guarda Municipal — 3ª Classe",
+   "data_prova": "2027-03-21",
+   "escolaridade": "Ensino médio completo + CNH categoria B (18 a 35 anos)",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 12
+     },
+     {
+      "nome": "Matemática e Raciocínio Lógico",
+      "peso": 1,
+      "pool": "Matemática",
+      "questoes": 6
+     },
+     {
+      "nome": "Legislação Municipal",
+      "peso": 1,
+      "questoes": 2
+     },
+     {
+      "nome": "Conhecimentos Específicos (Guarda Municipal)",
+      "peso": 1,
+      "questoes": 30
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 50
+   },
+   "id": "prefeitura-campinas-sp-guarda-municipal-2026",
+   "inscricoes_fim": "2027-01-08",
+   "inscricoes_inicio": "2026-11-25",
+   "link_edital": "https://www.vunesp.com.br/PCAM2602",
+   "nivel_prova": "medio",
+   "observacao": "Concurso municipal efetivo estatutário (Edital nº 02/2026). Objetiva de 50 questões (5 alternativas) em 3h, 50 pontos, mínimo de 25: Português 12, Matemática/Raciocínio Lógico 6, Legislação Municipal 2 e Específicos de guarda 30; depois antropométrico, TAF, psicológicas, médico/toxicológico, pesquisa social e curso de formação. Simulado completo no app, com ressalva: legislação municipal do banco é genérica, não a de Campinas.",
+   "orgao": "Prefeitura Municipal de Campinas",
+   "palavras_chave": "campinas sao paulo guarda municipal gcm vunesp prefeitura seguranca",
+   "salario": "R$ 3.796,61 + auxílio-refeição/alimentação de R$ 2.150,12",
+   "sigla": "Pref. Campinas",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 67,90",
+   "uf": "SP",
+   "vagas": "100 (sem cadastro de reserva)"
+  },
+  {
+   "area": "Jurídica",
+   "atualizado_em": "2027-01-02",
+   "banca": "Instituto ACCESS",
+   "cargo": "Analista de Apoio à Assistência Judiciária — Direito e Legislação",
+   "data_prova": "2027-02-21",
+   "escolaridade": "Superior — graduação em Direito",
+   "esfera": "estadual",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Lei Orgânica do DF e LC 828/2010",
+      "peso": 1,
+      "pool": "Lei Orgânica do DF — sem banco",
+      "questoes": 4
+     },
+     {
+      "nome": "Regime Jurídico dos Servidores do DF",
+      "peso": 1,
+      "pool": "Regime Jurídico DF — sem banco",
+      "questoes": 3
+     },
+     {
+      "nome": "Lei Maria da Penha",
+      "peso": 1,
+      "pool": "Lei Maria da Penha — sem banco",
+      "questoes": 3
+     },
+     {
+      "nome": "Conhecimentos do DF e Política para Mulheres",
+      "peso": 1,
+      "pool": "Conhecimentos do DF — sem banco",
+      "questoes": 2
+     },
+     {
+      "nome": "Informática",
+      "peso": 1,
+      "questoes": 2
+     },
+     {
+      "nome": "Noções de Primeiros Socorros",
+      "peso": 1,
+      "pool": "Primeiros Socorros — sem banco",
+      "questoes": 2
+     },
+     {
+      "nome": "Direito Civil",
+      "peso": 2,
+      "pool": "Direito Civil — sem banco",
+      "questoes": 6
+     },
+     {
+      "nome": "Direito Processual Civil",
+      "peso": 2,
+      "pool": "Direito Processual Civil — sem banco",
+      "questoes": 6
+     },
+     {
+      "nome": "Direito Constitucional",
+      "peso": 2,
+      "questoes": 5
+     },
+     {
+      "nome": "Direito Penal",
+      "peso": 2,
+      "questoes": 5
+     },
+     {
+      "nome": "Direito Processual Penal",
+      "peso": 2,
+      "questoes": 5
+     },
+     {
+      "nome": "Normas Institucionais da Defensoria/DPDF",
+      "peso": 2,
+      "pool": "Conhecimentos Específicos (Defensoria)",
+      "questoes": 5
+     },
+     {
+      "nome": "Direito Administrativo",
+      "peso": 2,
+      "questoes": 4
+     },
+     {
+      "nome": "Direito da Criança e do Adolescente",
+      "peso": 2,
+      "pool": "ECA — sem banco",
+      "questoes": 4
+     },
+     {
+      "nome": "Direito do Consumidor",
+      "peso": 2,
+      "pool": "Direito do Consumidor — sem banco",
+      "questoes": 3
+     },
+     {
+      "nome": "Direitos Difusos e Coletivos",
+      "peso": 2,
+      "pool": "Direitos Difusos — sem banco",
+      "questoes": 3
+     },
+     {
+      "nome": "Direitos Humanos",
+      "peso": 2,
+      "questoes": 3
+     }
+    ],
+    "tempo_minutos": 270,
+    "total_questoes": 70
+   },
+   "id": "dpdf-analista-direito-legislacao-2026",
+   "inscricoes_fim": "2027-01-07",
+   "inscricoes_inicio": "2026-12-03",
+   "link_edital": "https://access.selecao.net.br/informacoes/172/",
+   "nivel_prova": "superior",
+   "observacao": "Concurso distrital efetivo (Edital nº 1-DPDF/2026, consolidado com retificações; 7 vagas + 700 CR). Objetiva de 70 questões (5 alternativas) em 4h30, 119 pontos, mínimo de 50% no total, nos básicos e nos específicos sem zerar Português, mais discursiva no mesmo dia: básicos 21 (peso 1) e específicos jurídicos 49 (peso 2). Simulado PARCIAL (34 de 70): sem banco de Lei Orgânica/Regime Jurídico do DF, Maria da Penha, Conhecimentos do DF, Primeiros Socorros, Direito Civil/Processual Civil, ECA, Consumidor e Direitos Difusos.",
+   "orgao": "Defensoria Pública do Distrito Federal (DPDF)",
+   "palavras_chave": "dpdf defensoria publica distrito federal analista direito legislacao access juridica brasilia",
+   "salario": "R$ 11.514,95 + auxílio-alimentação de R$ 1.701,41 (35h semanais)",
+   "sigla": "DPDF",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 110,00",
+   "uf": "DF",
+   "vagas": "3 + 500 cadastro de reserva (de 7 + 700 no total)"
+  },
+  {
+   "area": "Legislativo",
+   "atualizado_em": "2027-01-02",
+   "banca": "Instituto Avança SP",
+   "cargo": "Programador de Computador",
+   "data_prova": "2027-02-14",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Matemática e Raciocínio Lógico",
+      "peso": 1,
+      "pool": "Matemática",
+      "questoes": 10
+     },
+     {
+      "nome": "Conhecimentos Específicos (Programação)",
+      "peso": 1,
+      "pool": "Programação — sem banco",
+      "questoes": 20
+     }
+    ],
+    "tempo_minutos": 180,
+    "total_questoes": 40
+   },
+   "id": "camara-osasco-sp-programador-computador-2026",
+   "inscricoes_fim": "2027-01-04",
+   "inscricoes_inicio": "2026-12-02",
+   "link_edital": "https://www.avancasp.org.br/informacoes/296/",
+   "nivel_prova": "medio",
+   "observacao": "Concurso municipal efetivo estatutário (Concurso Público nº 01/2026, com Retificações I e II; 5 vagas + CR, único cargo de nível médio). Etapa única: objetiva de 40 questões (5 alternativas) em 3h, nota de 0 a 100, mínimo de 50: Português 10, Matemática/Raciocínio Lógico 10 e Específicos de programação 20. Simulado PARCIAL (20 de 40): banco ainda sem específicos de programação (lógica, POO, web, SQL, redes). Inscrições fecham em 04/01/2027.",
+   "orgao": "Câmara Municipal de Osasco",
+   "palavras_chave": "camara osasco sao paulo programador computador avancasp legislativo ti",
+   "salario": "R$ 6.633,50 + benefícios (40h semanais)",
+   "sigla": "Câmara Osasco",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 67,00",
+   "uf": "SP",
+   "vagas": "1 + cadastro de reserva (de 5 + CR no total)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2027-01-02",
+   "banca": "COTEC/FADENOR",
+   "cargo": "Assistente Administrativo",
+   "data_prova": "2027-03-14",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 3,
+      "questoes": 15
+     },
+     {
+      "nome": "Raciocínio Lógico",
+      "peso": 1,
+      "questoes": 5
+     },
+     {
+      "nome": "Informática",
+      "peso": 2,
+      "questoes": 5
+     },
+     {
+      "nome": "Legislação Municipal",
+      "peso": 4,
+      "questoes": 15
+     }
+    ],
+    "tempo_minutos": 240,
+    "total_questoes": 40
+   },
+   "id": "prefeitura-santa-luzia-mg-assistente-administrativo-2026",
+   "inscricoes_fim": "2027-01-15",
+   "inscricoes_inicio": "2026-12-17",
+   "link_edital": "https://anexos-r2.selecao.net.br/uploads/846/concursos/36/anexos/5f245813-a690-4059-9b73-9f2e608e42c8.pdf",
+   "nivel_prova": "medio",
+   "observacao": "Concurso municipal efetivo estatutário (Edital nº 01/2026, com retificações; 454 vagas + CR). Objetiva de 40 questões (5 alternativas) em 4h, 120 pontos, mínimo de 60: Português 15 (peso 3), Raciocínio Lógico 5 (peso 1), Informática 5 (peso 2) e Legislação Municipal 15 (peso 4, metade da prova). Simulado PARCIAL (33 de 40): legislação municipal do banco é genérica e menor que o bloco do edital, não a de Santa Luzia.",
+   "orgao": "Prefeitura Municipal de Santa Luzia (MG)",
+   "palavras_chave": "santa luzia minas gerais assistente administrativo cotec fadenor prefeitura",
+   "salario": "R$ 2.405,14 + auxílio-alimentação (40h semanais)",
+   "sigla": "Pref. Santa Luzia MG",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 90,00",
+   "uf": "MG",
+   "vagas": "32 + cadastro de reserva (de 454 + CR no total)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2027-01-02",
+   "banca": "FURB — Fundação Universidade Regional de Blumenau",
+   "cargo": "Agente Administrativo",
+   "data_prova": "2027-02-21",
+   "escolaridade": "Ensino médio completo",
+   "esfera": "municipal",
+   "estrutura_prova": {
+    "alternativas": 5,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 0.3,
+      "questoes": 5
+     },
+     {
+      "nome": "Raciocínio Lógico-Matemático",
+      "peso": 0.3,
+      "pool": "Matemática",
+      "questoes": 5
+     },
+     {
+      "nome": "Informática",
+      "peso": 0.2,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Gerais",
+      "peso": 0.2,
+      "questoes": 5
+     },
+     {
+      "nome": "Conhecimentos Específicos (Administrativo)",
+      "peso": 0.5,
+      "questoes": 10
+     }
+    ],
+    "tempo_minutos": 150,
+    "total_questoes": 30
+   },
+   "id": "prefeitura-itapema-sc-agente-administrativo-2026",
+   "inscricoes_fim": "2027-01-21",
+   "inscricoes_inicio": "2026-12-15",
+   "link_edital": "https://concursos.furb.br",
+   "nivel_prova": "medio",
+   "observacao": "Concurso municipal, regime celetista CLT (Edital nº 011/2026; 77 vagas + CR). Objetiva de 30 questões (5 alternativas) em 2h30, nota máxima 10, mínimo de 5: Português 5, Raciocínio Lógico-Matemático 5, Informática Básica 5, Conhecimentos Gerais 5 e Específicos administrativos 10 (metade da nota). Simulado completo no app.",
+   "orgao": "Prefeitura Municipal de Itapema",
+   "palavras_chave": "itapema santa catarina agente administrativo furb prefeitura clt",
+   "salario": "R$ 2.633,00 (40h semanais)",
+   "sigla": "Pref. Itapema",
+   "situacao": "inscricoes_abertas",
+   "taxa": "R$ 100,00",
+   "uf": "SC",
+   "vagas": "10 + cadastro de reserva (de 77 + CR no total)"
+  },
+  {
+   "area": "Administrativa",
+   "atualizado_em": "2027-01-02",
+   "banca": "Instituto Consulpam",
+   "cargo": "Analista-Técnico de Planejamento Urbano e Infraestrutura — Técnico em Segurança do Trabalho",
+   "data_prova": "2027-04-25",
+   "escolaridade": "Superior — graduação em qualquer área + curso técnico na especialidade e registro no conselho",
+   "esfera": "estadual",
+   "estrutura_prova": {
+    "alternativas": 4,
+    "fonte_estrutura": "edital_atual",
+    "formato": "multipla_escolha",
+    "materias": [
+     {
+      "nome": "Português",
+      "peso": 1,
+      "questoes": 10
+     },
+     {
+      "nome": "Legislação",
+      "peso": 1,
+      "questoes": 6
+     },
+     {
+      "nome": "Atualidades",
+      "peso": 1,
+      "questoes": 3
+     },
+     {
+      "nome": "Matemática e Raciocínio Lógico",
+      "peso": 1,
+      "pool": "Matemática",
+      "questoes": 3
+     },
+     {
+      "nome": "Tecnologia da Informação e Comunicação",
+      "peso": 1,
+      "pool": "Informática",
+      "questoes": 3
+     },
+     {
+      "nome": "Lei Maria da Penha",
+      "peso": 1,
+      "pool": "Lei Maria da Penha — sem banco",
+      "questoes": 3
+     },
+     {
+      "nome": "Noções de Primeiros Socorros",
+      "peso": 1,
+      "pool": "Primeiros Socorros — sem banco",
+      "questoes": 2
+     },
+     {
+      "nome": "Conhecimentos Específicos (Segurança do Trabalho)",
+      "peso": 1,
+      "pool": "Segurança do Trabalho — sem banco",
+      "questoes": 50
+     }
+    ],
+    "tempo_minutos": 270,
+    "total_questoes": 80
+   },
+   "id": "seec-df-pui-tecnico-seguranca-trabalho-2026",
+   "inscricoes_fim": "2027-02-05",
+   "inscricoes_inicio": "2027-01-14",
+   "link_edital": "https://www.economia.df.gov.br/001-PUI-012026",
+   "nivel_prova": "superior",
+   "observacao": "Concurso distrital efetivo (Edital nº 001/2026-SEEC, carreira PUI; 217 vagas + 506 CR, sem cargo administrativo geral). Objetiva de 80 questões (4 alternativas no edital; banco do app tem 5) + discursiva no turno de 4h30, 80 pontos, mínimos de 15 em gerais e 25 em específicos: gerais 30 (Português 10, Legislação 6, Atualidades 3, Matemática/Raciocínio Lógico 3, Tecnologia da Informação 3, Lei Maria da Penha 3 e Primeiros Socorros 2) e Específicos da especialidade 50. Simulado PARCIAL (25 de 80): sem banco de específicos de segurança do trabalho, Maria da Penha e Primeiros Socorros.",
+   "orgao": "Secretaria de Estado de Economia do Distrito Federal (SEEC-DF) — Planejamento Urbano e Infraestrutura",
+   "palavras_chave": "seec df planejamento urbano infraestrutura pui tecnico seguranca trabalho consulpam brasilia distrito federal",
+   "salario": "R$ 7.122,26 (40h semanais)",
+   "sigla": "SEEC DF PUI",
+   "situacao": "edital_publicado",
+   "taxa": "R$ 100,00",
+   "uf": "DF",
+   "vagas": "29 + 67 cadastro de reserva (de 217 + 506 no total)"
   }
  ],
- "versao_catalogo": 23
+ "versao_catalogo": 24
 }
