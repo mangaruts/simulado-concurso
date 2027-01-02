@@ -4998,7 +4998,7 @@
      {
       "nome": "Conhecimentos Específicos",
       "peso": 4,
-      "pool": "Conhecimentos Específicos (ACS — sem banco)",
+      "pool": "Conhecimentos Específicos (ACS)",
       "questoes": 15
      }
     ],
@@ -5206,7 +5206,7 @@
      {
       "nome": "Direito do Consumidor",
       "peso": 1,
-      "pool": "Direito do Consumidor — sem banco",
+      "pool": "Direito do Consumidor",
       "questoes": 20
      },
      {
@@ -5283,7 +5283,7 @@
      {
       "nome": "Direito do Consumidor",
       "peso": 1,
-      "pool": "Direito do Consumidor — sem banco",
+      "pool": "Direito do Consumidor",
       "questoes": 15
      },
      {
@@ -5342,7 +5342,7 @@
       "minimo": 20,
       "nome": "Conhecimentos Específicos (Serviço Social)",
       "peso": 1.5,
-      "pool": "Conhecimentos Específicos (Serviço Social) — sem banco",
+      "pool": "Conhecimentos Específicos (Serviço Social)",
       "questoes": 40
      }
     ],
@@ -6136,7 +6136,7 @@
      {
       "nome": "Lei Maria da Penha",
       "peso": 1,
-      "pool": "Lei Maria da Penha — sem banco",
+      "pool": "Lei Maria da Penha",
       "questoes": 3
      },
      {
@@ -6153,19 +6153,19 @@
      {
       "nome": "Noções de Primeiros Socorros",
       "peso": 1,
-      "pool": "Primeiros Socorros — sem banco",
+      "pool": "Primeiros Socorros",
       "questoes": 2
      },
      {
       "nome": "Direito Civil",
       "peso": 2,
-      "pool": "Direito Civil — sem banco",
+      "pool": "Direito Civil",
       "questoes": 6
      },
      {
       "nome": "Direito Processual Civil",
       "peso": 2,
-      "pool": "Direito Processual Civil — sem banco",
+      "pool": "Direito Processual Civil",
       "questoes": 6
      },
      {
@@ -6203,7 +6203,7 @@
      {
       "nome": "Direito do Consumidor",
       "peso": 2,
-      "pool": "Direito do Consumidor — sem banco",
+      "pool": "Direito do Consumidor",
       "questoes": 3
      },
      {
@@ -6263,7 +6263,7 @@
      {
       "nome": "Conhecimentos Específicos (Programação)",
       "peso": 1,
-      "pool": "Programação — sem banco",
+      "pool": "Programação",
       "questoes": 20
      }
     ],
@@ -6438,19 +6438,19 @@
      {
       "nome": "Lei Maria da Penha",
       "peso": 1,
-      "pool": "Lei Maria da Penha — sem banco",
+      "pool": "Lei Maria da Penha",
       "questoes": 3
      },
      {
       "nome": "Noções de Primeiros Socorros",
       "peso": 1,
-      "pool": "Primeiros Socorros — sem banco",
+      "pool": "Primeiros Socorros",
       "questoes": 2
      },
      {
       "nome": "Conhecimentos Específicos (Segurança do Trabalho)",
       "peso": 1,
-      "pool": "Segurança do Trabalho — sem banco",
+      "pool": "Segurança do Trabalho",
       "questoes": 50
      }
     ],
@@ -6473,5 +6473,5 @@
    "vagas": "29 + 67 cadastro de reserva (de 217 + 506 no total)"
   }
  ],
- "versao_catalogo": 24
+ "versao_catalogo": 25
 }
